@@ -1,7 +1,7 @@
 # InterlockedOperations Class
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-\[Missing <summary> documentation for "T:CodeJam.Threading.InterlockedOperations"\]
+Provides a helper class for initializing a values in a thread-safe manner.
 
 
 ## Inheritance Hierarchy

@@ -1,7 +1,7 @@
 # Array(*T*) Class
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-\[Missing <summary> documentation for "T:CodeJam.Collections.Array`1"\]
+<a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> type extensions.
 
 
 ## Inheritance Hierarchy
@@ -30,7 +30,7 @@ type Array<'T> =  class end
 
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>&nbsp;
+&nbsp;<dl><dt>T</dt><dd>Type of an array.</dd></dl>&nbsp;
 The Array(T) type exposes the following members.
 
 

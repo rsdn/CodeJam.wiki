@@ -1,7 +1,7 @@
 # ExpressionHelper Class
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-\[Missing <summary> documentation for "T:CodeJam.Reflection.ExpressionHelper"\]
+Provides a helper class to get the property, field, ctor or method from an expression.
 
 
 ## Inheritance Hierarchy
