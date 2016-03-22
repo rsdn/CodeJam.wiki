@@ -39,7 +39,7 @@ static member FirstOrDefault :
 &nbsp;<dl><dt>source</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">System.Collections.Generic.IEnumerable</a>(*T*)<br />\[Missing <param name="source"/> documentation for "M:CodeJam.Collections.EnumerableExtensions.FirstOrDefault``1(System.Collections.Generic.IEnumerable{``0},``0)"\]</dd><dt>defaultValue</dt><dd>Type: *T*<br />\[Missing <param name="defaultValue"/> documentation for "M:CodeJam.Collections.EnumerableExtensions.FirstOrDefault``1(System.Collections.Generic.IEnumerable{``0},``0)"\]</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CodeJam.Collections.EnumerableExtensions.FirstOrDefault``1(System.Collections.Generic.IEnumerable{``0},``0)"\]</dd></dl>
+&nbsp;<dl><dt>T</dt><dd /></dl>
 
 #### Return Value
 Type: *T*<br />\[Missing <returns> documentation for "M:CodeJam.Collections.EnumerableExtensions.FirstOrDefault``1(System.Collections.Generic.IEnumerable{``0},``0)"\]

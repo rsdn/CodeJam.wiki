@@ -42,7 +42,7 @@ static member GetOrAdd :
 &nbsp;<dl><dt>dictionary</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">System.Collections.Generic.IDictionary</a>(*TKey*, *TValue*)<br /></dd><dt>key</dt><dd>Type: *TKey*<br />The key of the element to add.</dd><dt>value</dt><dd>Type: *TValue*<br />the value to be added, if the key does not already exist</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>TKey</dt><dd>\[Missing <typeparam name="TKey"/> documentation for "M:CodeJam.Collections.DictionaryExtensions.GetOrAdd``2(System.Collections.Generic.IDictionary{``0,``1},``0,``1)"\]</dd><dt>TValue</dt><dd>\[Missing <typeparam name="TValue"/> documentation for "M:CodeJam.Collections.DictionaryExtensions.GetOrAdd``2(System.Collections.Generic.IDictionary{``0,``1},``0,``1)"\]</dd></dl>
+&nbsp;<dl><dt>TKey</dt><dd /><dt>TValue</dt><dd /></dl>
 
 #### Return Value
 Type: *TValue*<br />The value for the key. This will be either the existing value for the key if the key is already in the dictionary, or the new value if the key was not in the dictionary.

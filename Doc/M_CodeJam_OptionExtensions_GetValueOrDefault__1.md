@@ -43,7 +43,7 @@ static member GetValueOrDefault :
 &nbsp;<dl><dt>option</dt><dd>Type: <a href="T_CodeJam_Option_1">CodeJam.Option</a>(*T*)<br />\[Missing <param name="option"/> documentation for "M:CodeJam.OptionExtensions.GetValueOrDefault``1(CodeJam.Option{``0},``0)"\]</dd><dt>defaultValue (Optional)</dt><dd>Type: *T*<br />\[Missing <param name="defaultValue"/> documentation for "M:CodeJam.OptionExtensions.GetValueOrDefault``1(CodeJam.Option{``0},``0)"\]</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CodeJam.OptionExtensions.GetValueOrDefault``1(CodeJam.Option{``0},``0)"\]</dd></dl>
+&nbsp;<dl><dt>T</dt><dd /></dl>
 
 #### Return Value
 Type: *T*<br />\[Missing <returns> documentation for "M:CodeJam.OptionExtensions.GetValueOrDefault``1(CodeJam.Option{``0},``0)"\]

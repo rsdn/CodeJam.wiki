@@ -39,7 +39,7 @@ static member Map :
 &nbsp;<dl><dt>option</dt><dd>Type: <a href="T_CodeJam_Option_1">CodeJam.Option</a>(*T*)<br />\[Missing <param name="option"/> documentation for "M:CodeJam.OptionExtensions.Map``2(CodeJam.Option{``0},System.Func{``0,``1})"\]</dd><dt>selectFunc</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(*T*, *TResult*)<br />\[Missing <param name="selectFunc"/> documentation for "M:CodeJam.OptionExtensions.Map``2(CodeJam.Option{``0},System.Func{``0,``1})"\]</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CodeJam.OptionExtensions.Map``2(CodeJam.Option{``0},System.Func{``0,``1})"\]</dd><dt>TResult</dt><dd>\[Missing <typeparam name="TResult"/> documentation for "M:CodeJam.OptionExtensions.Map``2(CodeJam.Option{``0},System.Func{``0,``1})"\]</dd></dl>
+&nbsp;<dl><dt>T</dt><dd /><dt>TResult</dt><dd /></dl>
 
 #### Return Value
 Type: <a href="T_CodeJam_Option_1">Option</a>(*TResult*)<br />\[Missing <returns> documentation for "M:CodeJam.OptionExtensions.Map``2(CodeJam.Option{``0},System.Func{``0,``1})"\]

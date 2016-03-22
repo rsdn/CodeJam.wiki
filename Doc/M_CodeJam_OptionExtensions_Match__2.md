@@ -42,7 +42,7 @@ static member Match :
 &nbsp;<dl><dt>option</dt><dd>Type: <a href="T_CodeJam_Option_1">CodeJam.Option</a>(*T*)<br />\[Missing <param name="option"/> documentation for "M:CodeJam.OptionExtensions.Match``2(CodeJam.Option{``0},System.Func{CodeJam.Option{``0},``1},System.Func{``1})"\]</dd><dt>someFunc</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(<a href="T_CodeJam_Option_1">Option</a>(*T*), *TResult*)<br />\[Missing <param name="someFunc"/> documentation for "M:CodeJam.OptionExtensions.Match``2(CodeJam.Option{``0},System.Func{CodeJam.Option{``0},``1},System.Func{``1})"\]</dd><dt>noneFunc</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">System.Func</a>(*TResult*)<br />\[Missing <param name="noneFunc"/> documentation for "M:CodeJam.OptionExtensions.Match``2(CodeJam.Option{``0},System.Func{CodeJam.Option{``0},``1},System.Func{``1})"\]</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CodeJam.OptionExtensions.Match``2(CodeJam.Option{``0},System.Func{CodeJam.Option{``0},``1},System.Func{``1})"\]</dd><dt>TResult</dt><dd>\[Missing <typeparam name="TResult"/> documentation for "M:CodeJam.OptionExtensions.Match``2(CodeJam.Option{``0},System.Func{CodeJam.Option{``0},``1},System.Func{``1})"\]</dd></dl>
+&nbsp;<dl><dt>T</dt><dd /><dt>TResult</dt><dd /></dl>
 
 #### Return Value
 Type: *TResult*<br />\[Missing <returns> documentation for "M:CodeJam.OptionExtensions.Match``2(CodeJam.Option{``0},System.Func{CodeJam.Option{``0},``1},System.Func{``1})"\]

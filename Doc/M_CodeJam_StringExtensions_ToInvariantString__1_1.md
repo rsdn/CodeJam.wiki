@@ -40,7 +40,7 @@ static member ToInvariantString :
 &nbsp;<dl><dt>s</dt><dd>Type: *T*<br />\[Missing <param name="s"/> documentation for "M:CodeJam.StringExtensions.ToInvariantString``1(``0,System.String)"\]</dd><dt>format</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="format"/> documentation for "M:CodeJam.StringExtensions.ToInvariantString``1(``0,System.String)"\]</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CodeJam.StringExtensions.ToInvariantString``1(``0,System.String)"\]</dd></dl>
+&nbsp;<dl><dt>T</dt><dd /></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />\[Missing <returns> documentation for "M:CodeJam.StringExtensions.ToInvariantString``1(``0,System.String)"\]

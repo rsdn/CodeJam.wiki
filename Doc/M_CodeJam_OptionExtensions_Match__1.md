@@ -42,7 +42,7 @@ static member Match :
 &nbsp;<dl><dt>option</dt><dd>Type: <a href="T_CodeJam_Option_1">CodeJam.Option</a>(*T*)<br />\[Missing <param name="option"/> documentation for "M:CodeJam.OptionExtensions.Match``1(CodeJam.Option{``0},System.Action{CodeJam.Option{``0}},System.Action)"\]</dd><dt>someAction</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/018hxwa8" target="_blank">System.Action</a>(<a href="T_CodeJam_Option_1">Option</a>(*T*))<br />\[Missing <param name="someAction"/> documentation for "M:CodeJam.OptionExtensions.Match``1(CodeJam.Option{``0},System.Action{CodeJam.Option{``0}},System.Action)"\]</dd><dt>noneAction</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534741" target="_blank">System.Action</a><br />\[Missing <param name="noneAction"/> documentation for "M:CodeJam.OptionExtensions.Match``1(CodeJam.Option{``0},System.Action{CodeJam.Option{``0}},System.Action)"\]</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CodeJam.OptionExtensions.Match``1(CodeJam.Option{``0},System.Action{CodeJam.Option{``0}},System.Action)"\]</dd></dl>
+&nbsp;<dl><dt>T</dt><dd /></dl>
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="T_CodeJam_Option_1">Option</a>(*T*). When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.

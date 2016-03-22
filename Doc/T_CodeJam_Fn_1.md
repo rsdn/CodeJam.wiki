@@ -30,7 +30,7 @@ type Fn<'T> =  class end
 
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "T:CodeJam.Fn`1"\]</dd></dl>&nbsp;
+&nbsp;<dl><dt>T</dt><dd /></dl>&nbsp;
 The Fn(T) type exposes the following members.
 
 
