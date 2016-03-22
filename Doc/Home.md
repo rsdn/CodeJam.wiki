@@ -1,0 +1,8 @@
+# CodeJam Namespaces
+ _**\[This is preliminary documentation and is subject to change.\]**_
+
+\[Missing <summary> documentation for "G:CodeJam"\]
+
+
+## Namespaces
+&nbsp;<table><tr><th>Namespace</th><th>Description</th></tr><tr><td><a href="N_CodeJam">CodeJam</a></td><td></td></tr><tr><td><a href="N_CodeJam_Collections">CodeJam.Collections</a></td><td></td></tr><tr><td><a href="N_CodeJam_Reflection">CodeJam.Reflection</a></td><td></td></tr><tr><td><a href="N_CodeJam_Threading">CodeJam.Threading</a></td><td></td></tr><tr><td><a href="N_CodeJam_Xml">CodeJam.Xml</a></td><td></td></tr></table>&nbsp;

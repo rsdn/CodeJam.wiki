@@ -1,0 +1,20 @@
+# DictionaryExtensions Methods
+ _**\[This is preliminary documentation and is subject to change.\]**_
+
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_DictionaryExtensions_AddOrUpdate__2">AddOrUpdate(TKey, TValue)(IDictionary(TKey, TValue), TKey, Func(TKey, TValue), Func(TKey, TValue, TValue))</a></td><td>
+Adds a key/value pair to the <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">IDictionary(TKey, TValue)</a> if the key does not already exist, or updates a key/value pair <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">IDictionary(TKey, TValue)</a> by using the specified function if the key already exists.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_DictionaryExtensions_AddOrUpdate__2_1">AddOrUpdate(TKey, TValue)(IDictionary(TKey, TValue), TKey, TValue, Func(TKey, TValue, TValue))</a></td><td>
+Adds a key/value pair to the <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">IDictionary(TKey, TValue)</a> if the key does not already exist, or updates a key/value pair <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">IDictionary(TKey, TValue)</a> by using the specified function if the key already exists.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_DictionaryExtensions_GetOrAdd__2">GetOrAdd(TKey, TValue)(IDictionary(TKey, TValue), TKey, Func(TKey, TValue))</a></td><td>
+Adds a key/value pair to the <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">IDictionary(TKey, TValue)</a> if the key does not already exist.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_DictionaryExtensions_GetOrAdd__2_1">GetOrAdd(TKey, TValue)(IDictionary(TKey, TValue), TKey, TValue)</a></td><td>
+Adds a key/value pair to the <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">IDictionary(TKey, TValue)</a> if the key does not already exist.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_DictionaryExtensions_GetValueOrDefault__2">GetValueOrDefault(TKey, TValue)(Dictionary(TKey, TValue), TKey)</a></td><td>
+Returns value associated with *key*, or default(TValue) if key does not exists in *dictionary*</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_DictionaryExtensions_GetValueOrDefault__2_1">GetValueOrDefault(TKey, TValue)(IDictionary(TKey, TValue), TKey)</a></td><td>
+Returns value associated with *key*, or default(TValue) if key does not exists in *dictionary*</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_DictionaryExtensions_GetValueOrDefault__2_2">GetValueOrDefault(TKey, TValue)(IReadOnlyDictionary(TKey, TValue), TKey)</a></td><td>
+Returns value associated with *key*, or default(TValue) if key does not exists in *dictionary*</td></tr></table>&nbsp;
+<a href="#dictionaryextensions-methods">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_Collections_DictionaryExtensions">DictionaryExtensions Class</a><br /><a href="N_CodeJam_Collections">CodeJam.Collections Namespace</a><br />

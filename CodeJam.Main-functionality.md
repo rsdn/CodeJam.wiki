@@ -1,2 +1,0 @@
-## String related functions
-* 

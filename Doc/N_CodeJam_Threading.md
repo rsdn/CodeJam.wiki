@@ -1,0 +1,12 @@
+# CodeJam.Threading Namespace
+ _**\[This is preliminary documentation and is subject to change.\]**_
+
+\[Missing <summary> documentation for "N:CodeJam.Threading"\]
+
+
+## Classes
+&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Threading_InterlockedOperations">InterlockedOperations</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Threading_ReaderWriterLockSlimExtensions">ReaderWriterLockSlimExtensions</a></td><td>
+Represents the extenion methods for <a href="http://msdn2.microsoft.com/en-us/library/bb300132" target="_blank">ReaderWriterLockSlim</a>.</td></tr></table>
+
+## Structures
+&nbsp;<table><tr><th></th><th>Structure</th><th>Description</th></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_Threading_ReaderWriterLockSlimExtensions_ReadLockScope">ReaderWriterLockSlimExtensions.ReadLockScope</a></td><td /></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_Threading_ReaderWriterLockSlimExtensions_UpgradeableReadLockScope">ReaderWriterLockSlimExtensions.UpgradeableReadLockScope</a></td><td /></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_Threading_ReaderWriterLockSlimExtensions_WriteLockScope">ReaderWriterLockSlimExtensions.WriteLockScope</a></td><td /></tr></table>&nbsp;
