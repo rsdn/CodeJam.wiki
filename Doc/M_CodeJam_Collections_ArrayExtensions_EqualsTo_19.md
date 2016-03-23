@@ -35,7 +35,7 @@ static member EqualsTo :
 
 
 #### Parameters
-&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">System.Nullable</a>(<a href="http://msdn2.microsoft.com/en-us/library/s6eyk10z" target="_blank">UInt16</a>)[]<br />\[Missing <param name="a"/> documentation for "M:CodeJam.Collections.ArrayExtensions.EqualsTo(System.Nullable{System.UInt16}[],System.Nullable{System.UInt16}[])"\]</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">System.Nullable</a>(<a href="http://msdn2.microsoft.com/en-us/library/s6eyk10z" target="_blank">UInt16</a>)[]<br />\[Missing <param name="b"/> documentation for "M:CodeJam.Collections.ArrayExtensions.EqualsTo(System.Nullable{System.UInt16}[],System.Nullable{System.UInt16}[])"\]</dd></dl>
+&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">System.Nullable</a>(<a href="http://msdn2.microsoft.com/en-us/library/s6eyk10z" target="_blank">UInt16</a>)[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">System.Nullable</a>(<a href="http://msdn2.microsoft.com/en-us/library/s6eyk10z" target="_blank">UInt16</a>)[]<br />The second array to compare.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:CodeJam.Collections.ArrayExtensions.EqualsTo(System.Nullable{System.UInt16}[],System.Nullable{System.UInt16}[])"\]

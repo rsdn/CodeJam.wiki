@@ -1,4 +1,4 @@
-# StringExtensions.Args Method 
+# StringExtensions.FormatWith Method 
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Replaces the format items in a specified string with the string representations of corresponding objects in a specified array.
@@ -9,7 +9,7 @@ Replaces the format items in a specified string with the string representations 
 
 **C#**<br />
 ``` C#
-public static string Args(
+public static string FormatWith(
 	this string format,
 	params Object[] args
 )
@@ -18,7 +18,7 @@ public static string Args(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-Public Shared Function Args ( 
+Public Shared Function FormatWith ( 
 	format As String,
 	ParamArray args As Object()
 ) As String
@@ -27,7 +27,7 @@ Public Shared Function Args (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-static member Args : 
+static member FormatWith : 
         format : string * 
         args : Object[] -> string 
 

@@ -39,7 +39,7 @@ static member EqualsTo :
 
 
 #### Parameters
-&nbsp;<dl><dt>a</dt><dd>Type: *T*[]<br />\[Missing <param name="a"/> documentation for "M:CodeJam.Collections.ArrayExtensions.EqualsTo``1(``0[],``0[],System.Collections.Generic.IEqualityComparer{``0})"\]</dd><dt>b</dt><dd>Type: *T*[]<br />\[Missing <param name="b"/> documentation for "M:CodeJam.Collections.ArrayExtensions.EqualsTo``1(``0[],``0[],System.Collections.Generic.IEqualityComparer{``0})"\]</dd><dt>comparer</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">System.Collections.Generic.IEqualityComparer</a>(*T*)<br />\[Missing <param name="comparer"/> documentation for "M:CodeJam.Collections.ArrayExtensions.EqualsTo``1(``0[],``0[],System.Collections.Generic.IEqualityComparer{``0})"\]</dd></dl>
+&nbsp;<dl><dt>a</dt><dd>Type: *T*[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: *T*[]<br />The second array to compare.</dd><dt>comparer</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">System.Collections.Generic.IEqualityComparer</a>(*T*)<br />Instance of <a href="http://msdn2.microsoft.com/en-us/library/8ehhxeaf" target="_blank">IComparer(T)</a> to compare values.</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd /></dl>

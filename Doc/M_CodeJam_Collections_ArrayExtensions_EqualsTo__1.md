@@ -36,7 +36,7 @@ static member EqualsTo :
 
 
 #### Parameters
-&nbsp;<dl><dt>a</dt><dd>Type: *T*[]<br />\[Missing <param name="a"/> documentation for "M:CodeJam.Collections.ArrayExtensions.EqualsTo``1(``0[],``0[])"\]</dd><dt>b</dt><dd>Type: *T*[]<br />\[Missing <param name="b"/> documentation for "M:CodeJam.Collections.ArrayExtensions.EqualsTo``1(``0[],``0[])"\]</dd></dl>
+&nbsp;<dl><dt>a</dt><dd>Type: *T*[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: *T*[]<br />The second array to compare.</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd /></dl>

@@ -35,7 +35,7 @@ static member EqualsTo :
 
 
 #### Parameters
-&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/1k2e8atx" target="_blank">System.Decimal</a>[]<br />\[Missing <param name="a"/> documentation for "M:CodeJam.Collections.ArrayExtensions.EqualsTo(System.Decimal[],System.Decimal[])"\]</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/1k2e8atx" target="_blank">System.Decimal</a>[]<br />\[Missing <param name="b"/> documentation for "M:CodeJam.Collections.ArrayExtensions.EqualsTo(System.Decimal[],System.Decimal[])"\]</dd></dl>
+&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/1k2e8atx" target="_blank">System.Decimal</a>[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/1k2e8atx" target="_blank">System.Decimal</a>[]<br />The second array to compare.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:CodeJam.Collections.ArrayExtensions.EqualsTo(System.Decimal[],System.Decimal[])"\]

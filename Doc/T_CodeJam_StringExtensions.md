@@ -33,7 +33,7 @@ The StringExtensions type exposes the following members.
 
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_Args">Args</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_FormatWith">FormatWith</a></td><td>
 Replaces the format items in a specified string with the string representations of corresponding objects in a specified array.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_IsNullOrEmpty">IsNullOrEmpty</a></td><td>
 Infix form of <a href="http://msdn2.microsoft.com/en-us/library/490acw3e" target="_blank">IsNullOrEmpty(String)</a>.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_IsNullOrWhiteSpace">IsNullOrWhiteSpace</a></td><td>
 Infix form of <a href="http://msdn2.microsoft.com/en-us/library/dd992422" target="_blank">IsNullOrWhiteSpace(String)</a>.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_Join">Join(IEnumerable(String), String)</a></td><td>

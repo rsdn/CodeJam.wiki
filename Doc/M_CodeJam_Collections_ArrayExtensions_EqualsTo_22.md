@@ -35,7 +35,7 @@ static member EqualsTo :
 
 
 #### Parameters
-&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/f71b253d" target="_blank">System.SByte</a>[]<br />\[Missing <param name="a"/> documentation for "M:CodeJam.Collections.ArrayExtensions.EqualsTo(System.SByte[],System.SByte[])"\]</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/f71b253d" target="_blank">System.SByte</a>[]<br />\[Missing <param name="b"/> documentation for "M:CodeJam.Collections.ArrayExtensions.EqualsTo(System.SByte[],System.SByte[])"\]</dd></dl>
+&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/f71b253d" target="_blank">System.SByte</a>[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/f71b253d" target="_blank">System.SByte</a>[]<br />The second array to compare.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:CodeJam.Collections.ArrayExtensions.EqualsTo(System.SByte[],System.SByte[])"\]
