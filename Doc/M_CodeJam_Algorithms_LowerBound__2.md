@@ -1,0 +1,57 @@
+# Algorithms.LowerBound(*TElement*, *TValue*) Method (IList(*TElement*), *TValue*, Func(*TElement*, *TValue*, Int32))
+ _**\[This is preliminary documentation and is subject to change.\]**_
+
+Returns the minimum index i in the range [0, list.Count - 1] such that list[i] >= value or list.Count if no such i exists
+
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static int LowerBound<TElement, TValue>(
+	this IList<TElement> list,
+	TValue value,
+	Func<TElement, TValue, int> comparer
+)
+
+```
+
+**VB**<br />
+``` VB
+<ExtensionAttribute>
+Public Shared Function LowerBound(Of TElement, TValue) ( 
+	list As IList(Of TElement),
+	value As TValue,
+	comparer As Func(Of TElement, TValue, Integer)
+) As Integer
+```
+
+**F#**<br />
+``` F#
+[<ExtensionAttribute>]
+static member LowerBound : 
+        list : IList<'TElement> * 
+        value : 'TValue * 
+        comparer : Func<'TElement, 'TValue, int> -> int 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>list</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(*TElement*)<br />The sorted list</dd><dt>value</dt><dd>Type: *TValue*<br />The value to compare</dd><dt>comparer</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534647" target="_blank">System.Func</a>(*TElement*, *TValue*, <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>)<br />The function with the Comparer<T>.Compare semantics</dd></dl>
+
+#### Type Parameters
+&nbsp;<dl><dt>TElement</dt><dd>The list element type</dd><dt>TValue</dt><dd>The type of the value</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />The lower bound for the value
+
+#### Usage Note
+In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">IList</a>(*TElement*). When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_Algorithms">Algorithms Class</a><br /><a href="Overload_CodeJam_Algorithms_LowerBound">LowerBound Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

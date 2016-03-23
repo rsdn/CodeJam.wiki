@@ -1,0 +1,57 @@
+# Algorithms.UpperBound(*TElement*) Method (IList(*TElement*), *TElement*)
+ _**\[This is preliminary documentation and is subject to change.\]**_
+
+Returns the minimum index i in the range [0, list.Count - 1] such that list[i] > value or list.Count if no such i exists 
+
+## Remarks
+Comparer<T>.Default is being used for comparison
+
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static int UpperBound<TElement>(
+	this IList<TElement> list,
+	TElement value
+)
+
+```
+
+**VB**<br />
+``` VB
+<ExtensionAttribute>
+Public Shared Function UpperBound(Of TElement) ( 
+	list As IList(Of TElement),
+	value As TElement
+) As Integer
+```
+
+**F#**<br />
+``` F#
+[<ExtensionAttribute>]
+static member UpperBound : 
+        list : IList<'TElement> * 
+        value : 'TElement -> int 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>list</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(*TElement*)<br />The sorted list</dd><dt>value</dt><dd>Type: *TElement*<br />The value to compare</dd></dl>
+
+#### Type Parameters
+&nbsp;<dl><dt>TElement</dt><dd>The list element type</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />The upper bound for the value
+
+#### Usage Note
+In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">IList</a>(*TElement*). When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_Algorithms">Algorithms Class</a><br /><a href="Overload_CodeJam_Algorithms_UpperBound">UpperBound Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />
