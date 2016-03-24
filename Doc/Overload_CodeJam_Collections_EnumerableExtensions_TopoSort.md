@@ -5,6 +5,8 @@
 ## Overload List
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_TopoSort__1">TopoSort(T)(IEnumerable(T), Func(T, IEnumerable(T)))</a></td><td>
 Performs topological sort on *source*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_TopoSort__1_1">TopoSort(T)(IEnumerable(T), Func(T, IEnumerable(T)), IEqualityComparer(T))</a></td><td>
+Performs topological sort on *source*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_TopoSort__2">TopoSort(T, TKey)(IEnumerable(T), Func(T, IEnumerable(T)), Func(T, TKey))</a></td><td>
+Performs topological sort on *source*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_TopoSort__2_1">TopoSort(T, TKey)(IEnumerable(T), Func(T, IEnumerable(T)), Func(T, TKey), IEqualityComparer(TKey))</a></td><td>
 Performs topological sort on *source*.</td></tr></table>&nbsp;
 <a href="#enumerableextensions.toposort-method">Back to Top</a>
 

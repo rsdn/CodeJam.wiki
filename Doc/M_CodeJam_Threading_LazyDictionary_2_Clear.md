@@ -3,7 +3,7 @@
 
 Clears all created values
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Collections">CodeJam.Collections</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Threading">CodeJam.Threading</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 
 ## Syntax
 
@@ -28,4 +28,4 @@ member Clear : unit -> unit
 
 
 #### Reference
-<a href="T_CodeJam_Collections_LazyDictionary_2">LazyDictionary(TKey, TValue) Class</a><br /><a href="N_CodeJam_Collections">CodeJam.Collections Namespace</a><br />
+<a href="T_CodeJam_Threading_LazyDictionary_2">LazyDictionary(TKey, TValue) Class</a><br /><a href="N_CodeJam_Threading">CodeJam.Threading Namespace</a><br />
