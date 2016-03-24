@@ -1,7 +1,7 @@
 # Disposable.AnonymousDisposable Constructor 
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-Initializes a new instance of the <a href="T_CodeJam_Disposable_AnonymousDisposable">Disposable.AnonymousDisposable</a> class
+Initialize instance.
 
 **Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 
@@ -29,7 +29,7 @@ new :
 
 
 #### Parameters
-&nbsp;<dl><dt>disposeAction</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534741" target="_blank">System.Action</a><br />\[Missing <param name="disposeAction"/> documentation for "M:CodeJam.Disposable.AnonymousDisposable.#ctor(System.Action)"\]</dd></dl>
+&nbsp;<dl><dt>disposeAction</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534741" target="_blank">System.Action</a><br /></dd></dl>
 
 ## See Also
 

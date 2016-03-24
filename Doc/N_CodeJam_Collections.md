@@ -10,4 +10,10 @@ Various collections extensions.</td></tr><tr><td>![Public class](media/pubclass.
 Extensions for <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">IDictionary(TKey, TValue)</a></td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Collections_EnumerableExtensions">EnumerableExtensions</a></td><td>
 Extensions for <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable(T)</a></td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Collections_KeyEqualityComparer">KeyEqualityComparer</a></td><td>
 Provides static methods for creating <a href="T_CodeJam_Collections_KeyEqualityComparer_2">KeyEqualityComparer(T, TKey)</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Collections_KeyEqualityComparer_2">KeyEqualityComparer(T, TKey)</a></td><td>
-An implementation of the <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">IEqualityComparer(T)</a> interface for compare values by comparing their extracted key values.</td></tr></table>&nbsp;
+An implementation of the <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">IEqualityComparer(T)</a> interface for compare values by comparing their extracted key values.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Collections_LazyDictionary">LazyDictionary</a></td><td>
+Provides static methods for <a href="T_CodeJam_Collections_ILazyDictionary_2">ILazyDictionary(TKey, TValue)</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Collections_LazyDictionary_2">LazyDictionary(TKey, TValue)</a></td><td>
+Dictionary with lazy values initialization.</td></tr></table>
+
+## Interfaces
+&nbsp;<table><tr><th></th><th>Interface</th><th>Description</th></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="T_CodeJam_Collections_ILazyDictionary_2">ILazyDictionary(TKey, TValue)</a></td><td>
+Dictionary with lazy values initialization.</td></tr></table>&nbsp;
