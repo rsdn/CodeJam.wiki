@@ -1,4 +1,4 @@
-# ThreadingExtensions.Memoize(*TArg*, *TResult*) Method (Func(*TArg*, *TResult*), IEqualityComparer(*TArg*))
+# ThreadingExtensions.Memoize(*TArg*, *TResult*) Method (Func(*TArg*, *TResult*), IEqualityComparer(*TArg*), Boolean)
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Caches function value for specific argument.
@@ -11,7 +11,8 @@ Caches function value for specific argument.
 ``` C#
 public static Func<TArg, TResult> Memoize<TArg, TResult>(
 	this Func<TArg, TResult> func,
-	IEqualityComparer<TArg> comparer
+	IEqualityComparer<TArg> comparer,
+	bool threadSafe = false
 )
 
 ```
@@ -21,7 +22,8 @@ public static Func<TArg, TResult> Memoize<TArg, TResult>(
 <ExtensionAttribute>
 Public Shared Function Memoize(Of TArg, TResult) ( 
 	func As Func(Of TArg, TResult),
-	comparer As IEqualityComparer(Of TArg)
+	comparer As IEqualityComparer(Of TArg),
+	Optional threadSafe As Boolean = false
 ) As Func(Of TArg, TResult)
 ```
 
@@ -30,13 +32,18 @@ Public Shared Function Memoize(Of TArg, TResult) (
 [<ExtensionAttribute>]
 static member Memoize : 
         func : Func<'TArg, 'TResult> * 
-        comparer : IEqualityComparer<'TArg> -> Func<'TArg, 'TResult> 
+        comparer : IEqualityComparer<'TArg> * 
+        ?threadSafe : bool 
+(* Defaults:
+        let _threadSafe = defaultArg threadSafe false
+*)
+-> Func<'TArg, 'TResult> 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>func</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(*TArg*, *TResult*)<br />Function to memoize.</dd><dt>comparer</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">System.Collections.Generic.IEqualityComparer</a>(*TArg*)<br />Argument comparer</dd></dl>
+&nbsp;<dl><dt>func</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(*TArg*, *TResult*)<br />Function to memoize.</dd><dt>comparer</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">System.Collections.Generic.IEqualityComparer</a>(*TArg*)<br />Argument comparer</dd><dt>threadSafe (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />If true - returns thread safe implementation</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>TArg</dt><dd>Type of argument</dd><dt>TResult</dt><dd>Type of result</dd></dl>

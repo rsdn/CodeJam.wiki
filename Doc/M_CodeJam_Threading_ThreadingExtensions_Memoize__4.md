@@ -1,4 +1,4 @@
-# ThreadingExtensions.Memoize(*TArg1*, *TArg2*, *TArg3*, *TResult*) Method (Func(*TArg1*, *TArg2*, *TArg3*, *TResult*))
+# ThreadingExtensions.Memoize(*TArg1*, *TArg2*, *TArg3*, *TResult*) Method (Func(*TArg1*, *TArg2*, *TArg3*, *TResult*), Boolean)
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Caches function value for specific arguments.
@@ -10,7 +10,8 @@ Caches function value for specific arguments.
 **C#**<br />
 ``` C#
 public static Func<TArg1, TArg2, TArg3, TResult> Memoize<TArg1, TArg2, TArg3, TResult>(
-	this Func<TArg1, TArg2, TArg3, TResult> func
+	this Func<TArg1, TArg2, TArg3, TResult> func,
+	bool threadSafe = false
 )
 
 ```
@@ -19,7 +20,8 @@ public static Func<TArg1, TArg2, TArg3, TResult> Memoize<TArg1, TArg2, TArg3, TR
 ``` VB
 <ExtensionAttribute>
 Public Shared Function Memoize(Of TArg1, TArg2, TArg3, TResult) ( 
-	func As Func(Of TArg1, TArg2, TArg3, TResult)
+	func As Func(Of TArg1, TArg2, TArg3, TResult),
+	Optional threadSafe As Boolean = false
 ) As Func(Of TArg1, TArg2, TArg3, TResult)
 ```
 
@@ -27,13 +29,18 @@ Public Shared Function Memoize(Of TArg1, TArg2, TArg3, TResult) (
 ``` F#
 [<ExtensionAttribute>]
 static member Memoize : 
-        func : Func<'TArg1, 'TArg2, 'TArg3, 'TResult> -> Func<'TArg1, 'TArg2, 'TArg3, 'TResult> 
+        func : Func<'TArg1, 'TArg2, 'TArg3, 'TResult> * 
+        ?threadSafe : bool 
+(* Defaults:
+        let _threadSafe = defaultArg threadSafe false
+*)
+-> Func<'TArg1, 'TArg2, 'TArg3, 'TResult> 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>func</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549430" target="_blank">System.Func</a>(*TArg1*, *TArg2*, *TArg3*, *TResult*)<br />Function to memoize.</dd></dl>
+&nbsp;<dl><dt>func</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549430" target="_blank">System.Func</a>(*TArg1*, *TArg2*, *TArg3*, *TResult*)<br />Function to memoize.</dd><dt>threadSafe (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />If true - returns thread safe implementation</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>TArg1</dt><dd>Type of argument 1</dd><dt>TArg2</dt><dd>Type of argument 2</dd><dt>TArg3</dt><dd>Type of argument 3</dd><dt>TResult</dt><dd>Type of result</dd></dl>

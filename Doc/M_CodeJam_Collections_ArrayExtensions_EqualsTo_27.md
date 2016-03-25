@@ -1,4 +1,4 @@
-# ArrayExtensions.EqualsTo Method (UInt64[], UInt64[])
+# ArrayExtensions.EqualsTo Method (UInt32[], UInt32[])
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Returns true, if length and content of *a* equals *b*.
@@ -10,8 +10,8 @@ Returns true, if length and content of *a* equals *b*.
 **C#**<br />
 ``` C#
 public static bool EqualsTo(
-	this ulong[] a,
-	ulong[] b
+	this uint[] a,
+	uint[] b
 )
 ```
 
@@ -19,8 +19,8 @@ public static bool EqualsTo(
 ``` VB
 <ExtensionAttribute>
 Public Shared Function EqualsTo ( 
-	a As ULong(),
-	b As ULong()
+	a As UInteger(),
+	b As UInteger()
 ) As Boolean
 ```
 
@@ -28,17 +28,17 @@ Public Shared Function EqualsTo (
 ``` F#
 [<ExtensionAttribute>]
 static member EqualsTo : 
-        a : uint64[] * 
-        b : uint64[] -> bool 
+        a : uint32[] * 
+        b : uint32[] -> bool 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/06cf7918" target="_blank">System.UInt64</a>[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/06cf7918" target="_blank">System.UInt64</a>[]<br />The second array to compare.</dd></dl>
+&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ctys3981" target="_blank">System.UInt32</a>[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ctys3981" target="_blank">System.UInt32</a>[]<br />The second array to compare.</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:CodeJam.Collections.ArrayExtensions.EqualsTo(System.UInt64[],System.UInt64[])"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:CodeJam.Collections.ArrayExtensions.EqualsTo(System.UInt32[],System.UInt32[])"\]
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type . When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
