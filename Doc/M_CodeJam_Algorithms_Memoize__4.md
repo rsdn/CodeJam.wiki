@@ -1,9 +1,9 @@
-# ThreadingExtensions.Memoize(*TArg1*, *TArg2*, *TArg3*, *TResult*) Method (Func(*TArg1*, *TArg2*, *TArg3*, *TResult*), Boolean)
+# Algorithms.Memoize(*TArg1*, *TArg2*, *TArg3*, *TResult*) Method (Func(*TArg1*, *TArg2*, *TArg3*, *TResult*), Boolean)
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Caches function value for specific arguments.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Threading">CodeJam.Threading</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 
 ## Syntax
 
@@ -55,4 +55,4 @@ In Visual Basic and C#, you can call this method as an instance method on any ob
 
 
 #### Reference
-<a href="T_CodeJam_Threading_ThreadingExtensions">ThreadingExtensions Class</a><br /><a href="Overload_CodeJam_Threading_ThreadingExtensions_Memoize">Memoize Overload</a><br /><a href="N_CodeJam_Threading">CodeJam.Threading Namespace</a><br />
+<a href="T_CodeJam_Algorithms">Algorithms Class</a><br /><a href="Overload_CodeJam_Algorithms_Memoize">Memoize Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

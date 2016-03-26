@@ -1,9 +1,9 @@
-# ThreadingExtensions.Memoize(*TArg*, *TResult*) Method (Func(*TArg*, *TResult*), Boolean)
+# Algorithms.Memoize(*TArg*, *TResult*) Method (Func(*TArg*, *TResult*), IEqualityComparer(*TArg*), Boolean)
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Caches function value for specific argument.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Threading">CodeJam.Threading</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 
 ## Syntax
 
@@ -11,6 +11,7 @@ Caches function value for specific argument.
 ``` C#
 public static Func<TArg, TResult> Memoize<TArg, TResult>(
 	this Func<TArg, TResult> func,
+	IEqualityComparer<TArg> comparer,
 	bool threadSafe = false
 )
 
@@ -21,6 +22,7 @@ public static Func<TArg, TResult> Memoize<TArg, TResult>(
 <ExtensionAttribute>
 Public Shared Function Memoize(Of TArg, TResult) ( 
 	func As Func(Of TArg, TResult),
+	comparer As IEqualityComparer(Of TArg),
 	Optional threadSafe As Boolean = false
 ) As Func(Of TArg, TResult)
 ```
@@ -30,6 +32,7 @@ Public Shared Function Memoize(Of TArg, TResult) (
 [<ExtensionAttribute>]
 static member Memoize : 
         func : Func<'TArg, 'TResult> * 
+        comparer : IEqualityComparer<'TArg> * 
         ?threadSafe : bool 
 (* Defaults:
         let _threadSafe = defaultArg threadSafe false
@@ -40,7 +43,7 @@ static member Memoize :
 
 
 #### Parameters
-&nbsp;<dl><dt>func</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(*TArg*, *TResult*)<br />Function to memoize.</dd><dt>threadSafe (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />If true - returns thread safe implementation</dd></dl>
+&nbsp;<dl><dt>func</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(*TArg*, *TResult*)<br />Function to memoize.</dd><dt>comparer</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">System.Collections.Generic.IEqualityComparer</a>(*TArg*)<br />Argument comparer</dd><dt>threadSafe (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />If true - returns thread safe implementation</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>TArg</dt><dd>Type of argument</dd><dt>TResult</dt><dd>Type of result</dd></dl>
@@ -55,4 +58,4 @@ In Visual Basic and C#, you can call this method as an instance method on any ob
 
 
 #### Reference
-<a href="T_CodeJam_Threading_ThreadingExtensions">ThreadingExtensions Class</a><br /><a href="Overload_CodeJam_Threading_ThreadingExtensions_Memoize">Memoize Overload</a><br /><a href="N_CodeJam_Threading">CodeJam.Threading Namespace</a><br />
+<a href="T_CodeJam_Algorithms">Algorithms Class</a><br /><a href="Overload_CodeJam_Algorithms_Memoize">Memoize Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />
