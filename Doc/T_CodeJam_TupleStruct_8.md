@@ -1,7 +1,7 @@
 # TupleStruct(*T1*, *T2*, *T3*, *T4*, *T5*, *T6*, *T7*, *T8*) Structure
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-Creates a new 8-tuple.
+Represents a 8-tuple.
 
 **Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 

@@ -1,7 +1,7 @@
 # Fn(*T*).True Field
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-Gets the function that always returns true.
+The function that always returns true.
 
 **Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 

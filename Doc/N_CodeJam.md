@@ -20,13 +20,13 @@ Provides static methods for creating tuple structs.</td></tr></table>
 ## Structures
 &nbsp;<table><tr><th></th><th>Structure</th><th>Description</th></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_Disposable_AnonymousDisposable">Disposable.AnonymousDisposable</a></td><td><a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a> implementation that calls supplied action on <a href="M_CodeJam_Disposable_AnonymousDisposable_Dispose">Dispose()</a>.</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_Disposable_EmptyDisposable">Disposable.EmptyDisposable</a></td><td><a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a> implementation with no action on <a href="M_CodeJam_Disposable_EmptyDisposable_Dispose">Dispose()</a></td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_Option_1">Option(T)</a></td><td>
 Represents a value type that can be assigned null.</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_TupleStruct_2">TupleStruct(T1, T2)</a></td><td>
-Creates a new 2-tuple.</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_TupleStruct_3">TupleStruct(T1, T2, T3)</a></td><td>
-Creates a new 3-tuple.</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_TupleStruct_4">TupleStruct(T1, T2, T3, T4)</a></td><td>
-Creates a new 4-tuple.</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_TupleStruct_5">TupleStruct(T1, T2, T3, T4, T5)</a></td><td>
-Creates a new 5-tuple.</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_TupleStruct_6">TupleStruct(T1, T2, T3, T4, T5, T6)</a></td><td>
-Creates a new 6-tuple.</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_TupleStruct_7">TupleStruct(T1, T2, T3, T4, T5, T6, T7)</a></td><td>
-Creates a new 7-tuple.</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_TupleStruct_8">TupleStruct(T1, T2, T3, T4, T5, T6, T7, T8)</a></td><td>
-Creates a new 8-tuple.</td></tr></table>
+Represents a 2-tuple.</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_TupleStruct_3">TupleStruct(T1, T2, T3)</a></td><td>
+Represents a 3-tuple.</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_TupleStruct_4">TupleStruct(T1, T2, T3, T4)</a></td><td>
+Represents a 4-tuple.</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_TupleStruct_5">TupleStruct(T1, T2, T3, T4, T5)</a></td><td>
+Represents a 5-tuple.</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_TupleStruct_6">TupleStruct(T1, T2, T3, T4, T5, T6)</a></td><td>
+Represents a 6-tuple.</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_TupleStruct_7">TupleStruct(T1, T2, T3, T4, T5, T6, T7)</a></td><td>
+Represents a 7-tuple.</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_TupleStruct_8">TupleStruct(T1, T2, T3, T4, T5, T6, T7, T8)</a></td><td>
+Represents a 8-tuple.</td></tr></table>
 
 ## Enumerations
 &nbsp;<table><tr><th></th><th>Enumeration</th><th>Description</th></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_CodeJam_StringOrigin">StringOrigin</a></td><td>

@@ -1,7 +1,7 @@
 # TupleStruct(*T1*, *T2*, *T3*, *T4*) Structure
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-Creates a new 4-tuple.
+Represents a 4-tuple.
 
 **Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 
