@@ -6,10 +6,7 @@
 
 ## Classes
 &nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_IO_TempData">TempData</a></td><td>
-Methods to work with temporary data.</td></tr></table>
-
-## Structures
-&nbsp;<table><tr><th></th><th>Structure</th><th>Description</th></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_IO_TempData_TempDir">TempData.TempDir</a></td><td>
-Temp directory.</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_IO_TempData_TempFile">TempData.TempFile</a></td><td>
-Temp file.</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_IO_TempData_TempStream">TempData.TempStream</a></td><td>
-Temp stream handle.</td></tr></table>&nbsp;
+Methods to work with temporary data.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_IO_TempData_TempBase">TempData.TempBase</a></td><td>
+Base class for temp file|directory objects. Contains logic to proof the removal will be performed even on resource leak.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_IO_TempData_TempDirectory">TempData.TempDirectory</a></td><td>
+Wraps reference on a temp directory meant to be deleted on dispose</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_IO_TempData_TempFile">TempData.TempFile</a></td><td>
+Wraps reference on a temp file meant to be deleted on dispose</td></tr></table>&nbsp;

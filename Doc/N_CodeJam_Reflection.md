@@ -5,7 +5,8 @@
 
 
 ## Classes
-&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Reflection_EnumHelper">EnumHelper</a></td><td>
+&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Reflection_AssemblyExtensions">AssemblyExtensions</a></td><td>
+The <a href="http://msdn2.microsoft.com/en-us/library/xbe1wdx9" target="_blank">Assembly</a> extensions.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Reflection_EnumHelper">EnumHelper</a></td><td>
 Helper methods for enumeration.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Reflection_ExpressionHelper">ExpressionHelper</a></td><td>
 Provides a helper class to get the property, field, ctor or method from an expression.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Reflection_InfoOf">InfoOf</a></td><td>
 Provides a helper class to get the property, field, ctor or method from an expression.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Reflection_InfoOf_1">InfoOf(T)</a></td><td>

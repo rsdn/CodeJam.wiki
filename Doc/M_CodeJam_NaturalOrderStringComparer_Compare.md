@@ -1,7 +1,7 @@
-# NaturalOrderStringComparer.Compare Method 
+# NaturalOrderStringComparer.Compare Method (String, String)
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-\[Missing <summary> documentation for "M:CodeJam.NaturalOrderStringComparer.Compare(System.String,System.String)"\]
+Compares two objects and returns a value indicating whether one is less than, equal to, or greater than the other.
 
 **Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 
@@ -33,13 +33,13 @@ static member Compare :
 
 
 #### Parameters
-&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="a"/> documentation for "M:CodeJam.NaturalOrderStringComparer.Compare(System.String,System.String)"\]</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="b"/> documentation for "M:CodeJam.NaturalOrderStringComparer.Compare(System.String,System.String)"\]</dd></dl>
+&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The first object to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The second object to compare.</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />\[Missing <returns> documentation for "M:CodeJam.NaturalOrderStringComparer.Compare(System.String,System.String)"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />A signed integer that indicates the relative values of *a* and *b*, as shown in the following table. Value Meaning Less than zero *a* is less than *b*. Zero *a* equals *b*. Greater than zero *a* is greater than *b*.
 
 ## See Also
 
 
 #### Reference
-<a href="T_CodeJam_NaturalOrderStringComparer">NaturalOrderStringComparer Class</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />
+<a href="T_CodeJam_NaturalOrderStringComparer">NaturalOrderStringComparer Class</a><br /><a href="Overload_CodeJam_NaturalOrderStringComparer_Compare">Compare Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

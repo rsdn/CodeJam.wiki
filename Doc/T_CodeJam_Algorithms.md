@@ -59,7 +59,19 @@ Caches function value for specific argument.</td></tr><tr><td>![Public method](m
 Caches function value for specific arguments.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Algorithms_Memoize__4">Memoize(TArg1, TArg2, TArg3, TResult)(Func(TArg1, TArg2, TArg3, TResult), Boolean)</a></td><td>
 Caches function value for specific arguments.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Algorithms_Memoize__5">Memoize(TArg1, TArg2, TArg3, TArg4, TResult)(Func(TArg1, TArg2, TArg3, TArg4, TResult), Boolean)</a></td><td>
 Caches function value for specific arguments.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Algorithms_Memoize__6">Memoize(TArg1, TArg2, TArg3, TArg4, TArg5, TResult)(Func(TArg1, TArg2, TArg3, TArg4, TArg5, TResult), Boolean)</a></td><td>
-Caches function value for specific arguments.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Algorithms_Swap__1">Swap(T)</a></td><td>
+Caches function value for specific arguments.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Algorithms_PartitionPoint__1_2">PartitionPoint(T)(IList(T), Predicate(T))</a></td><td>
+Returns the index i in the range [0, list.Count - 1] such that predicate(list[j]) = true for j < i and predicate(list[k]) = false for k >= i or list.Count if no such i exists 
+
+## Remarks
+The list should be partitioned according to the predicate</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Algorithms_PartitionPoint__1_1">PartitionPoint(T)(IList(T), Int32, Predicate(T))</a></td><td>
+Returns the index i in the range [from, list.Count - 1] such that predicate(list[j]) = true for j < i and predicate(list[k]) = false for k >= i or list.Count if no such i exists 
+
+## Remarks
+The list should be partitioned according to the predicate</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Algorithms_PartitionPoint__1">PartitionPoint(T)(IList(T), Int32, Int32, Predicate(T))</a></td><td>
+Returns the index i in the range [from, to - 1] such that predicate(list[j]) = true for j < i and predicate(list[k]) = false for k >= i or "to" if no such i exists 
+
+## Remarks
+The list should be partitioned according to the predicate</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Algorithms_Swap__1">Swap(T)</a></td><td>
 Swaps two objects</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Algorithms_UpperBound__1">UpperBound(TElement)(IList(TElement), TElement)</a></td><td>
 Returns the minimum index i in the range [0, list.Count - 1] such that list[i] > value or list.Count if no such i exists 
 

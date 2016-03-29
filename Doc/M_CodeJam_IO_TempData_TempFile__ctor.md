@@ -35,4 +35,4 @@ new :
 
 
 #### Reference
-<a href="T_CodeJam_IO_TempData_TempFile">TempData.TempFile Structure</a><br /><a href="N_CodeJam_IO">CodeJam.IO Namespace</a><br />
+<a href="T_CodeJam_IO_TempData_TempFile">TempData.TempFile Class</a><br /><a href="N_CodeJam_IO">CodeJam.IO Namespace</a><br />

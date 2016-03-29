@@ -1,0 +1,46 @@
+# HashCode.CombineValues(*T*) Method (*T*[])
+ _**\[This is preliminary documentation and is subject to change.\]**_
+
+Combines hash codes.
+
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static int CombineValues<T>(
+	T[] values
+)
+
+```
+
+**VB**<br />
+``` VB
+Public Shared Function CombineValues(Of T) ( 
+	values As T()
+) As Integer
+```
+
+**F#**<br />
+``` F#
+static member CombineValues : 
+        values : 'T[] -> int 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>values</dt><dd>Type: *T*[]<br />The collection to combine hash codes.</dd></dl>
+
+#### Type Parameters
+&nbsp;<dl><dt>T</dt><dd /></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />Combined hash code.
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_HashCode">HashCode Class</a><br /><a href="Overload_CodeJam_HashCode_CombineValues">CombineValues Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

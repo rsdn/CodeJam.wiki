@@ -5,10 +5,11 @@ The <a href="T_CodeJam_IO_TempData">TempData</a> type exposes the following memb
 
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_IO_TempData_GetDir">GetDir</a></td><td>
-Creates temp directory and returns <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a> to free it.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_IO_TempData_GetFile">GetFile()</a></td><td>
-Creates temp file and return disposable handle.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_IO_TempData_GetFile_1">GetFile(String, String)</a></td><td>
-Creates temp file and return disposable handle.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_IO_TempData_GetStream">GetStream</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_IO_TempData_CreateDirectory">CreateDirectory</a></td><td>
+Creates temp directory and returns <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a> to free it.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_IO_TempData_CreateFile">CreateFile()</a></td><td>
+Creates temp file and return disposable handle.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_IO_TempData_CreateFile_1">CreateFile(String, String)</a></td><td>
+Creates temp file and return disposable handle.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_IO_TempData_CreateFileStream">CreateFileStream(FileAccess)</a></td><td>
+Creates stream and returns disposable handler.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_IO_TempData_CreateFileStream_1">CreateFileStream(String, String, FileAccess)</a></td><td>
 Creates stream and returns disposable handler.</td></tr></table>&nbsp;
 <a href="#tempdata-methods">Back to Top</a>
 
