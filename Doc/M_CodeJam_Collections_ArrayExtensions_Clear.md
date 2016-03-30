@@ -10,7 +10,7 @@ Sets all elements in an <a href="http://msdn2.microsoft.com/en-us/library/czz5hk
 **C#**<br />
 ``` C#
 public static void Clear(
-	this Array array
+	[NotNullAttribute] this Array array
 )
 ```
 
@@ -18,7 +18,7 @@ public static void Clear(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub Clear ( 
-	array As Array
+	<NotNullAttribute> array As Array
 )
 ```
 
@@ -26,7 +26,7 @@ Public Shared Sub Clear (
 ``` F#
 [<ExtensionAttribute>]
 static member Clear : 
-        array : Array -> unit 
+        [<NotNullAttribute>] array : Array -> unit 
 
 ```
 

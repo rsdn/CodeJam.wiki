@@ -9,8 +9,10 @@ Casts the specified sequence to array if possible, or creates an array from.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static T[] AsArray<T>(
-	this IEnumerable<T> source
+	[NotNullAttribute][InstantHandleAttribute] this IEnumerable<T> source
 )
 
 ```
@@ -18,16 +20,20 @@ public static T[] AsArray<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function AsArray(Of T) ( 
-	source As IEnumerable(Of T)
+	<NotNullAttribute><InstantHandleAttribute> source As IEnumerable(Of T)
 ) As T()
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member AsArray : 
-        source : IEnumerable<'T> -> 'T[] 
+        [<NotNullAttribute>][<InstantHandleAttribute>] source : IEnumerable<'T> -> 'T[] 
 
 ```
 

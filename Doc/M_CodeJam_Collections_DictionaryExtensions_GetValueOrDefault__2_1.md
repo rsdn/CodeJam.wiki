@@ -9,8 +9,9 @@ Returns value associated with *key*, or default(TValue) if key does not exists i
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static TValue GetValueOrDefault<TKey, TValue>(
-	this IDictionary<TKey, TValue> dictionary,
+	[NotNullAttribute] this IDictionary<TKey, TValue> dictionary,
 	TKey key
 )
 
@@ -19,8 +20,9 @@ public static TValue GetValueOrDefault<TKey, TValue>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function GetValueOrDefault(Of TKey, TValue) ( 
-	dictionary As IDictionary(Of TKey, TValue),
+	<NotNullAttribute> dictionary As IDictionary(Of TKey, TValue),
 	key As TKey
 ) As TValue
 ```
@@ -28,8 +30,9 @@ Public Shared Function GetValueOrDefault(Of TKey, TValue) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member GetValueOrDefault : 
-        dictionary : IDictionary<'TKey, 'TValue> * 
+        [<NotNullAttribute>] dictionary : IDictionary<'TKey, 'TValue> * 
         key : 'TKey -> 'TValue 
 
 ```

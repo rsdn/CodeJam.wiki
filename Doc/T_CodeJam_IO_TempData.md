@@ -12,11 +12,13 @@ Methods to work with temporary data.
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class TempData
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public NotInheritable Class TempData
 ```
 
@@ -24,6 +26,7 @@ Public NotInheritable Class TempData
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
+[<PublicAPIAttribute>]
 type TempData =  class end
 ```
 

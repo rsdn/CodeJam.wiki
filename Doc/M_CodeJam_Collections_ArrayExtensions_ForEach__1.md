@@ -10,8 +10,8 @@ Performs the specified action on each element of the specified array.
 **C#**<br />
 ``` C#
 public static void ForEach<T>(
-	this T[] array,
-	Action<T> action
+	[NotNullAttribute] this T[] array,
+	[NotNullAttribute][InstantHandleAttribute] Action<T> action
 )
 
 ```
@@ -20,8 +20,8 @@ public static void ForEach<T>(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub ForEach(Of T) ( 
-	array As T(),
-	action As Action(Of T)
+	<NotNullAttribute> array As T(),
+	<NotNullAttribute><InstantHandleAttribute> action As Action(Of T)
 )
 ```
 
@@ -29,8 +29,8 @@ Public Shared Sub ForEach(Of T) (
 ``` F#
 [<ExtensionAttribute>]
 static member ForEach : 
-        array : 'T[] * 
-        action : Action<'T> -> unit 
+        [<NotNullAttribute>] array : 'T[] * 
+        [<NotNullAttribute>][<InstantHandleAttribute>] action : Action<'T> -> unit 
 
 ```
 

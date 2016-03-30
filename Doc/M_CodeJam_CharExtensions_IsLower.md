@@ -9,6 +9,7 @@ Infix form of <a href="http://msdn2.microsoft.com/en-us/library/d1x97616" target
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static bool IsLower(
 	this char chr
 )
@@ -17,6 +18,7 @@ public static bool IsLower(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function IsLower ( 
 	chr As Char
 ) As Boolean
@@ -25,6 +27,7 @@ Public Shared Function IsLower (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member IsLower : 
         chr : char -> bool 
 

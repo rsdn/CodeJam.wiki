@@ -9,9 +9,10 @@ Ensures that *arg* != `null`
 
 **C#**<br />
 ``` C#
+[AssertionMethodAttribute]
 public static void NotNull<T>(
-	Nullable<T> arg,
-	string argName
+	[CanBeNullAttribute] Nullable<T> arg,
+	[NotNullAttribute][InvokerParameterNameAttribute] string argName
 )
 where T : struct, new()
 
@@ -19,17 +20,19 @@ where T : struct, new()
 
 **VB**<br />
 ``` VB
+<AssertionMethodAttribute>
 Public Shared Sub NotNull(Of T As {Structure, New}) ( 
-	arg As Nullable(Of T),
-	argName As String
+	<CanBeNullAttribute> arg As Nullable(Of T),
+	<NotNullAttribute><InvokerParameterNameAttribute> argName As String
 )
 ```
 
 **F#**<br />
 ``` F#
+[<AssertionMethodAttribute>]
 static member NotNull : 
-        arg : Nullable<'T> * 
-        argName : string -> unit  when 'T : struct, new()
+        [<CanBeNullAttribute>] arg : Nullable<'T> * 
+        [<NotNullAttribute>][<InvokerParameterNameAttribute>] argName : string -> unit  when 'T : struct, new()
 
 ```
 

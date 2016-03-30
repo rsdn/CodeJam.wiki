@@ -9,17 +9,23 @@ Retrieves an array of the names of the constants in a specified enumeration.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static string[] GetNames<T>()
 
 ```
 
 **VB**<br />
 ``` VB
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function GetNames(Of T) As String()
 ```
 
 **F#**<br />
 ``` F#
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member GetNames : unit -> string[] 
 
 ```

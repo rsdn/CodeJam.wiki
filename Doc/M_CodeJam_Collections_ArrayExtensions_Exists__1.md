@@ -9,9 +9,10 @@ Determines whether the specified array contains elements that match the conditio
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static bool Exists<T>(
-	this T[] array,
-	Predicate<T> match
+	[NotNullAttribute] this T[] array,
+	[NotNullAttribute][InstantHandleAttribute] Predicate<T> match
 )
 
 ```
@@ -19,18 +20,20 @@ public static bool Exists<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function Exists(Of T) ( 
-	array As T(),
-	match As Predicate(Of T)
+	<NotNullAttribute> array As T(),
+	<NotNullAttribute><InstantHandleAttribute> match As Predicate(Of T)
 ) As Boolean
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member Exists : 
-        array : 'T[] * 
-        match : Predicate<'T> -> bool 
+        [<NotNullAttribute>] array : 'T[] * 
+        [<NotNullAttribute>][<InstantHandleAttribute>] match : Predicate<'T> -> bool 
 
 ```
 

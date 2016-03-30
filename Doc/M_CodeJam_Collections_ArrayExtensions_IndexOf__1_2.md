@@ -9,8 +9,9 @@ Searches for the specified object and returns the index of the first occurrence 
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static int IndexOf<T>(
-	this T[] array,
+	[NotNullAttribute] this T[] array,
 	T value,
 	int startIndex,
 	int count
@@ -21,8 +22,9 @@ public static int IndexOf<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function IndexOf(Of T) ( 
-	array As T(),
+	<NotNullAttribute> array As T(),
 	value As T,
 	startIndex As Integer,
 	count As Integer
@@ -32,8 +34,9 @@ Public Shared Function IndexOf(Of T) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member IndexOf : 
-        array : 'T[] * 
+        [<NotNullAttribute>] array : 'T[] * 
         value : 'T * 
         startIndex : int * 
         count : int -> int 

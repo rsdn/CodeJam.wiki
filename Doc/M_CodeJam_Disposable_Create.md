@@ -9,22 +9,25 @@ Creates <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_bla
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static Disposable.AnonymousDisposable Create(
-	Action disposeAction
+	[NotNullAttribute] Action disposeAction
 )
 ```
 
 **VB**<br />
 ``` VB
+<PureAttribute>
 Public Shared Function Create ( 
-	disposeAction As Action
+	<NotNullAttribute> disposeAction As Action
 ) As Disposable.AnonymousDisposable
 ```
 
 **F#**<br />
 ``` F#
+[<PureAttribute>]
 static member Create : 
-        disposeAction : Action -> Disposable.AnonymousDisposable 
+        [<NotNullAttribute>] disposeAction : Action -> Disposable.AnonymousDisposable 
 
 ```
 

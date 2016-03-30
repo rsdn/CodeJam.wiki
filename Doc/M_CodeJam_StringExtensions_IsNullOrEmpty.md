@@ -9,24 +9,30 @@ Infix form of <a href="http://msdn2.microsoft.com/en-us/library/490acw3e" target
 
 **C#**<br />
 ``` C#
+[PureAttribute]
+[ContractAnnotationAttribute("str:null => true")]
 public static bool IsNullOrEmpty(
-	this string str
+	[CanBeNullAttribute] this string str
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
+<ContractAnnotationAttribute("str:null => true")>
 Public Shared Function IsNullOrEmpty ( 
-	str As String
+	<CanBeNullAttribute> str As String
 ) As Boolean
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
+[<ContractAnnotationAttribute("str:null => true")>]
 static member IsNullOrEmpty : 
-        str : string -> bool 
+        [<CanBeNullAttribute>] str : string -> bool 
 
 ```
 

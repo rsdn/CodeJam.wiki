@@ -10,7 +10,7 @@ Sorts the elements in an entire <a href="http://msdn2.microsoft.com/en-us/librar
 **C#**<br />
 ``` C#
 public static void Sort<T>(
-	this T[] array
+	[NotNullAttribute] this T[] array
 )
 
 ```
@@ -19,7 +19,7 @@ public static void Sort<T>(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub Sort(Of T) ( 
-	array As T()
+	<NotNullAttribute> array As T()
 )
 ```
 
@@ -27,7 +27,7 @@ Public Shared Sub Sort(Of T) (
 ``` F#
 [<ExtensionAttribute>]
 static member Sort : 
-        array : 'T[] -> unit 
+        [<NotNullAttribute>] array : 'T[] -> unit 
 
 ```
 

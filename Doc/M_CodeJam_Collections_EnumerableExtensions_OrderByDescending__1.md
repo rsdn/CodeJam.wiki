@@ -9,8 +9,10 @@ Sorts the elements of a sequence in descending order.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static IOrderedEnumerable<TSource> OrderByDescending<TSource>(
-	this IEnumerable<TSource> source
+	[NotNullAttribute] this IEnumerable<TSource> source
 )
 
 ```
@@ -18,16 +20,20 @@ public static IOrderedEnumerable<TSource> OrderByDescending<TSource>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function OrderByDescending(Of TSource) ( 
-	source As IEnumerable(Of TSource)
+	<NotNullAttribute> source As IEnumerable(Of TSource)
 ) As IOrderedEnumerable(Of TSource)
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member OrderByDescending : 
-        source : IEnumerable<'TSource> -> IOrderedEnumerable<'TSource> 
+        [<NotNullAttribute>] source : IEnumerable<'TSource> -> IOrderedEnumerable<'TSource> 
 
 ```
 

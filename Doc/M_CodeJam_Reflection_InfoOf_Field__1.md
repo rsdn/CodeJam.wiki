@@ -9,23 +9,29 @@ Returns the field.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static FieldInfo Field<TValue>(
-	Expression<Func<TValue>> expression
+	[NotNullAttribute] Expression<Func<TValue>> expression
 )
 
 ```
 
 **VB**<br />
 ``` VB
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function Field(Of TValue) ( 
-	expression As Expression(Of Func(Of TValue))
+	<NotNullAttribute> expression As Expression(Of Func(Of TValue))
 ) As FieldInfo
 ```
 
 **F#**<br />
 ``` F#
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member Field : 
-        expression : Expression<Func<'TValue>> -> FieldInfo 
+        [<NotNullAttribute>] expression : Expression<Func<'TValue>> -> FieldInfo 
 
 ```
 

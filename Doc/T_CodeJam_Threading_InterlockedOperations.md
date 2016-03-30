@@ -12,11 +12,13 @@ Provides a helper class for initializing a values in a thread-safe manner.
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class InterlockedOperations
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public NotInheritable Class InterlockedOperations
 ```
 
@@ -24,6 +26,7 @@ Public NotInheritable Class InterlockedOperations
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
+[<PublicAPIAttribute>]
 type InterlockedOperations =  class end
 ```
 

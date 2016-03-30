@@ -9,27 +9,33 @@ Concatenates all the elements of a string array, using the specified separator b
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static string Join(
-	this string[] values,
-	string separator
+	[NotNullAttribute] this string[] values,
+	[CanBeNullAttribute] string separator
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function Join ( 
-	values As String(),
-	separator As String
+	<NotNullAttribute> values As String(),
+	<CanBeNullAttribute> separator As String
 ) As String
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member Join : 
-        values : string[] * 
-        separator : string -> string 
+        [<NotNullAttribute>] values : string[] * 
+        [<CanBeNullAttribute>] separator : string -> string 
 
 ```
 

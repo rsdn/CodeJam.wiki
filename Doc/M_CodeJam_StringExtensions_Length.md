@@ -9,24 +9,27 @@ Returns length of argument, even if argument is null.
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static int Length(
-	this string str
+	[CanBeNullAttribute] this string str
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function Length ( 
-	str As String
+	<CanBeNullAttribute> str As String
 ) As Integer
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member Length : 
-        str : string -> int 
+        [<CanBeNullAttribute>] str : string -> int 
 
 ```
 

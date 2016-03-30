@@ -9,24 +9,27 @@ Tries to enter the lock in write mode.
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static ReaderWriterLockSlimExtensions.WriteLockScope GetWriteLock(
-	this ReaderWriterLockSlim readerWriterLock
+	[NotNullAttribute] this ReaderWriterLockSlim readerWriterLock
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function GetWriteLock ( 
-	readerWriterLock As ReaderWriterLockSlim
+	<NotNullAttribute> readerWriterLock As ReaderWriterLockSlim
 ) As ReaderWriterLockSlimExtensions.WriteLockScope
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member GetWriteLock : 
-        readerWriterLock : ReaderWriterLockSlim -> ReaderWriterLockSlimExtensions.WriteLockScope 
+        [<NotNullAttribute>] readerWriterLock : ReaderWriterLockSlim -> ReaderWriterLockSlimExtensions.WriteLockScope 
 
 ```
 

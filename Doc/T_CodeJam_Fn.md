@@ -12,11 +12,13 @@
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class Fn
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public NotInheritable Class Fn
 ```
 
@@ -24,6 +26,7 @@ Public NotInheritable Class Fn
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
+[<PublicAPIAttribute>]
 type Fn =  class end
 ```
 

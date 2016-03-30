@@ -9,22 +9,28 @@ Returns the method.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static MethodInfo GetMethod(
-	LambdaExpression expression
+	[NotNullAttribute] LambdaExpression expression
 )
 ```
 
 **VB**<br />
 ``` VB
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function GetMethod ( 
-	expression As LambdaExpression
+	<NotNullAttribute> expression As LambdaExpression
 ) As MethodInfo
 ```
 
 **F#**<br />
 ``` F#
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member GetMethod : 
-        expression : LambdaExpression -> MethodInfo 
+        [<NotNullAttribute>] expression : LambdaExpression -> MethodInfo 
 
 ```
 

@@ -9,24 +9,30 @@ Returns directory part of path to assembly *assembly* file.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static string GetAssemblyDirectory(
-	this Assembly assembly
+	[NotNullAttribute] this Assembly assembly
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function GetAssemblyDirectory ( 
-	assembly As Assembly
+	<NotNullAttribute> assembly As Assembly
 ) As String
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member GetAssemblyDirectory : 
-        assembly : Assembly -> string 
+        [<NotNullAttribute>] assembly : Assembly -> string 
 
 ```
 

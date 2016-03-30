@@ -9,22 +9,28 @@ Returns the contsructor.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static ConstructorInfo GetConstructor(
-	LambdaExpression expression
+	[NotNullAttribute] LambdaExpression expression
 )
 ```
 
 **VB**<br />
 ``` VB
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function GetConstructor ( 
-	expression As LambdaExpression
+	<NotNullAttribute> expression As LambdaExpression
 ) As ConstructorInfo
 ```
 
 **F#**<br />
 ``` F#
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member GetConstructor : 
-        expression : LambdaExpression -> ConstructorInfo 
+        [<NotNullAttribute>] expression : LambdaExpression -> ConstructorInfo 
 
 ```
 

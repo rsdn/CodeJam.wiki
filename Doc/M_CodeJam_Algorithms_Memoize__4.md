@@ -9,8 +9,10 @@ Caches function value for specific arguments.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static Func<TArg1, TArg2, TArg3, TResult> Memoize<TArg1, TArg2, TArg3, TResult>(
-	this Func<TArg1, TArg2, TArg3, TResult> func,
+	[NotNullAttribute] this Func<TArg1, TArg2, TArg3, TResult> func,
 	bool threadSafe = false
 )
 
@@ -19,8 +21,10 @@ public static Func<TArg1, TArg2, TArg3, TResult> Memoize<TArg1, TArg2, TArg3, TR
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function Memoize(Of TArg1, TArg2, TArg3, TResult) ( 
-	func As Func(Of TArg1, TArg2, TArg3, TResult),
+	<NotNullAttribute> func As Func(Of TArg1, TArg2, TArg3, TResult),
 	Optional threadSafe As Boolean = false
 ) As Func(Of TArg1, TArg2, TArg3, TResult)
 ```
@@ -28,8 +32,10 @@ Public Shared Function Memoize(Of TArg1, TArg2, TArg3, TResult) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member Memoize : 
-        func : Func<'TArg1, 'TArg2, 'TArg3, 'TResult> * 
+        [<NotNullAttribute>] func : Func<'TArg1, 'TArg2, 'TArg3, 'TResult> * 
         ?threadSafe : bool 
 (* Defaults:
         let _threadSafe = defaultArg threadSafe false

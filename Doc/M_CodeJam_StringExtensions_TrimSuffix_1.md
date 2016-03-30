@@ -9,30 +9,36 @@ Trims *str* suffix if it equals to *suffix*.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static string TrimSuffix(
-	this string str,
-	string suffix,
-	IEqualityComparer<string> comparer
+	[NotNullAttribute] this string str,
+	[CanBeNullAttribute] string suffix,
+	[NotNullAttribute] IEqualityComparer<string> comparer
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function TrimSuffix ( 
-	str As String,
-	suffix As String,
-	comparer As IEqualityComparer(Of String)
+	<NotNullAttribute> str As String,
+	<CanBeNullAttribute> suffix As String,
+	<NotNullAttribute> comparer As IEqualityComparer(Of String)
 ) As String
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member TrimSuffix : 
-        str : string * 
-        suffix : string * 
-        comparer : IEqualityComparer<string> -> string 
+        [<NotNullAttribute>] str : string * 
+        [<CanBeNullAttribute>] suffix : string * 
+        [<NotNullAttribute>] comparer : IEqualityComparer<string> -> string 
 
 ```
 

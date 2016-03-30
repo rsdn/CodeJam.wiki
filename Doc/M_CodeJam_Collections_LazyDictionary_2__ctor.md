@@ -10,21 +10,21 @@ Initialize instance.
 **C#**<br />
 ``` C#
 public LazyDictionary(
-	Func<TKey, TValue> valueFactory
+	[NotNullAttribute] Func<TKey, TValue> valueFactory
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Sub New ( 
-	valueFactory As Func(Of TKey, TValue)
+	<NotNullAttribute> valueFactory As Func(Of TKey, TValue)
 )
 ```
 
 **F#**<br />
 ``` F#
 new : 
-        valueFactory : Func<'TKey, 'TValue> -> LazyDictionary
+        [<NotNullAttribute>] valueFactory : Func<'TKey, 'TValue> -> LazyDictionary
 ```
 
 

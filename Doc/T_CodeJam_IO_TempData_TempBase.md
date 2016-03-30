@@ -12,12 +12,14 @@ Base class for temp file|directory objects. Contains logic to proof the removal 
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public abstract class TempBase : CriticalFinalizerObject, 
 	IDisposable
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public MustInherit Class TempBase
 	Inherits CriticalFinalizerObject
 	Implements IDisposable
@@ -26,6 +28,7 @@ Public MustInherit Class TempBase
 **F#**<br />
 ``` F#
 [<AbstractClassAttribute>]
+[<PublicAPIAttribute>]
 type TempBase =  
     class
         inherit CriticalFinalizerObject
@@ -47,7 +50,8 @@ Temp path.</td></tr></table>&nbsp;
 <a href="#tempdata.tempbase-class">Back to Top</a>
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_IO_TempData_TempBase_Dispose">Dispose()</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_CodeJam_IO_TempData_TempBase_AssertNotDisposed">AssertNotDisposed</a></td><td>
+Assertion on object dispose</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_IO_TempData_TempBase_Dispose">Dispose()</a></td><td>
 Delete the temp file|directory</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_CodeJam_IO_TempData_TempBase_Dispose_1">Dispose(Boolean)</a></td><td>
 Dispose pattern implementation - overridable part</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_CodeJam_IO_TempData_TempBase_DisposePath">DisposePath</a></td><td>
 Temp path disposal</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>

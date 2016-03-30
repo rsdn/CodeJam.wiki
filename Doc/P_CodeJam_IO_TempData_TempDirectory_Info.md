@@ -9,17 +9,20 @@ DirectoryInfo object
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
 public DirectoryInfo Info { get; }
 ```
 
 **VB**<br />
 ``` VB
+<NotNullAttribute>
 Public ReadOnly Property Info As DirectoryInfo
 	Get
 ```
 
 **F#**<br />
 ``` F#
+[<NotNullAttribute>]
 member Info : DirectoryInfo with get
 
 ```

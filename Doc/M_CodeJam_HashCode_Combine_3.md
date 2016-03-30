@@ -9,6 +9,7 @@ Combines hash codes.
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static int Combine(
 	int h1,
 	int h2,
@@ -20,6 +21,7 @@ public static int Combine(
 
 **VB**<br />
 ``` VB
+<PureAttribute>
 Public Shared Function Combine ( 
 	h1 As Integer,
 	h2 As Integer,
@@ -31,6 +33,7 @@ Public Shared Function Combine (
 
 **F#**<br />
 ``` F#
+[<PureAttribute>]
 static member Combine : 
         h1 : int * 
         h2 : int * 

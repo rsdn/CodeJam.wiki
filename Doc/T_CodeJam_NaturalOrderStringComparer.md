@@ -12,17 +12,20 @@ String comparisons using a "natural order" algorithm.
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public class NaturalOrderStringComparer : IComparer<string>
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public Class NaturalOrderStringComparer
 	Implements IComparer(Of String)
 ```
 
 **F#**<br />
 ``` F#
+[<PublicAPIAttribute>]
 type NaturalOrderStringComparer =  
     class
         interface IComparer<string>

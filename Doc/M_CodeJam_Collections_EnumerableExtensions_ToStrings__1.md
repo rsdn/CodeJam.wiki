@@ -9,8 +9,10 @@ Returns string representations of *source* items.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static IEnumerable<string> ToStrings<T>(
-	this IEnumerable<T> source
+	[NotNullAttribute] this IEnumerable<T> source
 )
 
 ```
@@ -18,16 +20,20 @@ public static IEnumerable<string> ToStrings<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function ToStrings(Of T) ( 
-	source As IEnumerable(Of T)
+	<NotNullAttribute> source As IEnumerable(Of T)
 ) As IEnumerable(Of String)
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member ToStrings : 
-        source : IEnumerable<'T> -> IEnumerable<string> 
+        [<NotNullAttribute>] source : IEnumerable<'T> -> IEnumerable<string> 
 
 ```
 

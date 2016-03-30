@@ -9,10 +9,11 @@ Calls *someFunc* if *option* has value, and *noneFunc* otherwise.
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static TResult Match<T, TResult>(
 	this Option<T> option,
-	Func<Option<T>, TResult> someFunc,
-	Func<TResult> noneFunc
+	[InstantHandleAttribute] Func<Option<T>, TResult> someFunc,
+	[InstantHandleAttribute] Func<TResult> noneFunc
 )
 
 ```
@@ -20,20 +21,22 @@ public static TResult Match<T, TResult>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function Match(Of T, TResult) ( 
 	option As Option(Of T),
-	someFunc As Func(Of Option(Of T), TResult),
-	noneFunc As Func(Of TResult)
+	<InstantHandleAttribute> someFunc As Func(Of Option(Of T), TResult),
+	<InstantHandleAttribute> noneFunc As Func(Of TResult)
 ) As TResult
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member Match : 
         option : Option<'T> * 
-        someFunc : Func<Option<'T>, 'TResult> * 
-        noneFunc : Func<'TResult> -> 'TResult 
+        [<InstantHandleAttribute>] someFunc : Func<Option<'T>, 'TResult> * 
+        [<InstantHandleAttribute>] noneFunc : Func<'TResult> -> 'TResult 
 
 ```
 

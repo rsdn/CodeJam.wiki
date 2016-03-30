@@ -9,8 +9,10 @@ Returns an array of custom attributes defined on this *member*, identified by ty
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static T[] GetCustomAttributes<T>(
-	this ICustomAttributeProvider member,
+	[NotNullAttribute] this ICustomAttributeProvider member,
 	bool inherit = false
 )
 where T : Attribute
@@ -20,8 +22,10 @@ where T : Attribute
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function GetCustomAttributes(Of T As Attribute) ( 
-	member As ICustomAttributeProvider,
+	<NotNullAttribute> member As ICustomAttributeProvider,
 	Optional inherit As Boolean = false
 ) As T()
 ```
@@ -29,8 +33,10 @@ Public Shared Function GetCustomAttributes(Of T As Attribute) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member GetCustomAttributes : 
-        member : ICustomAttributeProvider * 
+        [<NotNullAttribute>] member : ICustomAttributeProvider * 
         ?inherit : bool 
 (* Defaults:
         let _inherit = defaultArg inherit false

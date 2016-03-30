@@ -9,6 +9,7 @@ The RAII object to automatically release pooled object when its owning pool.
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public struct PooledObject<T> : IDisposable
 where T : class
 
@@ -16,6 +17,7 @@ where T : class
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public Structure PooledObject(Of T As Class)
 	Implements IDisposable
 ```
@@ -23,6 +25,7 @@ Public Structure PooledObject(Of T As Class)
 **F#**<br />
 ``` F#
 [<SealedAttribute>]
+[<PublicAPIAttribute>]
 type PooledObject<'T when 'T : not struct> =  
     struct
         interface IDisposable

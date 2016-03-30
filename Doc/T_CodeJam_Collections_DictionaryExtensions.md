@@ -12,12 +12,14 @@ Extensions for <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" targe
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class DictionaryExtensions
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PublicAPIAttribute>
 Public NotInheritable Class DictionaryExtensions
 ```
 
@@ -26,6 +28,7 @@ Public NotInheritable Class DictionaryExtensions
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
+[<PublicAPIAttribute>]
 type DictionaryExtensions =  class end
 ```
 

@@ -9,23 +9,29 @@ Returns the property.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static PropertyInfo Property<TValue>(
-	Expression<Func<TValue>> expression
+	[NotNullAttribute] Expression<Func<TValue>> expression
 )
 
 ```
 
 **VB**<br />
 ``` VB
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function Property(Of TValue) ( 
-	expression As Expression(Of Func(Of TValue))
+	<NotNullAttribute> expression As Expression(Of Func(Of TValue))
 ) As PropertyInfo
 ```
 
 **F#**<br />
 ``` F#
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member Property : 
-        expression : Expression<Func<'TValue>> -> PropertyInfo 
+        [<NotNullAttribute>] expression : Expression<Func<'TValue>> -> PropertyInfo 
 
 ```
 

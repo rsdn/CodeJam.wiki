@@ -9,16 +9,19 @@ Empty instance of *T*[].
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
 public static readonly T[] Empty
 ```
 
 **VB**<br />
 ``` VB
+<NotNullAttribute>
 Public Shared ReadOnly Empty As T()
 ```
 
 **F#**<br />
 ``` F#
+[<NotNullAttribute>]
 static val Empty: 'T[]
 ```
 

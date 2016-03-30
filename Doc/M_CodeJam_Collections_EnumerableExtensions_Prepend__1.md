@@ -9,8 +9,10 @@ Prepends specified *element* to the collection start.
 
 **C#**<br />
 ``` C#
+[PureAttribute]
+[NotNullAttribute]
 public static IEnumerable<T> Prepend<T>(
-	this IEnumerable<T> source,
+	[NotNullAttribute] this IEnumerable<T> source,
 	T element
 )
 
@@ -19,8 +21,10 @@ public static IEnumerable<T> Prepend<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
+<NotNullAttribute>
 Public Shared Function Prepend(Of T) ( 
-	source As IEnumerable(Of T),
+	<NotNullAttribute> source As IEnumerable(Of T),
 	element As T
 ) As IEnumerable(Of T)
 ```
@@ -28,8 +32,10 @@ Public Shared Function Prepend(Of T) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
+[<NotNullAttribute>]
 static member Prepend : 
-        source : IEnumerable<'T> * 
+        [<NotNullAttribute>] source : IEnumerable<'T> * 
         element : 'T -> IEnumerable<'T> 
 
 ```

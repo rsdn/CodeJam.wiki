@@ -9,27 +9,33 @@ Loads the specified manifest resource from this assembly, and checks if it exist
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static Stream GetRequiredResourceStream(
-	this Assembly assembly,
-	string name
+	[NotNullAttribute] this Assembly assembly,
+	[NotNullAttribute] string name
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function GetRequiredResourceStream ( 
-	assembly As Assembly,
-	name As String
+	<NotNullAttribute> assembly As Assembly,
+	<NotNullAttribute> name As String
 ) As Stream
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member GetRequiredResourceStream : 
-        assembly : Assembly * 
-        name : string -> Stream 
+        [<NotNullAttribute>] assembly : Assembly * 
+        [<NotNullAttribute>] name : string -> Stream 
 
 ```
 

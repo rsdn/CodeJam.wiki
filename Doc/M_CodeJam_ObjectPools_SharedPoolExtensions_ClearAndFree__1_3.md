@@ -10,7 +10,7 @@ Clears and returns objects to the pool.
 **C#**<br />
 ``` C#
 public static void ClearAndFree<T>(
-	this ObjectPool<Stack<T>> pool,
+	[NotNullAttribute] this ObjectPool<Stack<T>> pool,
 	Stack<T> stack
 )
 
@@ -20,7 +20,7 @@ public static void ClearAndFree<T>(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub ClearAndFree(Of T) ( 
-	pool As ObjectPool(Of Stack(Of T)),
+	<NotNullAttribute> pool As ObjectPool(Of Stack(Of T)),
 	stack As Stack(Of T)
 )
 ```
@@ -29,7 +29,7 @@ Public Shared Sub ClearAndFree(Of T) (
 ``` F#
 [<ExtensionAttribute>]
 static member ClearAndFree : 
-        pool : ObjectPool<Stack<'T>> * 
+        [<NotNullAttribute>] pool : ObjectPool<Stack<'T>> * 
         stack : Stack<'T> -> unit 
 
 ```

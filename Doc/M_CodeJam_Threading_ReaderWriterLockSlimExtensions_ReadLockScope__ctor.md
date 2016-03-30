@@ -10,21 +10,21 @@ Initializes a new instance of the <a href="T_CodeJam_Threading_ReaderWriterLockS
 **C#**<br />
 ``` C#
 public ReadLockScope(
-	ReaderWriterLockSlim readerWriterLock
+	[NotNullAttribute] ReaderWriterLockSlim readerWriterLock
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Sub New ( 
-	readerWriterLock As ReaderWriterLockSlim
+	<NotNullAttribute> readerWriterLock As ReaderWriterLockSlim
 )
 ```
 
 **F#**<br />
 ``` F#
 new : 
-        readerWriterLock : ReaderWriterLockSlim -> ReadLockScope
+        [<NotNullAttribute>] readerWriterLock : ReaderWriterLockSlim -> ReadLockScope
 ```
 
 

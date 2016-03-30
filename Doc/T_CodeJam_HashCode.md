@@ -12,11 +12,13 @@ Hash code helper methods.
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class HashCode
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public NotInheritable Class HashCode
 ```
 
@@ -24,6 +26,7 @@ Public NotInheritable Class HashCode
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
+[<PublicAPIAttribute>]
 type HashCode =  class end
 ```
 

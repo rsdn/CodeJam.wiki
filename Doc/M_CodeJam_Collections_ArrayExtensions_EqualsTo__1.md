@@ -9,9 +9,10 @@ Returns true, if length and content of *a* equals *b*.
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static bool EqualsTo<T>(
-	this T[] a,
-	T[] b
+	[CanBeNullAttribute] this T[] a,
+	[CanBeNullAttribute] T[] b
 )
 
 ```
@@ -19,18 +20,20 @@ public static bool EqualsTo<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function EqualsTo(Of T) ( 
-	a As T(),
-	b As T()
+	<CanBeNullAttribute> a As T(),
+	<CanBeNullAttribute> b As T()
 ) As Boolean
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member EqualsTo : 
-        a : 'T[] * 
-        b : 'T[] -> bool 
+        [<CanBeNullAttribute>] a : 'T[] * 
+        [<CanBeNullAttribute>] b : 'T[] -> bool 
 
 ```
 

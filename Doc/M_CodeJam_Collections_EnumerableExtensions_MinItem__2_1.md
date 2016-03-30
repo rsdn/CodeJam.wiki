@@ -9,10 +9,11 @@ Invokes a *selector* on each element of a *source* and returns the item with min
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static TSource MinItem<TSource, TValue>(
-	this IEnumerable<TSource> source,
-	Func<TSource, TValue> selector,
-	IComparer<TValue> comparer
+	[NotNullAttribute][InstantHandleAttribute] this IEnumerable<TSource> source,
+	[NotNullAttribute][InstantHandleAttribute] Func<TSource, TValue> selector,
+	[CanBeNullAttribute] IComparer<TValue> comparer
 )
 
 ```
@@ -20,20 +21,22 @@ public static TSource MinItem<TSource, TValue>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function MinItem(Of TSource, TValue) ( 
-	source As IEnumerable(Of TSource),
-	selector As Func(Of TSource, TValue),
-	comparer As IComparer(Of TValue)
+	<NotNullAttribute><InstantHandleAttribute> source As IEnumerable(Of TSource),
+	<NotNullAttribute><InstantHandleAttribute> selector As Func(Of TSource, TValue),
+	<CanBeNullAttribute> comparer As IComparer(Of TValue)
 ) As TSource
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member MinItem : 
-        source : IEnumerable<'TSource> * 
-        selector : Func<'TSource, 'TValue> * 
-        comparer : IComparer<'TValue> -> 'TSource 
+        [<NotNullAttribute>][<InstantHandleAttribute>] source : IEnumerable<'TSource> * 
+        [<NotNullAttribute>][<InstantHandleAttribute>] selector : Func<'TSource, 'TValue> * 
+        [<CanBeNullAttribute>] comparer : IComparer<'TValue> -> 'TSource 
 
 ```
 

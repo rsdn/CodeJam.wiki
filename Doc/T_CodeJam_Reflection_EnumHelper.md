@@ -12,11 +12,13 @@ Helper methods for enumeration.
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class EnumHelper
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public NotInheritable Class EnumHelper
 ```
 
@@ -24,6 +26,7 @@ Public NotInheritable Class EnumHelper
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
+[<PublicAPIAttribute>]
 type EnumHelper =  class end
 ```
 

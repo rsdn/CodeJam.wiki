@@ -10,7 +10,7 @@ Invokes the dispose for each item in the *disposables*.
 **C#**<br />
 ``` C#
 public static void DisposeAll(
-	this IEnumerable<IDisposable> disposables
+	[NotNullAttribute][InstantHandleAttribute] this IEnumerable<IDisposable> disposables
 )
 ```
 
@@ -18,7 +18,7 @@ public static void DisposeAll(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub DisposeAll ( 
-	disposables As IEnumerable(Of IDisposable)
+	<NotNullAttribute><InstantHandleAttribute> disposables As IEnumerable(Of IDisposable)
 )
 ```
 
@@ -26,7 +26,7 @@ Public Shared Sub DisposeAll (
 ``` F#
 [<ExtensionAttribute>]
 static member DisposeAll : 
-        disposables : IEnumerable<IDisposable> -> unit 
+        [<NotNullAttribute>][<InstantHandleAttribute>] disposables : IEnumerable<IDisposable> -> unit 
 
 ```
 

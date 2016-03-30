@@ -10,7 +10,7 @@ Sets a range of elements in the <a href="http://msdn2.microsoft.com/en-us/librar
 **C#**<br />
 ``` C#
 public static void Clear(
-	this Array array,
+	[NotNullAttribute] this Array array,
 	int index,
 	int length
 )
@@ -20,7 +20,7 @@ public static void Clear(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub Clear ( 
-	array As Array,
+	<NotNullAttribute> array As Array,
 	index As Integer,
 	length As Integer
 )
@@ -30,7 +30,7 @@ Public Shared Sub Clear (
 ``` F#
 [<ExtensionAttribute>]
 static member Clear : 
-        array : Array * 
+        [<NotNullAttribute>] array : Array * 
         index : int * 
         length : int -> unit 
 

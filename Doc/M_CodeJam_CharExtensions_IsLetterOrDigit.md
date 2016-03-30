@@ -9,6 +9,7 @@ Infix form of <a href="http://msdn2.microsoft.com/en-us/library/cay4xx2f" target
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static bool IsLetterOrDigit(
 	this char chr
 )
@@ -17,6 +18,7 @@ public static bool IsLetterOrDigit(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function IsLetterOrDigit ( 
 	chr As Char
 ) As Boolean
@@ -25,6 +27,7 @@ Public Shared Function IsLetterOrDigit (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member IsLetterOrDigit : 
         chr : char -> bool 
 

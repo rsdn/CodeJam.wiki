@@ -9,8 +9,9 @@ Gets an <a href="T_CodeJam_ObjectPools_PooledObject_1">PooledObject(T)</a> from 
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static PooledObject<Dictionary<TKey, TValue>> GetPooledObject<TKey, TValue>(
-	this ObjectPool<Dictionary<TKey, TValue>> pool
+	[NotNullAttribute] this ObjectPool<Dictionary<TKey, TValue>> pool
 )
 
 ```
@@ -18,16 +19,18 @@ public static PooledObject<Dictionary<TKey, TValue>> GetPooledObject<TKey, TValu
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function GetPooledObject(Of TKey, TValue) ( 
-	pool As ObjectPool(Of Dictionary(Of TKey, TValue))
+	<NotNullAttribute> pool As ObjectPool(Of Dictionary(Of TKey, TValue))
 ) As PooledObject(Of Dictionary(Of TKey, TValue))
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member GetPooledObject : 
-        pool : ObjectPool<Dictionary<'TKey, 'TValue>> -> PooledObject<Dictionary<'TKey, 'TValue>> 
+        [<NotNullAttribute>] pool : ObjectPool<Dictionary<'TKey, 'TValue>> -> PooledObject<Dictionary<'TKey, 'TValue>> 
 
 ```
 

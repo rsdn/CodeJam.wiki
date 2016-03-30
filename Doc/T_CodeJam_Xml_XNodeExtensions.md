@@ -12,12 +12,14 @@ Extensions for XLinq.
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class XNodeExtensions
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PublicAPIAttribute>
 Public NotInheritable Class XNodeExtensions
 ```
 
@@ -26,6 +28,7 @@ Public NotInheritable Class XNodeExtensions
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
+[<PublicAPIAttribute>]
 type XNodeExtensions =  class end
 ```
 

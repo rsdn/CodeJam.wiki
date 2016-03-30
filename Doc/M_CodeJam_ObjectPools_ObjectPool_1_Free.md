@@ -10,21 +10,21 @@ Returns objects to the pool.
 **C#**<br />
 ``` C#
 public void Free(
-	T obj
+	[NotNullAttribute] T obj
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Sub Free ( 
-	obj As T
+	<NotNullAttribute> obj As T
 )
 ```
 
 **F#**<br />
 ``` F#
 member Free : 
-        obj : 'T -> unit 
+        [<NotNullAttribute>] obj : 'T -> unit 
 
 ```
 

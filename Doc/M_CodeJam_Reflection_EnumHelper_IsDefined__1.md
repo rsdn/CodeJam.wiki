@@ -9,6 +9,7 @@ Returns an indication whether a constant with a specified value exists in a spec
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static bool IsDefined<T>(
 	T value
 )
@@ -17,6 +18,7 @@ public static bool IsDefined<T>(
 
 **VB**<br />
 ``` VB
+<PureAttribute>
 Public Shared Function IsDefined(Of T) ( 
 	value As T
 ) As Boolean
@@ -24,6 +26,7 @@ Public Shared Function IsDefined(Of T) (
 
 **F#**<br />
 ``` F#
+[<PureAttribute>]
 static member IsDefined : 
         value : 'T -> bool 
 

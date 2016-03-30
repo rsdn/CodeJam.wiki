@@ -9,25 +9,31 @@ Creates
 
 **C#**<br />
 ``` C#
+[StringFormatMethodAttribute("messageFormat")]
+[NotNullAttribute]
 public static InvalidOperationException InvalidOperation(
-	string messageFormat,
-	params Object[] args
+	[NotNullAttribute] string messageFormat,
+	[CanBeNullAttribute] params Object[] args
 )
 ```
 
 **VB**<br />
 ``` VB
+<StringFormatMethodAttribute("messageFormat")>
+<NotNullAttribute>
 Public Shared Function InvalidOperation ( 
-	messageFormat As String,
-	ParamArray args As Object()
+	<NotNullAttribute> messageFormat As String,
+	<CanBeNullAttribute> ParamArray args As Object()
 ) As InvalidOperationException
 ```
 
 **F#**<br />
 ``` F#
+[<StringFormatMethodAttribute("messageFormat")>]
+[<NotNullAttribute>]
 static member InvalidOperation : 
-        messageFormat : string * 
-        args : Object[] -> InvalidOperationException 
+        [<NotNullAttribute>] messageFormat : string * 
+        [<CanBeNullAttribute>] args : Object[] -> InvalidOperationException 
 
 ```
 

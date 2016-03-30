@@ -9,26 +9,29 @@ Creates a .
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
 public static KeyEqualityComparer<T, TKey> Create<T, TKey>(
-	Func<T, TKey> keySelector,
-	IEqualityComparer<TKey> comparer
+	[NotNullAttribute] Func<T, TKey> keySelector,
+	[CanBeNullAttribute] IEqualityComparer<TKey> comparer
 )
 
 ```
 
 **VB**<br />
 ``` VB
+<NotNullAttribute>
 Public Shared Function Create(Of T, TKey) ( 
-	keySelector As Func(Of T, TKey),
-	comparer As IEqualityComparer(Of TKey)
+	<NotNullAttribute> keySelector As Func(Of T, TKey),
+	<CanBeNullAttribute> comparer As IEqualityComparer(Of TKey)
 ) As KeyEqualityComparer(Of T, TKey)
 ```
 
 **F#**<br />
 ``` F#
+[<NotNullAttribute>]
 static member Create : 
-        keySelector : Func<'T, 'TKey> * 
-        comparer : IEqualityComparer<'TKey> -> KeyEqualityComparer<'T, 'TKey> 
+        [<NotNullAttribute>] keySelector : Func<'T, 'TKey> * 
+        [<CanBeNullAttribute>] comparer : IEqualityComparer<'TKey> -> KeyEqualityComparer<'T, 'TKey> 
 
 ```
 

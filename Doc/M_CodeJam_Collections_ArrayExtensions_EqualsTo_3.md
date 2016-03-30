@@ -9,27 +9,30 @@ Returns true, if length and content of *a* equals *b*.
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static bool EqualsTo(
-	this decimal[] a,
-	decimal[] b
+	[CanBeNullAttribute] this decimal[] a,
+	[CanBeNullAttribute] decimal[] b
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function EqualsTo ( 
-	a As Decimal(),
-	b As Decimal()
+	<CanBeNullAttribute> a As Decimal(),
+	<CanBeNullAttribute> b As Decimal()
 ) As Boolean
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member EqualsTo : 
-        a : decimal[] * 
-        b : decimal[] -> bool 
+        [<CanBeNullAttribute>] a : decimal[] * 
+        [<CanBeNullAttribute>] b : decimal[] -> bool 
 
 ```
 

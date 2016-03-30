@@ -9,24 +9,30 @@ Returns true if argument is not null nor empty.
 
 **C#**<br />
 ``` C#
+[PureAttribute]
+[ContractAnnotationAttribute("str:null => false")]
 public static bool NotNullNorEmpty(
-	this string str
+	[CanBeNullAttribute] this string str
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
+<ContractAnnotationAttribute("str:null => false")>
 Public Shared Function NotNullNorEmpty ( 
-	str As String
+	<CanBeNullAttribute> str As String
 ) As Boolean
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
+[<ContractAnnotationAttribute("str:null => false")>]
 static member NotNullNorEmpty : 
-        str : string -> bool 
+        [<CanBeNullAttribute>] str : string -> bool 
 
 ```
 

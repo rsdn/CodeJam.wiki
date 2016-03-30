@@ -10,9 +10,9 @@ Copies a range of elements from an <a href="http://msdn2.microsoft.com/en-us/lib
 **C#**<br />
 ``` C#
 public static void Copy(
-	this Array sourceArray,
+	[NotNullAttribute] this Array sourceArray,
 	int sourceIndex,
-	Array destinationArray,
+	[NotNullAttribute] Array destinationArray,
 	int destinationIndex,
 	int length
 )
@@ -22,9 +22,9 @@ public static void Copy(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub Copy ( 
-	sourceArray As Array,
+	<NotNullAttribute> sourceArray As Array,
 	sourceIndex As Integer,
-	destinationArray As Array,
+	<NotNullAttribute> destinationArray As Array,
 	destinationIndex As Integer,
 	length As Integer
 )
@@ -34,9 +34,9 @@ Public Shared Sub Copy (
 ``` F#
 [<ExtensionAttribute>]
 static member Copy : 
-        sourceArray : Array * 
+        [<NotNullAttribute>] sourceArray : Array * 
         sourceIndex : int * 
-        destinationArray : Array * 
+        [<NotNullAttribute>] destinationArray : Array * 
         destinationIndex : int * 
         length : int -> unit 
 

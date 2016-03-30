@@ -9,24 +9,30 @@ Returns true if argument is not null nor whitespace.
 
 **C#**<br />
 ``` C#
+[PureAttribute]
+[ContractAnnotationAttribute("str:null => false")]
 public static bool NotNullNorWhiteSpace(
-	this string str
+	[CanBeNullAttribute] this string str
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
+<ContractAnnotationAttribute("str:null => false")>
 Public Shared Function NotNullNorWhiteSpace ( 
-	str As String
+	<CanBeNullAttribute> str As String
 ) As Boolean
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
+[<ContractAnnotationAttribute("str:null => false")>]
 static member NotNullNorWhiteSpace : 
-        str : string -> bool 
+        [<CanBeNullAttribute>] str : string -> bool 
 
 ```
 

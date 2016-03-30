@@ -9,17 +9,20 @@ Gets the object instance.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
 public T Object { get; }
 ```
 
 **VB**<br />
 ``` VB
+<NotNullAttribute>
 Public ReadOnly Property Object As T
 	Get
 ```
 
 **F#**<br />
 ``` F#
+[<NotNullAttribute>]
 member Object : 'T with get
 
 ```

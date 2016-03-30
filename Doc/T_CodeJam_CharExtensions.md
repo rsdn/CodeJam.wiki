@@ -12,12 +12,14 @@
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class CharExtensions
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PublicAPIAttribute>
 Public NotInheritable Class CharExtensions
 ```
 
@@ -26,6 +28,7 @@ Public NotInheritable Class CharExtensions
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
+[<PublicAPIAttribute>]
 type CharExtensions =  class end
 ```
 

@@ -10,21 +10,21 @@ Initializes a new instance of the <a href="T_CodeJam_ObjectPools_PooledObject_1"
 **C#**<br />
 ``` C#
 public PooledObject(
-	ObjectPool<T> pool
+	[NotNullAttribute] ObjectPool<T> pool
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Sub New ( 
-	pool As ObjectPool(Of T)
+	<NotNullAttribute> pool As ObjectPool(Of T)
 )
 ```
 
 **F#**<br />
 ``` F#
 new : 
-        pool : ObjectPool<'T> -> PooledObject
+        [<NotNullAttribute>] pool : ObjectPool<'T> -> PooledObject
 ```
 
 

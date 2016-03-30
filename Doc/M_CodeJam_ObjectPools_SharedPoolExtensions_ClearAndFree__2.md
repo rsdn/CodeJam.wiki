@@ -10,7 +10,7 @@ Clears and returns objects to the pool.
 **C#**<br />
 ``` C#
 public static void ClearAndFree<TKey, TValue>(
-	this ObjectPool<Dictionary<TKey, TValue>> pool,
+	[NotNullAttribute] this ObjectPool<Dictionary<TKey, TValue>> pool,
 	Dictionary<TKey, TValue> map
 )
 
@@ -20,7 +20,7 @@ public static void ClearAndFree<TKey, TValue>(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub ClearAndFree(Of TKey, TValue) ( 
-	pool As ObjectPool(Of Dictionary(Of TKey, TValue)),
+	<NotNullAttribute> pool As ObjectPool(Of Dictionary(Of TKey, TValue)),
 	map As Dictionary(Of TKey, TValue)
 )
 ```
@@ -29,7 +29,7 @@ Public Shared Sub ClearAndFree(Of TKey, TValue) (
 ``` F#
 [<ExtensionAttribute>]
 static member ClearAndFree : 
-        pool : ObjectPool<Dictionary<'TKey, 'TValue>> * 
+        [<NotNullAttribute>] pool : ObjectPool<Dictionary<'TKey, 'TValue>> * 
         map : Dictionary<'TKey, 'TValue> -> unit 
 
 ```

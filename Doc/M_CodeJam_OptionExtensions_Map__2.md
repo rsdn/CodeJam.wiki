@@ -9,9 +9,10 @@ Converts *option* value to another option with *selectFunc*.
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static Option<TResult> Map<T, TResult>(
 	this Option<T> option,
-	Func<T, TResult> selectFunc
+	[InstantHandleAttribute] Func<T, TResult> selectFunc
 )
 
 ```
@@ -19,18 +20,20 @@ public static Option<TResult> Map<T, TResult>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function Map(Of T, TResult) ( 
 	option As Option(Of T),
-	selectFunc As Func(Of T, TResult)
+	<InstantHandleAttribute> selectFunc As Func(Of T, TResult)
 ) As Option(Of TResult)
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member Map : 
         option : Option<'T> * 
-        selectFunc : Func<'T, 'TResult> -> Option<'TResult> 
+        [<InstantHandleAttribute>] selectFunc : Func<'T, 'TResult> -> Option<'TResult> 
 
 ```
 

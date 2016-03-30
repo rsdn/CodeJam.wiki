@@ -1,4 +1,4 @@
-# ReflectionExtensions.IsInstantiableType Method 
+# ReflectionExtensions.IsInstantiable Method 
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Gets a value indicating whether the *type* can be instantiated.
@@ -9,24 +9,27 @@ Gets a value indicating whether the *type* can be instantiated.
 
 **C#**<br />
 ``` C#
-public static bool IsInstantiableType(
-	this Type type
+[PureAttribute]
+public static bool IsInstantiable(
+	[NotNullAttribute] this Type type
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-Public Shared Function IsInstantiableType ( 
-	type As Type
+<PureAttribute>
+Public Shared Function IsInstantiable ( 
+	<NotNullAttribute> type As Type
 ) As Boolean
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-static member IsInstantiableType : 
-        type : Type -> bool 
+[<PureAttribute>]
+static member IsInstantiable : 
+        [<NotNullAttribute>] type : Type -> bool 
 
 ```
 

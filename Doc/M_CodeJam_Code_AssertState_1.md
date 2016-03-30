@@ -9,28 +9,34 @@ State assertion
 
 **C#**<br />
 ``` C#
+[AssertionMethodAttribute]
+[StringFormatMethodAttribute("messageFormat")]
 public static void AssertState(
 	bool condition,
-	string messageFormat,
-	params Object[] args
+	[NotNullAttribute] string messageFormat,
+	[CanBeNullAttribute] params Object[] args
 )
 ```
 
 **VB**<br />
 ``` VB
+<AssertionMethodAttribute>
+<StringFormatMethodAttribute("messageFormat")>
 Public Shared Sub AssertState ( 
 	condition As Boolean,
-	messageFormat As String,
-	ParamArray args As Object()
+	<NotNullAttribute> messageFormat As String,
+	<CanBeNullAttribute> ParamArray args As Object()
 )
 ```
 
 **F#**<br />
 ``` F#
+[<AssertionMethodAttribute>]
+[<StringFormatMethodAttribute("messageFormat")>]
 static member AssertState : 
         condition : bool * 
-        messageFormat : string * 
-        args : Object[] -> unit 
+        [<NotNullAttribute>] messageFormat : string * 
+        [<CanBeNullAttribute>] args : Object[] -> unit 
 
 ```
 

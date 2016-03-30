@@ -9,25 +9,31 @@ State assertion
 
 **C#**<br />
 ``` C#
+[ConditionalAttribute("DEBUG")]
+[AssertionMethodAttribute]
 public static void AssertState(
 	bool condition,
-	string message
+	[NotNullAttribute] string message
 )
 ```
 
 **VB**<br />
 ``` VB
+<ConditionalAttribute("DEBUG")>
+<AssertionMethodAttribute>
 Public Shared Sub AssertState ( 
 	condition As Boolean,
-	message As String
+	<NotNullAttribute> message As String
 )
 ```
 
 **F#**<br />
 ``` F#
+[<ConditionalAttribute("DEBUG")>]
+[<AssertionMethodAttribute>]
 static member AssertState : 
         condition : bool * 
-        message : string -> unit 
+        [<NotNullAttribute>] message : string -> unit 
 
 ```
 

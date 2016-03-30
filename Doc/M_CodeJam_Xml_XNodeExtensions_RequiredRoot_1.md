@@ -9,27 +9,33 @@ Returns *document* root, or throws an exception, if root is null or has another 
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static XElement RequiredRoot(
-	this XDocument document,
-	XName rootName
+	[NotNullAttribute] this XDocument document,
+	[NotNullAttribute] XName rootName
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function RequiredRoot ( 
-	document As XDocument,
-	rootName As XName
+	<NotNullAttribute> document As XDocument,
+	<NotNullAttribute> rootName As XName
 ) As XElement
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member RequiredRoot : 
-        document : XDocument * 
-        rootName : XName -> XElement 
+        [<NotNullAttribute>] document : XDocument * 
+        [<NotNullAttribute>] rootName : XName -> XElement 
 
 ```
 

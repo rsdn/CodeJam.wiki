@@ -12,12 +12,14 @@
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class ArrayExtensions
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PublicAPIAttribute>
 Public NotInheritable Class ArrayExtensions
 ```
 
@@ -26,6 +28,7 @@ Public NotInheritable Class ArrayExtensions
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
+[<PublicAPIAttribute>]
 type ArrayExtensions =  class end
 ```
 

@@ -11,8 +11,8 @@ Calls *someAction* if *option* has value, and *noneAction* otherwise.
 ``` C#
 public static void Match<T>(
 	this Option<T> option,
-	Action<Option<T>> someAction,
-	Action noneAction
+	[InstantHandleAttribute] Action<Option<T>> someAction,
+	[InstantHandleAttribute] Action noneAction
 )
 
 ```
@@ -22,8 +22,8 @@ public static void Match<T>(
 <ExtensionAttribute>
 Public Shared Sub Match(Of T) ( 
 	option As Option(Of T),
-	someAction As Action(Of Option(Of T)),
-	noneAction As Action
+	<InstantHandleAttribute> someAction As Action(Of Option(Of T)),
+	<InstantHandleAttribute> noneAction As Action
 )
 ```
 
@@ -32,8 +32,8 @@ Public Shared Sub Match(Of T) (
 [<ExtensionAttribute>]
 static member Match : 
         option : Option<'T> * 
-        someAction : Action<Option<'T>> * 
-        noneAction : Action -> unit 
+        [<InstantHandleAttribute>] someAction : Action<Option<'T>> * 
+        [<InstantHandleAttribute>] noneAction : Action -> unit 
 
 ```
 

@@ -10,7 +10,7 @@ Initialize instance.
 **C#**<br />
 ``` C#
 public ConcurrentLazyDictionary(
-	Func<TKey, TValue> valueFactory,
+	[NotNullAttribute] Func<TKey, TValue> valueFactory,
 	IEqualityComparer<TKey> comparer
 )
 ```
@@ -18,7 +18,7 @@ public ConcurrentLazyDictionary(
 **VB**<br />
 ``` VB
 Public Sub New ( 
-	valueFactory As Func(Of TKey, TValue),
+	<NotNullAttribute> valueFactory As Func(Of TKey, TValue),
 	comparer As IEqualityComparer(Of TKey)
 )
 ```
@@ -26,7 +26,7 @@ Public Sub New (
 **F#**<br />
 ``` F#
 new : 
-        valueFactory : Func<'TKey, 'TValue> * 
+        [<NotNullAttribute>] valueFactory : Func<'TKey, 'TValue> * 
         comparer : IEqualityComparer<'TKey> -> ConcurrentLazyDictionary
 ```
 

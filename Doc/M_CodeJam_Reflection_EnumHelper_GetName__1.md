@@ -9,6 +9,8 @@ Retrieves the name of the constant in the specified enumeration that has the spe
 
 **C#**<br />
 ``` C#
+[CanBeNullAttribute]
+[PureAttribute]
 public static string GetName<T>(
 	T value
 )
@@ -17,6 +19,8 @@ public static string GetName<T>(
 
 **VB**<br />
 ``` VB
+<CanBeNullAttribute>
+<PureAttribute>
 Public Shared Function GetName(Of T) ( 
 	value As T
 ) As String
@@ -24,6 +28,8 @@ Public Shared Function GetName(Of T) (
 
 **F#**<br />
 ``` F#
+[<CanBeNullAttribute>]
+[<PureAttribute>]
 static member GetName : 
         value : 'T -> string 
 

@@ -9,27 +9,33 @@ Concatenates the members of a constructed <a href="http://msdn2.microsoft.com/en
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static string Join(
-	this IEnumerable<string> values,
-	string separator
+	[NotNullAttribute][InstantHandleAttribute] this IEnumerable<string> values,
+	[CanBeNullAttribute] string separator
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function Join ( 
-	values As IEnumerable(Of String),
-	separator As String
+	<NotNullAttribute><InstantHandleAttribute> values As IEnumerable(Of String),
+	<CanBeNullAttribute> separator As String
 ) As String
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member Join : 
-        values : IEnumerable<string> * 
-        separator : string -> string 
+        [<NotNullAttribute>][<InstantHandleAttribute>] values : IEnumerable<string> * 
+        [<CanBeNullAttribute>] separator : string -> string 
 
 ```
 

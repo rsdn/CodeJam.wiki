@@ -9,8 +9,10 @@ Returns child element with one of names in *names*, or throws an exception if el
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static XElement RequiredElement(
-	this XElement parent,
+	[NotNullAttribute] this XElement parent,
 	params XName[] names
 )
 ```
@@ -18,8 +20,10 @@ public static XElement RequiredElement(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function RequiredElement ( 
-	parent As XElement,
+	<NotNullAttribute> parent As XElement,
 	ParamArray names As XName()
 ) As XElement
 ```
@@ -27,8 +31,10 @@ Public Shared Function RequiredElement (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member RequiredElement : 
-        parent : XElement * 
+        [<NotNullAttribute>] parent : XElement * 
         names : XName[] -> XElement 
 
 ```

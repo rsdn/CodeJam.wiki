@@ -11,7 +11,7 @@ Initialize the value referenced by *target* in a thread-safe manner. The value i
 ``` C#
 public static T Initialize<T>(
 	ref T target,
-	T value
+	[NotNullAttribute] T value
 )
 where T : class
 
@@ -21,7 +21,7 @@ where T : class
 ``` VB
 Public Shared Function Initialize(Of T As Class) ( 
 	ByRef target As T,
-	value As T
+	<NotNullAttribute> value As T
 ) As T
 ```
 
@@ -29,7 +29,7 @@ Public Shared Function Initialize(Of T As Class) (
 ``` F#
 static member Initialize : 
         target : 'T byref * 
-        value : 'T -> 'T  when 'T : not struct
+        [<NotNullAttribute>] value : 'T -> 'T  when 'T : not struct
 
 ```
 

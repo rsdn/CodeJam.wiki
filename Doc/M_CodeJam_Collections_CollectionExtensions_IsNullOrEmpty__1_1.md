@@ -9,6 +9,8 @@ Indicates whether the specified array is `null` or empty.
 
 **C#**<br />
 ``` C#
+[PureAttribute]
+[ContractAnnotationAttribute("array:null => true")]
 public static bool IsNullOrEmpty<T>(
 	this T[] array
 )
@@ -18,6 +20,8 @@ public static bool IsNullOrEmpty<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
+<ContractAnnotationAttribute("array:null => true")>
 Public Shared Function IsNullOrEmpty(Of T) ( 
 	array As T()
 ) As Boolean
@@ -26,6 +30,8 @@ Public Shared Function IsNullOrEmpty(Of T) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
+[<ContractAnnotationAttribute("array:null => true")>]
 static member IsNullOrEmpty : 
         array : 'T[] -> bool 
 

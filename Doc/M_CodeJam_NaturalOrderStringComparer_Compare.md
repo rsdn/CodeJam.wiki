@@ -9,25 +9,28 @@ Compares two objects and returns a value indicating whether one is less than, eq
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static int Compare(
-	string a,
-	string b
+	[CanBeNullAttribute] string a,
+	[CanBeNullAttribute] string b
 )
 ```
 
 **VB**<br />
 ``` VB
+<PureAttribute>
 Public Shared Function Compare ( 
-	a As String,
-	b As String
+	<CanBeNullAttribute> a As String,
+	<CanBeNullAttribute> b As String
 ) As Integer
 ```
 
 **F#**<br />
 ``` F#
+[<PureAttribute>]
 static member Compare : 
-        a : string * 
-        b : string -> int 
+        [<CanBeNullAttribute>] a : string * 
+        [<CanBeNullAttribute>] b : string -> int 
 
 ```
 

@@ -9,25 +9,31 @@ Ensures that *arg* is not null nor empty
 
 **C#**<br />
 ``` C#
+[ConditionalAttribute("DEBUG")]
+[AssertionMethodAttribute]
 public static void NotNullNorEmpty(
-	string arg,
-	string argName
+	[CanBeNullAttribute] string arg,
+	[NotNullAttribute][InvokerParameterNameAttribute] string argName
 )
 ```
 
 **VB**<br />
 ``` VB
+<ConditionalAttribute("DEBUG")>
+<AssertionMethodAttribute>
 Public Shared Sub NotNullNorEmpty ( 
-	arg As String,
-	argName As String
+	<CanBeNullAttribute> arg As String,
+	<NotNullAttribute><InvokerParameterNameAttribute> argName As String
 )
 ```
 
 **F#**<br />
 ``` F#
+[<ConditionalAttribute("DEBUG")>]
+[<AssertionMethodAttribute>]
 static member NotNullNorEmpty : 
-        arg : string * 
-        argName : string -> unit 
+        [<CanBeNullAttribute>] arg : string * 
+        [<NotNullAttribute>][<InvokerParameterNameAttribute>] argName : string -> unit 
 
 ```
 

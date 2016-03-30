@@ -12,11 +12,13 @@ Debug-time assertions class.
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class DebugCode
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public NotInheritable Class DebugCode
 ```
 
@@ -24,6 +26,7 @@ Public NotInheritable Class DebugCode
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
+[<PublicAPIAttribute>]
 type DebugCode =  class end
 ```
 

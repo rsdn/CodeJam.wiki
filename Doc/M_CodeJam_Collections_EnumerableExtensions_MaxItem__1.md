@@ -9,9 +9,10 @@ Invokes a *selector* on each element of a *source* and returns the item with min
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static TSource MaxItem<TSource>(
-	this IEnumerable<TSource> source,
-	Func<TSource, byte> selector
+	[NotNullAttribute] this IEnumerable<TSource> source,
+	[NotNullAttribute][InstantHandleAttribute] Func<TSource, byte> selector
 )
 
 ```
@@ -19,18 +20,20 @@ public static TSource MaxItem<TSource>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function MaxItem(Of TSource) ( 
-	source As IEnumerable(Of TSource),
-	selector As Func(Of TSource, Byte)
+	<NotNullAttribute> source As IEnumerable(Of TSource),
+	<NotNullAttribute><InstantHandleAttribute> selector As Func(Of TSource, Byte)
 ) As TSource
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member MaxItem : 
-        source : IEnumerable<'TSource> * 
-        selector : Func<'TSource, byte> -> 'TSource 
+        [<NotNullAttribute>] source : IEnumerable<'TSource> * 
+        [<NotNullAttribute>][<InstantHandleAttribute>] selector : Func<'TSource, byte> -> 'TSource 
 
 ```
 

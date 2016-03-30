@@ -10,24 +10,24 @@ Creates temp file and return disposable handle.
 **C#**<br />
 ``` C#
 public static TempData.TempFile CreateFile(
-	string dirPath,
-	string fileName = null
+	[NotNullAttribute] string dirPath,
+	[CanBeNullAttribute] string fileName = null
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Shared Function CreateFile ( 
-	dirPath As String,
-	Optional fileName As String = Nothing
+	<NotNullAttribute> dirPath As String,
+	<CanBeNullAttribute> Optional fileName As String = Nothing
 ) As TempData.TempFile
 ```
 
 **F#**<br />
 ``` F#
 static member CreateFile : 
-        dirPath : string * 
-        ?fileName : string 
+        [<NotNullAttribute>] dirPath : string * 
+        [<CanBeNullAttribute>] ?fileName : string 
 (* Defaults:
         let _fileName = defaultArg fileName null
 *)

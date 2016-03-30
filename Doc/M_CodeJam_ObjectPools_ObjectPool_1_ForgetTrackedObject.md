@@ -9,6 +9,7 @@ Removes an object from leak tracking. This is called when an object is returned 
 
 **C#**<br />
 ``` C#
+[ConditionalAttribute("DEBUG")]
 public void ForgetTrackedObject(
 	T old,
 	T replacement = null
@@ -17,6 +18,7 @@ public void ForgetTrackedObject(
 
 **VB**<br />
 ``` VB
+<ConditionalAttribute("DEBUG")>
 Public Sub ForgetTrackedObject ( 
 	old As T,
 	Optional replacement As T = Nothing
@@ -25,6 +27,7 @@ Public Sub ForgetTrackedObject (
 
 **F#**<br />
 ``` F#
+[<ConditionalAttribute("DEBUG")>]
 member ForgetTrackedObject : 
         old : 'T * 
         ?replacement : 'T 

@@ -9,8 +9,9 @@ Searches for the specified object and returns the index of the last occurrence w
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static int LastIndexOf<T>(
-	this T[] array,
+	[NotNullAttribute] this T[] array,
 	T value,
 	int startIndex
 )
@@ -20,8 +21,9 @@ public static int LastIndexOf<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function LastIndexOf(Of T) ( 
-	array As T(),
+	<NotNullAttribute> array As T(),
 	value As T,
 	startIndex As Integer
 ) As Integer
@@ -30,8 +32,9 @@ Public Shared Function LastIndexOf(Of T) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member LastIndexOf : 
-        array : 'T[] * 
+        [<NotNullAttribute>] array : 'T[] * 
         value : 'T * 
         startIndex : int -> int 
 

@@ -9,8 +9,9 @@ Returns true if at least one attribute of type *T* specified in *member* exists.
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static bool HasCustomAttribute<T>(
-	this ICustomAttributeProvider member,
+	[NotNullAttribute] this ICustomAttributeProvider member,
 	bool inherit = false
 )
 where T : Attribute
@@ -20,8 +21,9 @@ where T : Attribute
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function HasCustomAttribute(Of T As Attribute) ( 
-	member As ICustomAttributeProvider,
+	<NotNullAttribute> member As ICustomAttributeProvider,
 	Optional inherit As Boolean = false
 ) As Boolean
 ```
@@ -29,8 +31,9 @@ Public Shared Function HasCustomAttribute(Of T As Attribute) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member HasCustomAttribute : 
-        member : ICustomAttributeProvider * 
+        [<NotNullAttribute>] member : ICustomAttributeProvider * 
         ?inherit : bool 
 (* Defaults:
         let _inherit = defaultArg inherit false

@@ -9,8 +9,10 @@ Splits the input sequence into a sequence of chunks of the specified size.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static IEnumerable<T[]> Split<T>(
-	this IEnumerable<T> source,
+	[NotNullAttribute] this IEnumerable<T> source,
 	int size
 )
 
@@ -19,8 +21,10 @@ public static IEnumerable<T[]> Split<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function Split(Of T) ( 
-	source As IEnumerable(Of T),
+	<NotNullAttribute> source As IEnumerable(Of T),
 	size As Integer
 ) As IEnumerable(Of T())
 ```
@@ -28,8 +32,10 @@ Public Shared Function Split(Of T) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member Split : 
-        source : IEnumerable<'T> * 
+        [<NotNullAttribute>] source : IEnumerable<'T> * 
         size : int -> IEnumerable<'T[]> 
 
 ```

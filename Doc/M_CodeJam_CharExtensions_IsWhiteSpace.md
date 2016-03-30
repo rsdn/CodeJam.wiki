@@ -9,6 +9,7 @@ Infix form of <a href="http://msdn2.microsoft.com/en-us/library/t809ektx" target
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static bool IsWhiteSpace(
 	this char chr
 )
@@ -17,6 +18,7 @@ public static bool IsWhiteSpace(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function IsWhiteSpace ( 
 	chr As Char
 ) As Boolean
@@ -25,6 +27,7 @@ Public Shared Function IsWhiteSpace (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member IsWhiteSpace : 
         chr : char -> bool 
 

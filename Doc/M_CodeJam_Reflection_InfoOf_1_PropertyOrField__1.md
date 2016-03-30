@@ -9,23 +9,29 @@ Returns the property or field.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static MemberInfo PropertyOrField<TValue>(
-	Expression<Func<T, TValue>> expression
+	[NotNullAttribute] Expression<Func<T, TValue>> expression
 )
 
 ```
 
 **VB**<br />
 ``` VB
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function PropertyOrField(Of TValue) ( 
-	expression As Expression(Of Func(Of T, TValue))
+	<NotNullAttribute> expression As Expression(Of Func(Of T, TValue))
 ) As MemberInfo
 ```
 
 **F#**<br />
 ``` F#
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member PropertyOrField : 
-        expression : Expression<Func<'T, 'TValue>> -> MemberInfo 
+        [<NotNullAttribute>] expression : Expression<Func<'T, 'TValue>> -> MemberInfo 
 
 ```
 

@@ -10,8 +10,8 @@ Returns string value of optional element.
 **C#**<br />
 ``` C#
 public static string OptionalElementValue(
-	this XElement parent,
-	XName name,
+	[NotNullAttribute] this XElement parent,
+	[NotNullAttribute] XName name,
 	string defaultValue
 )
 ```
@@ -20,8 +20,8 @@ public static string OptionalElementValue(
 ``` VB
 <ExtensionAttribute>
 Public Shared Function OptionalElementValue ( 
-	parent As XElement,
-	name As XName,
+	<NotNullAttribute> parent As XElement,
+	<NotNullAttribute> name As XName,
 	defaultValue As String
 ) As String
 ```
@@ -30,8 +30,8 @@ Public Shared Function OptionalElementValue (
 ``` F#
 [<ExtensionAttribute>]
 static member OptionalElementValue : 
-        parent : XElement * 
-        name : XName * 
+        [<NotNullAttribute>] parent : XElement * 
+        [<NotNullAttribute>] name : XName * 
         defaultValue : string -> string 
 
 ```

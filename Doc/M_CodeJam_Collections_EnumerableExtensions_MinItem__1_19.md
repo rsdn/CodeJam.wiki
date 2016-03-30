@@ -9,9 +9,10 @@ Invokes a *selector* on each element of a *source* and returns the item with min
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static TSource MinItem<TSource>(
-	this IEnumerable<TSource> source,
-	Func<TSource, ushort> selector
+	[NotNullAttribute] this IEnumerable<TSource> source,
+	[NotNullAttribute][InstantHandleAttribute] Func<TSource, ushort> selector
 )
 
 ```
@@ -19,18 +20,20 @@ public static TSource MinItem<TSource>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function MinItem(Of TSource) ( 
-	source As IEnumerable(Of TSource),
-	selector As Func(Of TSource, UShort)
+	<NotNullAttribute> source As IEnumerable(Of TSource),
+	<NotNullAttribute><InstantHandleAttribute> selector As Func(Of TSource, UShort)
 ) As TSource
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member MinItem : 
-        source : IEnumerable<'TSource> * 
-        selector : Func<'TSource, uint16> -> 'TSource 
+        [<NotNullAttribute>] source : IEnumerable<'TSource> * 
+        [<NotNullAttribute>][<InstantHandleAttribute>] selector : Func<'TSource, uint16> -> 'TSource 
 
 ```
 

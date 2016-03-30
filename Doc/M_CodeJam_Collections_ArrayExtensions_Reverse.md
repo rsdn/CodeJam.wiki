@@ -10,7 +10,7 @@ Reverses the sequence of the elements in the entire one-dimensional <a href="htt
 **C#**<br />
 ``` C#
 public static void Reverse(
-	this Array array
+	[NotNullAttribute] this Array array
 )
 ```
 
@@ -18,7 +18,7 @@ public static void Reverse(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub Reverse ( 
-	array As Array
+	<NotNullAttribute> array As Array
 )
 ```
 
@@ -26,7 +26,7 @@ Public Shared Sub Reverse (
 ``` F#
 [<ExtensionAttribute>]
 static member Reverse : 
-        array : Array -> unit 
+        [<NotNullAttribute>] array : Array -> unit 
 
 ```
 

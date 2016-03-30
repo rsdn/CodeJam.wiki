@@ -12,11 +12,13 @@ Exception factory class
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class CodeExceptions
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public NotInheritable Class CodeExceptions
 ```
 
@@ -24,6 +26,7 @@ Public NotInheritable Class CodeExceptions
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
+[<PublicAPIAttribute>]
 type CodeExceptions =  class end
 ```
 
@@ -41,9 +44,11 @@ Creates</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![
 Creates</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_ArgumentNullOrEmpty">ArgumentNullOrEmpty</a></td><td>
 Creates  for empty string</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_BreakIfAttached">BreakIfAttached</a></td><td>
 BreaksExecution if debugger attached</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_InvalidOperation">InvalidOperation</a></td><td>
-Creates</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_UnexpectedValue">UnexpectedValue(Object)</a></td><td>
-Creates . Used to be thrown from the default: switch clause</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_UnexpectedValue_1">UnexpectedValue(String, Object[])</a></td><td>
-Creates . Used to be thrown from default: switch clause</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_Unreachable">Unreachable</a></td><td>
+Creates</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_ObjectDisposed">ObjectDisposed(Type)</a></td><td>
+Throw this if the object is disposed.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_ObjectDisposed_1">ObjectDisposed(Type, String, Object[])</a></td><td>
+Throw this if the object is disposed.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_UnexpectedValue">UnexpectedValue(String, Object[])</a></td><td>
+Creates . Used to be thrown from default: switch clause</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_UnexpectedValue__1">UnexpectedValue(T)(T)</a></td><td>
+Creates . Used to be thrown from the default: switch clause</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_Unreachable">Unreachable</a></td><td>
 Used to be thrown in places expected to be unreachable.</td></tr></table>&nbsp;
 <a href="#codeexceptions-class">Back to Top</a>
 

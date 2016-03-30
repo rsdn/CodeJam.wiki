@@ -9,9 +9,10 @@ Returns true if at least one attribute of type *T* specified in *member* corresp
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static bool HasCustomAttribute<T>(
-	this ICustomAttributeProvider member,
-	Func<T, bool> predicate,
+	[NotNullAttribute] this ICustomAttributeProvider member,
+	[NotNullAttribute] Func<T, bool> predicate,
 	bool inherit = false
 )
 where T : Attribute
@@ -21,9 +22,10 @@ where T : Attribute
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function HasCustomAttribute(Of T As Attribute) ( 
-	member As ICustomAttributeProvider,
-	predicate As Func(Of T, Boolean),
+	<NotNullAttribute> member As ICustomAttributeProvider,
+	<NotNullAttribute> predicate As Func(Of T, Boolean),
 	Optional inherit As Boolean = false
 ) As Boolean
 ```
@@ -31,9 +33,10 @@ Public Shared Function HasCustomAttribute(Of T As Attribute) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member HasCustomAttribute : 
-        member : ICustomAttributeProvider * 
-        predicate : Func<'T, bool> * 
+        [<NotNullAttribute>] member : ICustomAttributeProvider * 
+        [<NotNullAttribute>] predicate : Func<'T, bool> * 
         ?inherit : bool 
 (* Defaults:
         let _inherit = defaultArg inherit false

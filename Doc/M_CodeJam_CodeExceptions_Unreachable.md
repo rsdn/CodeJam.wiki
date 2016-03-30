@@ -9,25 +9,31 @@ Used to be thrown in places expected to be unreachable.
 
 **C#**<br />
 ``` C#
+[StringFormatMethodAttribute("messageFormat")]
+[NotNullAttribute]
 public static NotSupportedException Unreachable(
-	string messageFormat,
-	params Object[] args
+	[NotNullAttribute] string messageFormat,
+	[CanBeNullAttribute] params Object[] args
 )
 ```
 
 **VB**<br />
 ``` VB
+<StringFormatMethodAttribute("messageFormat")>
+<NotNullAttribute>
 Public Shared Function Unreachable ( 
-	messageFormat As String,
-	ParamArray args As Object()
+	<NotNullAttribute> messageFormat As String,
+	<CanBeNullAttribute> ParamArray args As Object()
 ) As NotSupportedException
 ```
 
 **F#**<br />
 ``` F#
+[<StringFormatMethodAttribute("messageFormat")>]
+[<NotNullAttribute>]
 static member Unreachable : 
-        messageFormat : string * 
-        args : Object[] -> NotSupportedException 
+        [<NotNullAttribute>] messageFormat : string * 
+        [<CanBeNullAttribute>] args : Object[] -> NotSupportedException 
 
 ```
 

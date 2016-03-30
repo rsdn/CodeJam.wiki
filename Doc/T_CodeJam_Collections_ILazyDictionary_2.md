@@ -9,17 +9,20 @@ Dictionary with lazy values initialization.
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public interface ILazyDictionary<in TKey, out TValue>
 
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public Interface ILazyDictionary(Of In TKey, Out TValue)
 ```
 
 **F#**<br />
 ``` F#
+[<PublicAPIAttribute>]
 type ILazyDictionary<'TKey, 'TValue> =  interface end
 ```
 

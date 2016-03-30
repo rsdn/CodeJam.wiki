@@ -12,12 +12,14 @@ Extensions for <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" targe
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class EnumerableExtensions
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PublicAPIAttribute>
 Public NotInheritable Class EnumerableExtensions
 ```
 
@@ -26,6 +28,7 @@ Public NotInheritable Class EnumerableExtensions
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
+[<PublicAPIAttribute>]
 type EnumerableExtensions =  class end
 ```
 
@@ -99,7 +102,8 @@ Sorts the elements of a sequence in ascending order.</td></tr><tr><td>![Public m
 Sorts the elements of a sequence in descending order.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_Prepend__1">Prepend(T)(IEnumerable(T), T)</a></td><td>
 Prepends specified *element* to the collection start.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_Prepend__1_1">Prepend(T)(IEnumerable(T), T[])</a></td><td>
 Prepends specified *elements* to the collection start.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_Split__1">Split(T)</a></td><td>
-Splits the input sequence into a sequence of chunks of the specified size.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_ToHashSet__1">ToHashSet(T)(IEnumerable(T))</a></td><td>
+Splits the input sequence into a sequence of chunks of the specified size.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_TakeLast__1">TakeLast(TSource)</a></td><td>
+Returns a specified number of contiguous elements from the end of a sequence.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_ToHashSet__1">ToHashSet(T)(IEnumerable(T))</a></td><td>
 Creates a <a href="http://msdn2.microsoft.com/en-us/library/bb359438" target="_blank">HashSet(T)</a> from an <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable(T)</a>.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_ToHashSet__1_1">ToHashSet(T)(IEnumerable(T), IEqualityComparer(T))</a></td><td>
 Creates a <a href="http://msdn2.microsoft.com/en-us/library/bb359438" target="_blank">HashSet(T)</a> from an <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable(T)</a> with the specified equality comparer.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_TopoSort__1">TopoSort(T)(IEnumerable(T), Func(T, IEnumerable(T)))</a></td><td>
 Performs topological sort on *source*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_TopoSort__1_1">TopoSort(T)(IEnumerable(T), Func(T, IEnumerable(T)), IEqualityComparer(T))</a></td><td>

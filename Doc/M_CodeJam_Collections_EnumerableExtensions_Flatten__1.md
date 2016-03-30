@@ -9,9 +9,11 @@ Returns a flattened sequence from a graph or hierarchy of elements by using the 
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static IEnumerable<T> Flatten<T>(
-	this IEnumerable<T> source,
-	Func<T, IEnumerable<T>> childrenSelector
+	[NotNullAttribute] this IEnumerable<T> source,
+	[NotNullAttribute] Func<T, IEnumerable<T>> childrenSelector
 )
 
 ```
@@ -19,18 +21,22 @@ public static IEnumerable<T> Flatten<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function Flatten(Of T) ( 
-	source As IEnumerable(Of T),
-	childrenSelector As Func(Of T, IEnumerable(Of T))
+	<NotNullAttribute> source As IEnumerable(Of T),
+	<NotNullAttribute> childrenSelector As Func(Of T, IEnumerable(Of T))
 ) As IEnumerable(Of T)
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member Flatten : 
-        source : IEnumerable<'T> * 
-        childrenSelector : Func<'T, IEnumerable<'T>> -> IEnumerable<'T> 
+        [<NotNullAttribute>] source : IEnumerable<'T> * 
+        [<NotNullAttribute>] childrenSelector : Func<'T, IEnumerable<'T>> -> IEnumerable<'T> 
 
 ```
 

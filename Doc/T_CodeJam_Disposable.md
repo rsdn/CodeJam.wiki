@@ -12,12 +12,14 @@ Helper methods for <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" t
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class Disposable
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PublicAPIAttribute>
 Public NotInheritable Class Disposable
 ```
 
@@ -26,6 +28,7 @@ Public NotInheritable Class Disposable
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
+[<PublicAPIAttribute>]
 type Disposable =  class end
 ```
 

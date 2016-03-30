@@ -10,21 +10,21 @@ Initiailze instance.
 **C#**<br />
 ``` C#
 public ConcurrentLazyDictionary(
-	Func<TKey, TValue> valueFactory
+	[NotNullAttribute] Func<TKey, TValue> valueFactory
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Sub New ( 
-	valueFactory As Func(Of TKey, TValue)
+	<NotNullAttribute> valueFactory As Func(Of TKey, TValue)
 )
 ```
 
 **F#**<br />
 ``` F#
 new : 
-        valueFactory : Func<'TKey, 'TValue> -> ConcurrentLazyDictionary
+        [<NotNullAttribute>] valueFactory : Func<'TKey, 'TValue> -> ConcurrentLazyDictionary
 ```
 
 

@@ -9,27 +9,33 @@ Trims *str* prefix if it equals to *suffix*.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static string TrimSuffix(
-	this string str,
-	string suffix
+	[NotNullAttribute] this string str,
+	[CanBeNullAttribute] string suffix
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function TrimSuffix ( 
-	str As String,
-	suffix As String
+	<NotNullAttribute> str As String,
+	<CanBeNullAttribute> suffix As String
 ) As String
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member TrimSuffix : 
-        str : string * 
-        suffix : string -> string 
+        [<NotNullAttribute>] str : string * 
+        [<CanBeNullAttribute>] suffix : string -> string 
 
 ```
 

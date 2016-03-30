@@ -9,8 +9,9 @@ Converts the string representation of the name or numeric *value* of one or more
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static T Parse<T>(
-	string value,
+	[NotNullAttribute] string value,
 	bool ignoreCase = true
 )
 
@@ -18,16 +19,18 @@ public static T Parse<T>(
 
 **VB**<br />
 ``` VB
+<PureAttribute>
 Public Shared Function Parse(Of T) ( 
-	value As String,
+	<NotNullAttribute> value As String,
 	Optional ignoreCase As Boolean = true
 ) As T
 ```
 
 **F#**<br />
 ``` F#
+[<PureAttribute>]
 static member Parse : 
-        value : string * 
+        [<NotNullAttribute>] value : string * 
         ?ignoreCase : bool 
 (* Defaults:
         let _ignoreCase = defaultArg ignoreCase true

@@ -9,11 +9,13 @@ The <a href="http://msdn2.microsoft.com/en-us/library/bb300132" target="_blank">
 
 **C#**<br />
 ``` C#
+[EditorBrowsableAttribute(EditorBrowsableState.Never)]
 public struct WriteLockScope : IDisposable
 ```
 
 **VB**<br />
 ``` VB
+<EditorBrowsableAttribute(EditorBrowsableState.Never)>
 Public Structure WriteLockScope
 	Implements IDisposable
 ```
@@ -21,6 +23,7 @@ Public Structure WriteLockScope
 **F#**<br />
 ``` F#
 [<SealedAttribute>]
+[<EditorBrowsableAttribute(EditorBrowsableState.Never)>]
 type WriteLockScope =  
     struct
         interface IDisposable

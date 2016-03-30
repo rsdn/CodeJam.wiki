@@ -9,27 +9,30 @@ Determines whether the *type* derives from the specified *check*.
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static bool IsSubClass(
-	this Type type,
-	Type check
+	[NotNullAttribute] this Type type,
+	[NotNullAttribute] Type check
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function IsSubClass ( 
-	type As Type,
-	check As Type
+	<NotNullAttribute> type As Type,
+	<NotNullAttribute> check As Type
 ) As Boolean
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member IsSubClass : 
-        type : Type * 
-        check : Type -> bool 
+        [<NotNullAttribute>] type : Type * 
+        [<NotNullAttribute>] check : Type -> bool 
 
 ```
 

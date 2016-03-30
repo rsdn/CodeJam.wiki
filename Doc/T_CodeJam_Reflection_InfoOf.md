@@ -12,11 +12,13 @@ Provides a helper class to get the property, field, ctor or method from an expre
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class InfoOf
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public NotInheritable Class InfoOf
 ```
 
@@ -24,6 +26,7 @@ Public NotInheritable Class InfoOf
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
+[<PublicAPIAttribute>]
 type InfoOf =  class end
 ```
 

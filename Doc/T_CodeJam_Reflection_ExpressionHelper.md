@@ -12,11 +12,13 @@ Provides a helper class to get the property, field, ctor or method from an expre
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class ExpressionHelper
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public NotInheritable Class ExpressionHelper
 ```
 
@@ -24,6 +26,7 @@ Public NotInheritable Class ExpressionHelper
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
+[<PublicAPIAttribute>]
 type ExpressionHelper =  class end
 ```
 

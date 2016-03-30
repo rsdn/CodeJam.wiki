@@ -10,8 +10,8 @@ Invokes the dispose for each item in the *disposables*.
 **C#**<br />
 ``` C#
 public static void DisposeAll(
-	this IEnumerable<IDisposable> disposables,
-	Func<Exception, bool> exceptionHandler
+	[NotNullAttribute][InstantHandleAttribute] this IEnumerable<IDisposable> disposables,
+	[NotNullAttribute][InstantHandleAttribute] Func<Exception, bool> exceptionHandler
 )
 ```
 
@@ -19,8 +19,8 @@ public static void DisposeAll(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub DisposeAll ( 
-	disposables As IEnumerable(Of IDisposable),
-	exceptionHandler As Func(Of Exception, Boolean)
+	<NotNullAttribute><InstantHandleAttribute> disposables As IEnumerable(Of IDisposable),
+	<NotNullAttribute><InstantHandleAttribute> exceptionHandler As Func(Of Exception, Boolean)
 )
 ```
 
@@ -28,8 +28,8 @@ Public Shared Sub DisposeAll (
 ``` F#
 [<ExtensionAttribute>]
 static member DisposeAll : 
-        disposables : IEnumerable<IDisposable> * 
-        exceptionHandler : Func<Exception, bool> -> unit 
+        [<NotNullAttribute>][<InstantHandleAttribute>] disposables : IEnumerable<IDisposable> * 
+        [<NotNullAttribute>][<InstantHandleAttribute>] exceptionHandler : Func<Exception, bool> -> unit 
 
 ```
 

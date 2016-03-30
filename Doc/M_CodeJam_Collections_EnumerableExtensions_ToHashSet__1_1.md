@@ -9,9 +9,11 @@ Creates a <a href="http://msdn2.microsoft.com/en-us/library/bb359438" target="_b
 
 **C#**<br />
 ``` C#
+[PureAttribute]
+[NotNullAttribute]
 public static HashSet<T> ToHashSet<T>(
-	this IEnumerable<T> source,
-	IEqualityComparer<T> comparer
+	[NotNullAttribute] this IEnumerable<T> source,
+	[NotNullAttribute] IEqualityComparer<T> comparer
 )
 
 ```
@@ -19,18 +21,22 @@ public static HashSet<T> ToHashSet<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
+<NotNullAttribute>
 Public Shared Function ToHashSet(Of T) ( 
-	source As IEnumerable(Of T),
-	comparer As IEqualityComparer(Of T)
+	<NotNullAttribute> source As IEnumerable(Of T),
+	<NotNullAttribute> comparer As IEqualityComparer(Of T)
 ) As HashSet(Of T)
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
+[<NotNullAttribute>]
 static member ToHashSet : 
-        source : IEnumerable<'T> * 
-        comparer : IEqualityComparer<'T> -> HashSet<'T> 
+        [<NotNullAttribute>] source : IEnumerable<'T> * 
+        [<NotNullAttribute>] comparer : IEqualityComparer<'T> -> HashSet<'T> 
 
 ```
 

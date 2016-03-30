@@ -9,6 +9,8 @@ Indicates whether the specified collection is not null nor empty.
 
 **C#**<br />
 ``` C#
+[PureAttribute]
+[ContractAnnotationAttribute("collection:null => false")]
 public static bool NotNullNorEmpty<T>(
 	this ICollection<T> collection
 )
@@ -18,6 +20,8 @@ public static bool NotNullNorEmpty<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
+<ContractAnnotationAttribute("collection:null => false")>
 Public Shared Function NotNullNorEmpty(Of T) ( 
 	collection As ICollection(Of T)
 ) As Boolean
@@ -26,6 +30,8 @@ Public Shared Function NotNullNorEmpty(Of T) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
+[<ContractAnnotationAttribute("collection:null => false")>]
 static member NotNullNorEmpty : 
         collection : ICollection<'T> -> bool 
 

@@ -10,9 +10,9 @@ Returns value of optional element.
 **C#**<br />
 ``` C#
 public static T OptionalElementValue<T>(
-	this XElement parent,
-	XName name,
-	Func<XElement, T> valueSelector,
+	[NotNullAttribute] this XElement parent,
+	[NotNullAttribute] XName name,
+	[NotNullAttribute] Func<XElement, T> valueSelector,
 	T defaultValue
 )
 
@@ -22,9 +22,9 @@ public static T OptionalElementValue<T>(
 ``` VB
 <ExtensionAttribute>
 Public Shared Function OptionalElementValue(Of T) ( 
-	parent As XElement,
-	name As XName,
-	valueSelector As Func(Of XElement, T),
+	<NotNullAttribute> parent As XElement,
+	<NotNullAttribute> name As XName,
+	<NotNullAttribute> valueSelector As Func(Of XElement, T),
 	defaultValue As T
 ) As T
 ```
@@ -33,9 +33,9 @@ Public Shared Function OptionalElementValue(Of T) (
 ``` F#
 [<ExtensionAttribute>]
 static member OptionalElementValue : 
-        parent : XElement * 
-        name : XName * 
-        valueSelector : Func<XElement, 'T> * 
+        [<NotNullAttribute>] parent : XElement * 
+        [<NotNullAttribute>] name : XName * 
+        [<NotNullAttribute>] valueSelector : Func<XElement, 'T> * 
         defaultValue : 'T -> 'T 
 
 ```

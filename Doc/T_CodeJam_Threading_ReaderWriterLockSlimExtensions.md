@@ -12,12 +12,14 @@ Represents the extenion methods for <a href="http://msdn2.microsoft.com/en-us/li
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class ReaderWriterLockSlimExtensions
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PublicAPIAttribute>
 Public NotInheritable Class ReaderWriterLockSlimExtensions
 ```
 
@@ -26,6 +28,7 @@ Public NotInheritable Class ReaderWriterLockSlimExtensions
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
+[<PublicAPIAttribute>]
 type ReaderWriterLockSlimExtensions =  class end
 ```
 

@@ -10,9 +10,9 @@ Adds a key/value pair to the <a href="http://msdn2.microsoft.com/en-us/library/s
 **C#**<br />
 ``` C#
 public static TValue GetOrAdd<TKey, TValue>(
-	this IDictionary<TKey, TValue> dictionary,
+	[NotNullAttribute] this IDictionary<TKey, TValue> dictionary,
 	TKey key,
-	Func<TKey, TValue> valueFactory
+	[NotNullAttribute][InstantHandleAttribute] Func<TKey, TValue> valueFactory
 )
 
 ```
@@ -21,9 +21,9 @@ public static TValue GetOrAdd<TKey, TValue>(
 ``` VB
 <ExtensionAttribute>
 Public Shared Function GetOrAdd(Of TKey, TValue) ( 
-	dictionary As IDictionary(Of TKey, TValue),
+	<NotNullAttribute> dictionary As IDictionary(Of TKey, TValue),
 	key As TKey,
-	valueFactory As Func(Of TKey, TValue)
+	<NotNullAttribute><InstantHandleAttribute> valueFactory As Func(Of TKey, TValue)
 ) As TValue
 ```
 
@@ -31,9 +31,9 @@ Public Shared Function GetOrAdd(Of TKey, TValue) (
 ``` F#
 [<ExtensionAttribute>]
 static member GetOrAdd : 
-        dictionary : IDictionary<'TKey, 'TValue> * 
+        [<NotNullAttribute>] dictionary : IDictionary<'TKey, 'TValue> * 
         key : 'TKey * 
-        valueFactory : Func<'TKey, 'TValue> -> 'TValue 
+        [<NotNullAttribute>][<InstantHandleAttribute>] valueFactory : Func<'TKey, 'TValue> -> 'TValue 
 
 ```
 

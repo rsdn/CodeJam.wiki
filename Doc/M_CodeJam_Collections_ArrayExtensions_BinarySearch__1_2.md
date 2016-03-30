@@ -9,8 +9,9 @@ Searches an entire one-dimensional sorted <a href="http://msdn2.microsoft.com/en
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static int BinarySearch<T>(
-	this T[] array,
+	[NotNullAttribute] this T[] array,
 	T value
 )
 
@@ -19,8 +20,9 @@ public static int BinarySearch<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function BinarySearch(Of T) ( 
-	array As T(),
+	<NotNullAttribute> array As T(),
 	value As T
 ) As Integer
 ```
@@ -28,8 +30,9 @@ Public Shared Function BinarySearch(Of T) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member BinarySearch : 
-        array : 'T[] * 
+        [<NotNullAttribute>] array : 'T[] * 
         value : 'T -> int 
 
 ```

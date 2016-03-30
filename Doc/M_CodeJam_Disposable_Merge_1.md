@@ -9,6 +9,8 @@ Combine multiple <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" tar
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static IDisposable Merge(
 	params IDisposable[] disposables
 )
@@ -16,6 +18,8 @@ public static IDisposable Merge(
 
 **VB**<br />
 ``` VB
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function Merge ( 
 	ParamArray disposables As IDisposable()
 ) As IDisposable
@@ -23,6 +27,8 @@ Public Shared Function Merge (
 
 **F#**<br />
 ``` F#
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member Merge : 
         disposables : IDisposable[] -> IDisposable 
 

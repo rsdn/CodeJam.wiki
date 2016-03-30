@@ -10,8 +10,8 @@ Adds the elements to the end of the <a href="http://msdn2.microsoft.com/en-us/li
 **C#**<br />
 ``` C#
 public static void AddRange<T>(
-	this ICollection<T> source,
-	IList<T> items
+	[NotNullAttribute] this ICollection<T> source,
+	[NotNullAttribute] IList<T> items
 )
 
 ```
@@ -20,8 +20,8 @@ public static void AddRange<T>(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub AddRange(Of T) ( 
-	source As ICollection(Of T),
-	items As IList(Of T)
+	<NotNullAttribute> source As ICollection(Of T),
+	<NotNullAttribute> items As IList(Of T)
 )
 ```
 
@@ -29,8 +29,8 @@ Public Shared Sub AddRange(Of T) (
 ``` F#
 [<ExtensionAttribute>]
 static member AddRange : 
-        source : ICollection<'T> * 
-        items : IList<'T> -> unit 
+        [<NotNullAttribute>] source : ICollection<'T> * 
+        [<NotNullAttribute>] items : IList<'T> -> unit 
 
 ```
 

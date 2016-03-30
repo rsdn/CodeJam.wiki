@@ -9,31 +9,40 @@ Assertion for the argument value
 
 **C#**<br />
 ``` C#
+[ConditionalAttribute("DEBUG")]
+[AssertionMethodAttribute]
+[StringFormatMethodAttribute("messageFormat")]
 public static void AssertArgument(
 	bool condition,
-	string argName,
-	string messageFormat,
-	params Object[] args
+	[NotNullAttribute][InvokerParameterNameAttribute] string argName,
+	[NotNullAttribute] string messageFormat,
+	[CanBeNullAttribute] params Object[] args
 )
 ```
 
 **VB**<br />
 ``` VB
+<ConditionalAttribute("DEBUG")>
+<AssertionMethodAttribute>
+<StringFormatMethodAttribute("messageFormat")>
 Public Shared Sub AssertArgument ( 
 	condition As Boolean,
-	argName As String,
-	messageFormat As String,
-	ParamArray args As Object()
+	<NotNullAttribute><InvokerParameterNameAttribute> argName As String,
+	<NotNullAttribute> messageFormat As String,
+	<CanBeNullAttribute> ParamArray args As Object()
 )
 ```
 
 **F#**<br />
 ``` F#
+[<ConditionalAttribute("DEBUG")>]
+[<AssertionMethodAttribute>]
+[<StringFormatMethodAttribute("messageFormat")>]
 static member AssertArgument : 
         condition : bool * 
-        argName : string * 
-        messageFormat : string * 
-        args : Object[] -> unit 
+        [<NotNullAttribute>][<InvokerParameterNameAttribute>] argName : string * 
+        [<NotNullAttribute>] messageFormat : string * 
+        [<CanBeNullAttribute>] args : Object[] -> unit 
 
 ```
 

@@ -1,7 +1,7 @@
 # Fn(*T*) Class
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-\[Missing <summary> documentation for "T:CodeJam.Fn`1"\]
+Helper methods for <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">Func(TResult)</a>
 
 
 ## Inheritance Hierarchy
@@ -12,12 +12,14 @@
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public static class Fn<T>
 
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public NotInheritable Class Fn(Of T)
 ```
 
@@ -25,6 +27,7 @@ Public NotInheritable Class Fn(Of T)
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
+[<PublicAPIAttribute>]
 type Fn<'T> =  class end
 ```
 

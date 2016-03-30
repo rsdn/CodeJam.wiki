@@ -10,6 +10,7 @@ Represents a 3-tuple.
 **C#**<br />
 ``` C#
 [SerializableAttribute]
+[PublicAPIAttribute]
 public struct TupleStruct<T1, T2, T3> : IStructuralEquatable, 
 	IStructuralComparable, IComparable
 
@@ -18,6 +19,7 @@ public struct TupleStruct<T1, T2, T3> : IStructuralEquatable,
 **VB**<br />
 ``` VB
 <SerializableAttribute>
+<PublicAPIAttribute>
 Public Structure TupleStruct(Of T1, T2, T3)
 	Implements IStructuralEquatable, IStructuralComparable, IComparable
 ```
@@ -26,6 +28,7 @@ Public Structure TupleStruct(Of T1, T2, T3)
 ``` F#
 [<SealedAttribute>]
 [<SerializableAttribute>]
+[<PublicAPIAttribute>]
 type TupleStruct<'T1, 'T2, 'T3> =  
     struct
         interface IStructuralEquatable

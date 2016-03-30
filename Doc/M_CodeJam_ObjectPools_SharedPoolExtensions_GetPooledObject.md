@@ -9,24 +9,27 @@ Gets an <a href="T_CodeJam_ObjectPools_PooledObject_1">PooledObject(T)</a> from 
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static PooledObject<StringBuilder> GetPooledObject(
-	this ObjectPool<StringBuilder> pool
+	[NotNullAttribute] this ObjectPool<StringBuilder> pool
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function GetPooledObject ( 
-	pool As ObjectPool(Of StringBuilder)
+	<NotNullAttribute> pool As ObjectPool(Of StringBuilder)
 ) As PooledObject(Of StringBuilder)
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member GetPooledObject : 
-        pool : ObjectPool<StringBuilder> -> PooledObject<StringBuilder> 
+        [<NotNullAttribute>] pool : ObjectPool<StringBuilder> -> PooledObject<StringBuilder> 
 
 ```
 

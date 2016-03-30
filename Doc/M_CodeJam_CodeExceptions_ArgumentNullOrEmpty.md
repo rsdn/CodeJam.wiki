@@ -9,22 +9,25 @@ Creates  for empty string
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
 public static ArgumentException ArgumentNullOrEmpty(
-	string argumentName
+	[NotNullAttribute][InvokerParameterNameAttribute] string argumentName
 )
 ```
 
 **VB**<br />
 ``` VB
+<NotNullAttribute>
 Public Shared Function ArgumentNullOrEmpty ( 
-	argumentName As String
+	<NotNullAttribute><InvokerParameterNameAttribute> argumentName As String
 ) As ArgumentException
 ```
 
 **F#**<br />
 ``` F#
+[<NotNullAttribute>]
 static member ArgumentNullOrEmpty : 
-        argumentName : string -> ArgumentException 
+        [<NotNullAttribute>][<InvokerParameterNameAttribute>] argumentName : string -> ArgumentException 
 
 ```
 

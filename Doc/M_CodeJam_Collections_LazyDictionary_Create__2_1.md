@@ -9,9 +9,11 @@ Creates implementation of <a href="T_CodeJam_Collections_ILazyDictionary_2">ILaz
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static ILazyDictionary<TKey, TValue> Create<TKey, TValue>(
-	Func<TKey, TValue> valueFactory,
-	IEqualityComparer<TKey> comparer,
+	[NotNullAttribute] Func<TKey, TValue> valueFactory,
+	[NotNullAttribute] IEqualityComparer<TKey> comparer,
 	bool threadSafe
 )
 
@@ -19,18 +21,22 @@ public static ILazyDictionary<TKey, TValue> Create<TKey, TValue>(
 
 **VB**<br />
 ``` VB
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function Create(Of TKey, TValue) ( 
-	valueFactory As Func(Of TKey, TValue),
-	comparer As IEqualityComparer(Of TKey),
+	<NotNullAttribute> valueFactory As Func(Of TKey, TValue),
+	<NotNullAttribute> comparer As IEqualityComparer(Of TKey),
 	threadSafe As Boolean
 ) As ILazyDictionary(Of TKey, TValue)
 ```
 
 **F#**<br />
 ``` F#
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member Create : 
-        valueFactory : Func<'TKey, 'TValue> * 
-        comparer : IEqualityComparer<'TKey> * 
+        [<NotNullAttribute>] valueFactory : Func<'TKey, 'TValue> * 
+        [<NotNullAttribute>] comparer : IEqualityComparer<'TKey> * 
         threadSafe : bool -> ILazyDictionary<'TKey, 'TValue> 
 
 ```

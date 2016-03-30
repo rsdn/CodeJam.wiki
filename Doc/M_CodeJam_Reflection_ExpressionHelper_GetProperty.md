@@ -9,22 +9,28 @@ Returns the property.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static PropertyInfo GetProperty(
-	LambdaExpression expression
+	[NotNullAttribute] LambdaExpression expression
 )
 ```
 
 **VB**<br />
 ``` VB
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function GetProperty ( 
-	expression As LambdaExpression
+	<NotNullAttribute> expression As LambdaExpression
 ) As PropertyInfo
 ```
 
 **F#**<br />
 ``` F#
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member GetProperty : 
-        expression : LambdaExpression -> PropertyInfo 
+        [<NotNullAttribute>] expression : LambdaExpression -> PropertyInfo 
 
 ```
 

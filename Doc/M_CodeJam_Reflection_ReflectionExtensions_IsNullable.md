@@ -9,24 +9,27 @@ Gets a value indicating whether the *type* is Nullable<> type.
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static bool IsNullable(
-	this Type type
+	[CanBeNullAttribute] this Type type
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function IsNullable ( 
-	type As Type
+	<CanBeNullAttribute> type As Type
 ) As Boolean
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member IsNullable : 
-        type : Type -> bool 
+        [<CanBeNullAttribute>] type : Type -> bool 
 
 ```
 

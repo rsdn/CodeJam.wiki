@@ -9,8 +9,10 @@ Casts the specified sequence to <a href="http://msdn2.microsoft.com/en-us/librar
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public static List<T> AsList<T>(
-	this IEnumerable<T> source
+	[NotNullAttribute][InstantHandleAttribute] this IEnumerable<T> source
 )
 
 ```
@@ -18,16 +20,20 @@ public static List<T> AsList<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<NotNullAttribute>
+<PureAttribute>
 Public Shared Function AsList(Of T) ( 
-	source As IEnumerable(Of T)
+	<NotNullAttribute><InstantHandleAttribute> source As IEnumerable(Of T)
 ) As List(Of T)
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<NotNullAttribute>]
+[<PureAttribute>]
 static member AsList : 
-        source : IEnumerable<'T> -> List<'T> 
+        [<NotNullAttribute>][<InstantHandleAttribute>] source : IEnumerable<'T> -> List<'T> 
 
 ```
 

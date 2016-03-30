@@ -9,9 +9,10 @@ Returns true if at least one attribute of type *attrType* specified in *member* 
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static bool HasCustomAttribute(
-	this ICustomAttributeProvider member,
-	Type attrType,
+	[NotNullAttribute] this ICustomAttributeProvider member,
+	[NotNullAttribute] Type attrType,
 	bool inherit = false
 )
 ```
@@ -19,9 +20,10 @@ public static bool HasCustomAttribute(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function HasCustomAttribute ( 
-	member As ICustomAttributeProvider,
-	attrType As Type,
+	<NotNullAttribute> member As ICustomAttributeProvider,
+	<NotNullAttribute> attrType As Type,
 	Optional inherit As Boolean = false
 ) As Boolean
 ```
@@ -29,9 +31,10 @@ Public Shared Function HasCustomAttribute (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member HasCustomAttribute : 
-        member : ICustomAttributeProvider * 
-        attrType : Type * 
+        [<NotNullAttribute>] member : ICustomAttributeProvider * 
+        [<NotNullAttribute>] attrType : Type * 
         ?inherit : bool 
 (* Defaults:
         let _inherit = defaultArg inherit false

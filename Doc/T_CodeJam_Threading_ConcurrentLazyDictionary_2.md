@@ -12,18 +12,21 @@ Dictionary with lazy values initialization.
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public class ConcurrentLazyDictionary<TKey, TValue> : ILazyDictionary<TKey, TValue>
 
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public Class ConcurrentLazyDictionary(Of TKey, TValue)
 	Implements ILazyDictionary(Of TKey, TValue)
 ```
 
 **F#**<br />
 ``` F#
+[<PublicAPIAttribute>]
 type ConcurrentLazyDictionary<'TKey, 'TValue> =  
     class
         interface ILazyDictionary<'TKey, 'TValue>

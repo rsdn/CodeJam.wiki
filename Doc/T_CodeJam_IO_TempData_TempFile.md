@@ -12,11 +12,13 @@ Wraps reference on a temp file meant to be deleted on dispose
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public sealed class TempFile : TempData.TempBase
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public NotInheritable Class TempFile
 	Inherits TempData.TempBase
 ```
@@ -24,6 +26,7 @@ Public NotInheritable Class TempFile
 **F#**<br />
 ``` F#
 [<SealedAttribute>]
+[<PublicAPIAttribute>]
 type TempFile =  
     class
         inherit TempData.TempBase

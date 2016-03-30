@@ -9,27 +9,30 @@ Returns true, if length and content of *a* equals *b*.
 
 **C#**<br />
 ``` C#
+[PureAttribute]
 public static bool EqualsTo(
-	this Nullable<uint>[] a,
-	Nullable<uint>[] b
+	[CanBeNullAttribute] this Nullable<uint>[] a,
+	[CanBeNullAttribute] Nullable<uint>[] b
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
+<PureAttribute>
 Public Shared Function EqualsTo ( 
-	a As Nullable(Of UInteger)(),
-	b As Nullable(Of UInteger)()
+	<CanBeNullAttribute> a As Nullable(Of UInteger)(),
+	<CanBeNullAttribute> b As Nullable(Of UInteger)()
 ) As Boolean
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
+[<PureAttribute>]
 static member EqualsTo : 
-        a : Nullable<uint32>[] * 
-        b : Nullable<uint32>[] -> bool 
+        [<CanBeNullAttribute>] a : Nullable<uint32>[] * 
+        [<CanBeNullAttribute>] b : Nullable<uint32>[] -> bool 
 
 ```
 

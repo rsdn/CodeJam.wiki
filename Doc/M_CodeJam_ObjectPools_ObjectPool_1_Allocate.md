@@ -9,16 +9,22 @@ Produces an instance.
 
 **C#**<br />
 ``` C#
+[NotNullAttribute]
+[PureAttribute]
 public T Allocate()
 ```
 
 **VB**<br />
 ``` VB
+<NotNullAttribute>
+<PureAttribute>
 Public Function Allocate As T
 ```
 
 **F#**<br />
 ``` F#
+[<NotNullAttribute>]
+[<PureAttribute>]
 member Allocate : unit -> 'T 
 
 ```

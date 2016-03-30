@@ -9,18 +9,21 @@ Represents a value type that can be assigned null.
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public struct Option<T>
 
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public Structure Option(Of T)
 ```
 
 **F#**<br />
 ``` F#
 [<SealedAttribute>]
+[<PublicAPIAttribute>]
 type Option<'T> =  struct end
 ```
 

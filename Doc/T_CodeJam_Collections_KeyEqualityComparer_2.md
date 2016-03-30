@@ -12,12 +12,14 @@ An implementation of the <a href="http://msdn2.microsoft.com/en-us/library/ms132
 
 **C#**<br />
 ``` C#
+[PublicAPIAttribute]
 public sealed class KeyEqualityComparer<T, TKey> : IEqualityComparer<T>
 
 ```
 
 **VB**<br />
 ``` VB
+<PublicAPIAttribute>
 Public NotInheritable Class KeyEqualityComparer(Of T, TKey)
 	Implements IEqualityComparer(Of T)
 ```
@@ -25,6 +27,7 @@ Public NotInheritable Class KeyEqualityComparer(Of T, TKey)
 **F#**<br />
 ``` F#
 [<SealedAttribute>]
+[<PublicAPIAttribute>]
 type KeyEqualityComparer<'T, 'TKey> =  
     class
         interface IEqualityComparer<'T>
