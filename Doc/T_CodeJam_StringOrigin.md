@@ -24,7 +24,7 @@ type StringOrigin
 
 
 ## Members
-&nbsp;<table><tr><th></th><th>Member name</th><th>Value</th><th>Description</th></tr><tr><td /><td target="F:CodeJam.StringOrigin.Begin">**Begin**</td><td>0</td><td /></tr><tr><td /><td target="F:CodeJam.StringOrigin.End">**End**</td><td>1</td><td /></tr></table>
+&nbsp;<table><tr><th></th><th>Member name</th><th>Value</th><th>Description</th></tr><tr><td /><td target="F:CodeJam.StringOrigin.Begin">**Begin**</td><td>0</td><td>Relative to string begin.</td></tr><tr><td /><td target="F:CodeJam.StringOrigin.End">**End**</td><td>1</td><td>Relative to string end.</td></tr></table>
 
 ## See Also
 
