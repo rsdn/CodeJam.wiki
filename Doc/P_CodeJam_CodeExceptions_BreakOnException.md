@@ -1,7 +1,7 @@
 # CodeExceptions.BreakOnException Property 
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-Enables Break execution on assertion failure feature
+If true, breaks execution on assertion failure. Enabled by default.
 
 **Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 

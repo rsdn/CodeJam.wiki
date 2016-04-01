@@ -6,7 +6,7 @@
 
 ## Classes
 &nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Threading_AsyncOperationHelper">AsyncOperationHelper</a></td><td>
-Extension and utility methods for <a href="http://msdn2.microsoft.com/en-us/library/w30yxzdy" target="_blank">AsyncOperationManager</a> ans <a href="http://msdn2.microsoft.com/en-us/library/a0c2kc7s" target="_blank">AsyncOperation</a></td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Threading_ConcurrentLazyDictionary_2">ConcurrentLazyDictionary(TKey, TValue)</a></td><td>
+Extension and utility methods for <a href="http://msdn2.microsoft.com/en-us/library/w30yxzdy" target="_blank">AsyncOperationManager</a> and <a href="http://msdn2.microsoft.com/en-us/library/a0c2kc7s" target="_blank">AsyncOperation</a></td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Threading_ConcurrentLazyDictionary_2">ConcurrentLazyDictionary(TKey, TValue)</a></td><td>
 Dictionary with lazy values initialization.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Threading_InterlockedOperations">InterlockedOperations</a></td><td>
 Provides a helper class for initializing a values in a thread-safe manner.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Threading_ParallelExtensions">ParallelExtensions</a></td><td>
 Parallel extensions.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Threading_ReaderWriterLockSlimExtensions">ReaderWriterLockSlimExtensions</a></td><td>
