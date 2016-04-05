@@ -9,10 +9,9 @@ Searches for an element that matches the conditions defined by the specified pre
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static int FindLastIndex<T>(
-	[NotNullAttribute] this T[] array,
-	[NotNullAttribute][InstantHandleAttribute] Predicate<T> match
+	this T[] array,
+	Predicate<T> match
 )
 
 ```
@@ -20,20 +19,18 @@ public static int FindLastIndex<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
 Public Shared Function FindLastIndex(Of T) ( 
-	<NotNullAttribute> array As T(),
-	<NotNullAttribute><InstantHandleAttribute> match As Predicate(Of T)
+	array As T(),
+	match As Predicate(Of T)
 ) As Integer
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
 static member FindLastIndex : 
-        [<NotNullAttribute>] array : 'T[] * 
-        [<NotNullAttribute>][<InstantHandleAttribute>] match : Predicate<'T> -> int 
+        array : 'T[] * 
+        match : Predicate<'T> -> int 
 
 ```
 

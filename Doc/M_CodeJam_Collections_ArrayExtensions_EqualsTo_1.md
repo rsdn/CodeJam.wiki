@@ -9,30 +9,27 @@ Returns true, if length and content of *a* equals *b*.
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static bool EqualsTo(
-	[CanBeNullAttribute] this DateTime[] a,
-	[CanBeNullAttribute] DateTime[] b
+	this DateTime[] a,
+	DateTime[] b
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
 Public Shared Function EqualsTo ( 
-	<CanBeNullAttribute> a As DateTime(),
-	<CanBeNullAttribute> b As DateTime()
+	a As DateTime(),
+	b As DateTime()
 ) As Boolean
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
 static member EqualsTo : 
-        [<CanBeNullAttribute>] a : DateTime[] * 
-        [<CanBeNullAttribute>] b : DateTime[] -> bool 
+        a : DateTime[] * 
+        b : DateTime[] -> bool 
 
 ```
 

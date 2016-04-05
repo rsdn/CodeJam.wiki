@@ -9,13 +9,11 @@ Assertion for object disposal
 
 **C#**<br />
 ``` C#
-[AssertionMethodAttribute]
-[StringFormatMethodAttribute("messageFormat")]
 public static void DisposedIf<TDisposable>(
 	bool disposed,
-	[NotNullAttribute] TDisposable thisReference,
-	[NotNullAttribute] string messageFormat,
-	[CanBeNullAttribute] params Object[] args
+	TDisposable thisReference,
+	string messageFormat,
+	params Object[] args
 )
 where TDisposable : IDisposable
 
@@ -23,25 +21,21 @@ where TDisposable : IDisposable
 
 **VB**<br />
 ``` VB
-<AssertionMethodAttribute>
-<StringFormatMethodAttribute("messageFormat")>
 Public Shared Sub DisposedIf(Of TDisposable As IDisposable) ( 
 	disposed As Boolean,
-	<NotNullAttribute> thisReference As TDisposable,
-	<NotNullAttribute> messageFormat As String,
-	<CanBeNullAttribute> ParamArray args As Object()
+	thisReference As TDisposable,
+	messageFormat As String,
+	ParamArray args As Object()
 )
 ```
 
 **F#**<br />
 ``` F#
-[<AssertionMethodAttribute>]
-[<StringFormatMethodAttribute("messageFormat")>]
 static member DisposedIf : 
         disposed : bool * 
-        [<NotNullAttribute>] thisReference : 'TDisposable * 
-        [<NotNullAttribute>] messageFormat : string * 
-        [<CanBeNullAttribute>] args : Object[] -> unit  when 'TDisposable : IDisposable
+        thisReference : 'TDisposable * 
+        messageFormat : string * 
+        args : Object[] -> unit  when 'TDisposable : IDisposable
 
 ```
 

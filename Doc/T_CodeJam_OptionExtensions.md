@@ -12,14 +12,12 @@ Extensions for <a href="T_CodeJam_Option_1">Option(T)</a>
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class OptionExtensions
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PublicAPIAttribute>
 Public NotInheritable Class OptionExtensions
 ```
 
@@ -28,7 +26,6 @@ Public NotInheritable Class OptionExtensions
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
-[<PublicAPIAttribute>]
 type OptionExtensions =  class end
 ```
 

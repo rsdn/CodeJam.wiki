@@ -12,13 +12,11 @@ Provides static methods for creating tuple structs.
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class TupleStruct
 ```
 
 **VB**<br />
 ``` VB
-<PublicAPIAttribute>
 Public NotInheritable Class TupleStruct
 ```
 
@@ -26,7 +24,6 @@ Public NotInheritable Class TupleStruct
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
-[<PublicAPIAttribute>]
 type TupleStruct =  class end
 ```
 

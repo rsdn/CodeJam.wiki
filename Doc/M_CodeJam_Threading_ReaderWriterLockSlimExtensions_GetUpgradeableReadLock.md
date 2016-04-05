@@ -9,27 +9,24 @@ Tries to enter the lock in upgradeable mode.
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static ReaderWriterLockSlimExtensions.UpgradeableReadLockScope GetUpgradeableReadLock(
-	[NotNullAttribute] this ReaderWriterLockSlim readerWriterLock
+	this ReaderWriterLockSlim readerWriterLock
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
 Public Shared Function GetUpgradeableReadLock ( 
-	<NotNullAttribute> readerWriterLock As ReaderWriterLockSlim
+	readerWriterLock As ReaderWriterLockSlim
 ) As ReaderWriterLockSlimExtensions.UpgradeableReadLockScope
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
 static member GetUpgradeableReadLock : 
-        [<NotNullAttribute>] readerWriterLock : ReaderWriterLockSlim -> ReaderWriterLockSlimExtensions.UpgradeableReadLockScope 
+        readerWriterLock : ReaderWriterLockSlim -> ReaderWriterLockSlimExtensions.UpgradeableReadLockScope 
 
 ```
 

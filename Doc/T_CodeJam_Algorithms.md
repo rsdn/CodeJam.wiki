@@ -12,14 +12,12 @@ Miscellaneous algorithms
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class Algorithms
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PublicAPIAttribute>
 Public NotInheritable Class Algorithms
 ```
 
@@ -28,7 +26,6 @@ Public NotInheritable Class Algorithms
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
-[<PublicAPIAttribute>]
 type Algorithms =  class end
 ```
 

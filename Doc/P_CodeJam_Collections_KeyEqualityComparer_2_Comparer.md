@@ -9,20 +9,17 @@ Gets the equality comparer to use to compare the keys.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
 public IEqualityComparer<TKey> Comparer { get; }
 ```
 
 **VB**<br />
 ``` VB
-<NotNullAttribute>
 Public ReadOnly Property Comparer As IEqualityComparer(Of TKey)
 	Get
 ```
 
 **F#**<br />
 ``` F#
-[<NotNullAttribute>]
 member Comparer : IEqualityComparer<'TKey> with get
 
 ```

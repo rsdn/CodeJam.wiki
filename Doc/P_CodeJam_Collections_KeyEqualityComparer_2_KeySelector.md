@@ -9,20 +9,17 @@ Gets the function to extract the key for each element.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
 public Func<T, TKey> KeySelector { get; }
 ```
 
 **VB**<br />
 ``` VB
-<NotNullAttribute>
 Public ReadOnly Property KeySelector As Func(Of T, TKey)
 	Get
 ```
 
 **F#**<br />
 ``` F#
-[<NotNullAttribute>]
 member KeySelector : Func<'T, 'TKey> with get
 
 ```

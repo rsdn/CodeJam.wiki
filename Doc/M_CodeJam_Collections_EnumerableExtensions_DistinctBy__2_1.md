@@ -9,11 +9,9 @@ Returns a sequence with distinct elements from the input sequence based on the s
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static IEnumerable<TSource> DistinctBy<TSource, TKey>(
-	[NotNullAttribute] this IEnumerable<TSource> source,
-	[NotNullAttribute] Func<TSource, TKey> keySelector,
+	this IEnumerable<TSource> source,
+	Func<TSource, TKey> keySelector,
 	IEqualityComparer<TKey> comparer
 )
 
@@ -22,11 +20,9 @@ public static IEnumerable<TSource> DistinctBy<TSource, TKey>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function DistinctBy(Of TSource, TKey) ( 
-	<NotNullAttribute> source As IEnumerable(Of TSource),
-	<NotNullAttribute> keySelector As Func(Of TSource, TKey),
+	source As IEnumerable(Of TSource),
+	keySelector As Func(Of TSource, TKey),
 	comparer As IEqualityComparer(Of TKey)
 ) As IEnumerable(Of TSource)
 ```
@@ -34,11 +30,9 @@ Public Shared Function DistinctBy(Of TSource, TKey) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member DistinctBy : 
-        [<NotNullAttribute>] source : IEnumerable<'TSource> * 
-        [<NotNullAttribute>] keySelector : Func<'TSource, 'TKey> * 
+        source : IEnumerable<'TSource> * 
+        keySelector : Func<'TSource, 'TKey> * 
         comparer : IEqualityComparer<'TKey> -> IEnumerable<'TSource> 
 
 ```

@@ -12,14 +12,12 @@ Reflection extension methods.
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class ReflectionExtensions
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PublicAPIAttribute>
 Public NotInheritable Class ReflectionExtensions
 ```
 
@@ -28,7 +26,6 @@ Public NotInheritable Class ReflectionExtensions
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
-[<PublicAPIAttribute>]
 type ReflectionExtensions =  class end
 ```
 
@@ -36,17 +33,15 @@ The ReflectionExtensions type exposes the following members.
 
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_ReflectionExtensions_GetCustomAttribute__1">GetCustomAttribute(T)</a></td><td>
-Returns custom attribute defined on this *member*, identified by type *T*, or null if there are no custom attribute of that type.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_ReflectionExtensions_GetCustomAttributes__1">GetCustomAttributes(T)</a></td><td>
-Returns an array of custom attributes defined on this *member*, identified by type *T*, or empty array if there are no custom attribute of that type.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_ReflectionExtensions_HasCustomAttribute">HasCustomAttribute(ICustomAttributeProvider, Type, Boolean)</a></td><td>
-Returns true if at least one attribute of type *attrType* specified in *member* exists.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_ReflectionExtensions_HasCustomAttribute_1">HasCustomAttribute(ICustomAttributeProvider, Type, Func(Attribute, Boolean), Boolean)</a></td><td>
-Returns true if at least one attribute of type *attrType* specified in *member* corresponds to *predicate*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_ReflectionExtensions_HasCustomAttribute__1">HasCustomAttribute(T)(ICustomAttributeProvider, Boolean)</a></td><td>
-Returns true if at least one attribute of type *T* specified in *member* exists.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_ReflectionExtensions_HasCustomAttribute__1_1">HasCustomAttribute(T)(ICustomAttributeProvider, Func(T, Boolean), Boolean)</a></td><td>
-Returns true if at least one attribute of type *T* specified in *member* corresponds to *predicate*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_ReflectionExtensions_IsInstantiable">IsInstantiable</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_ReflectionExtensions_CreateInstance">CreateInstance</a></td><td>
+Creates instance of *type* with specified *parameters*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_ReflectionExtensions_GetDelegateParams">GetDelegateParams</a></td><td>
+Returns delegate parameter infos.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_ReflectionExtensions_GetMemberType">GetMemberType</a></td><td>
+Gets the type of this member.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_ReflectionExtensions_IsInstantiable">IsInstantiable</a></td><td>
 Gets a value indicating whether the *type* can be instantiated.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_ReflectionExtensions_IsNullable">IsNullable</a></td><td>
 Gets a value indicating whether the *type* is Nullable<> type.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_ReflectionExtensions_IsStatic">IsStatic</a></td><td>
 Gets a value indicating whether the *type* is declared static.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_ReflectionExtensions_IsSubClass">IsSubClass</a></td><td>
-Determines whether the *type* derives from the specified *check*.</td></tr></table>&nbsp;
+Determines whether the *type* derives from the specified *check*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_ReflectionExtensions_ToUnderlying">ToUnderlying</a></td><td>
+Returns the underlying type argument of the specified type.</td></tr></table>&nbsp;
 <a href="#reflectionextensions-class">Back to Top</a>
 
 ## See Also

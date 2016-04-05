@@ -9,12 +9,10 @@ Produces the set union of two sequences by using the specified key and <a href="
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static IEnumerable<TSource> UnionBy<TSource, TKey>(
-	[NotNullAttribute] this IEnumerable<TSource> first,
-	[NotNullAttribute] IEnumerable<TSource> second,
-	[NotNullAttribute] Func<TSource, TKey> keySelector,
+	this IEnumerable<TSource> first,
+	IEnumerable<TSource> second,
+	Func<TSource, TKey> keySelector,
 	IEqualityComparer<TKey> comparer
 )
 
@@ -23,12 +21,10 @@ public static IEnumerable<TSource> UnionBy<TSource, TKey>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function UnionBy(Of TSource, TKey) ( 
-	<NotNullAttribute> first As IEnumerable(Of TSource),
-	<NotNullAttribute> second As IEnumerable(Of TSource),
-	<NotNullAttribute> keySelector As Func(Of TSource, TKey),
+	first As IEnumerable(Of TSource),
+	second As IEnumerable(Of TSource),
+	keySelector As Func(Of TSource, TKey),
 	comparer As IEqualityComparer(Of TKey)
 ) As IEnumerable(Of TSource)
 ```
@@ -36,12 +32,10 @@ Public Shared Function UnionBy(Of TSource, TKey) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member UnionBy : 
-        [<NotNullAttribute>] first : IEnumerable<'TSource> * 
-        [<NotNullAttribute>] second : IEnumerable<'TSource> * 
-        [<NotNullAttribute>] keySelector : Func<'TSource, 'TKey> * 
+        first : IEnumerable<'TSource> * 
+        second : IEnumerable<'TSource> * 
+        keySelector : Func<'TSource, 'TKey> * 
         comparer : IEqualityComparer<'TKey> -> IEnumerable<'TSource> 
 
 ```

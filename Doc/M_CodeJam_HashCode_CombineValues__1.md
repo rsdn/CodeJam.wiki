@@ -9,26 +9,23 @@ Combines hash codes.
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static int CombineValues<T>(
-	[CanBeNullAttribute][InstantHandleAttribute] IEnumerable<T> values
+	IEnumerable<T> values
 )
 
 ```
 
 **VB**<br />
 ``` VB
-<PureAttribute>
 Public Shared Function CombineValues(Of T) ( 
-	<CanBeNullAttribute><InstantHandleAttribute> values As IEnumerable(Of T)
+	values As IEnumerable(Of T)
 ) As Integer
 ```
 
 **F#**<br />
 ``` F#
-[<PureAttribute>]
 static member CombineValues : 
-        [<CanBeNullAttribute>][<InstantHandleAttribute>] values : IEnumerable<'T> -> int 
+        values : IEnumerable<'T> -> int 
 
 ```
 

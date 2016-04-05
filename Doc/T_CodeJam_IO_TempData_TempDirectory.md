@@ -12,13 +12,11 @@ Wraps reference on a temp directory meant to be deleted on dispose
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public sealed class TempDirectory : TempData.TempBase
 ```
 
 **VB**<br />
 ``` VB
-<PublicAPIAttribute>
 Public NotInheritable Class TempDirectory
 	Inherits TempData.TempBase
 ```
@@ -26,7 +24,6 @@ Public NotInheritable Class TempDirectory
 **F#**<br />
 ``` F#
 [<SealedAttribute>]
-[<PublicAPIAttribute>]
 type TempDirectory =  
     class
         inherit TempData.TempBase

@@ -9,10 +9,8 @@ Concatenates the members of a collection.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static string Join<T>(
-	[NotNullAttribute][InstantHandleAttribute] this IEnumerable<T> values
+	this IEnumerable<T> values
 )
 
 ```
@@ -20,20 +18,16 @@ public static string Join<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function Join(Of T) ( 
-	<NotNullAttribute><InstantHandleAttribute> values As IEnumerable(Of T)
+	values As IEnumerable(Of T)
 ) As String
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member Join : 
-        [<NotNullAttribute>][<InstantHandleAttribute>] values : IEnumerable<'T> -> string 
+        values : IEnumerable<'T> -> string 
 
 ```
 

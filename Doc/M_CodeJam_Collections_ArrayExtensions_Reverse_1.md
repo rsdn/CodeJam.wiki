@@ -10,7 +10,7 @@ Reverses the sequence of the elements in a range of elements in the one-dimensio
 **C#**<br />
 ``` C#
 public static void Reverse(
-	[NotNullAttribute] this Array array,
+	this Array array,
 	int index,
 	int length
 )
@@ -20,7 +20,7 @@ public static void Reverse(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub Reverse ( 
-	<NotNullAttribute> array As Array,
+	array As Array,
 	index As Integer,
 	length As Integer
 )
@@ -30,7 +30,7 @@ Public Shared Sub Reverse (
 ``` F#
 [<ExtensionAttribute>]
 static member Reverse : 
-        [<NotNullAttribute>] array : Array * 
+        array : Array * 
         index : int * 
         length : int -> unit 
 

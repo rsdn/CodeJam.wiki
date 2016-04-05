@@ -9,30 +9,24 @@ Allocates a <a href="http://msdn2.microsoft.com/en-us/library/y9sxk6fy" target="
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static StringBuilder AllocateAndClear(
-	[NotNullAttribute] this ObjectPool<StringBuilder> pool
+	this ObjectPool<StringBuilder> pool
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function AllocateAndClear ( 
-	<NotNullAttribute> pool As ObjectPool(Of StringBuilder)
+	pool As ObjectPool(Of StringBuilder)
 ) As StringBuilder
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member AllocateAndClear : 
-        [<NotNullAttribute>] pool : ObjectPool<StringBuilder> -> StringBuilder 
+        pool : ObjectPool<StringBuilder> -> StringBuilder 
 
 ```
 

@@ -12,14 +12,12 @@ Extensions for <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" targe
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class DictionaryExtensions
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PublicAPIAttribute>
 Public NotInheritable Class DictionaryExtensions
 ```
 
@@ -28,7 +26,6 @@ Public NotInheritable Class DictionaryExtensions
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
-[<PublicAPIAttribute>]
 type DictionaryExtensions =  class end
 ```
 
@@ -40,8 +37,10 @@ Adds a key/value pair to the <a href="http://msdn2.microsoft.com/en-us/library/s
 Adds a key/value pair to the <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">IDictionary(TKey, TValue)</a> if the key does not already exist.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_DictionaryExtensions_GetOrAdd__2_1">GetOrAdd(TKey, TValue)(IDictionary(TKey, TValue), TKey, TValue)</a></td><td>
 Adds a key/value pair to the <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">IDictionary(TKey, TValue)</a> if the key does not already exist.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_DictionaryExtensions_GetValueOrDefault__2">GetValueOrDefault(TKey, TValue)(Dictionary(TKey, TValue), TKey)</a></td><td>
 Returns value associated with *key*, or default(TValue) if key does not exists in *dictionary*</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_DictionaryExtensions_GetValueOrDefault__2_1">GetValueOrDefault(TKey, TValue)(IDictionary(TKey, TValue), TKey)</a></td><td>
-Returns value associated with *key*, or default(TValue) if key does not exists in *dictionary*</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_DictionaryExtensions_GetValueOrDefault__2_2">GetValueOrDefault(TKey, TValue)(IReadOnlyDictionary(TKey, TValue), TKey)</a></td><td>
-Returns value associated with *key*, or default(TValue) if key does not exists in *dictionary*</td></tr></table>&nbsp;
+Returns value associated with *key*, or default(TValue) if key does not exists in *dictionary*</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_DictionaryExtensions_GetValueOrDefault__2_4">GetValueOrDefault(TKey, TValue)(IReadOnlyDictionary(TKey, TValue), TKey)</a></td><td>
+Returns value associated with *key*, or default(TValue) if key does not exists in *dictionary*</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_DictionaryExtensions_GetValueOrDefault__2_2">GetValueOrDefault(TKey, TValue)(IDictionary(TKey, TValue), TKey, Func(TKey, TValue))</a></td><td>
+Returns value associated with *key*, or value returned by *defaultValueFactory* if key does not exists in *dictionary*</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Collections_DictionaryExtensions_GetValueOrDefault__2_3">GetValueOrDefault(TKey, TValue)(IDictionary(TKey, TValue), TKey, TValue)</a></td><td>
+Returns value associated with *key*, or *defaultValue* if key does not exists in *dictionary*</td></tr></table>&nbsp;
 <a href="#dictionaryextensions-class">Back to Top</a>
 
 ## See Also

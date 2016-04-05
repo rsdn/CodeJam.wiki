@@ -9,7 +9,6 @@ Infix form of <a href="http://msdn2.microsoft.com/en-us/library/18zw7440" target
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static bool IsControl(
 	this char chr
 )
@@ -18,7 +17,6 @@ public static bool IsControl(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
 Public Shared Function IsControl ( 
 	chr As Char
 ) As Boolean
@@ -27,7 +25,6 @@ Public Shared Function IsControl (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
 static member IsControl : 
         chr : char -> bool 
 

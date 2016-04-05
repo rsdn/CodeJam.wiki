@@ -9,33 +9,27 @@ Returns child element with name *name*, or throws an exception if element does n
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static XElement RequiredElement(
-	[NotNullAttribute] this XElement parent,
-	[NotNullAttribute] XName name
+	this XElement parent,
+	XName name
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function RequiredElement ( 
-	<NotNullAttribute> parent As XElement,
-	<NotNullAttribute> name As XName
+	parent As XElement,
+	name As XName
 ) As XElement
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member RequiredElement : 
-        [<NotNullAttribute>] parent : XElement * 
-        [<NotNullAttribute>] name : XName -> XElement 
+        parent : XElement * 
+        name : XName -> XElement 
 
 ```
 

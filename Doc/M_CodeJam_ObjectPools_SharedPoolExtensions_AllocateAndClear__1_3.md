@@ -9,10 +9,8 @@ Allocates a <a href="http://msdn2.microsoft.com/en-us/library/3278tedw" target="
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static Stack<T> AllocateAndClear<T>(
-	[NotNullAttribute] this ObjectPool<Stack<T>> pool
+	this ObjectPool<Stack<T>> pool
 )
 
 ```
@@ -20,20 +18,16 @@ public static Stack<T> AllocateAndClear<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function AllocateAndClear(Of T) ( 
-	<NotNullAttribute> pool As ObjectPool(Of Stack(Of T))
+	pool As ObjectPool(Of Stack(Of T))
 ) As Stack(Of T)
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member AllocateAndClear : 
-        [<NotNullAttribute>] pool : ObjectPool<Stack<'T>> -> Stack<'T> 
+        pool : ObjectPool<Stack<'T>> -> Stack<'T> 
 
 ```
 

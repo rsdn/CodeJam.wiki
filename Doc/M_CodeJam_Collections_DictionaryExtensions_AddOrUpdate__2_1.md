@@ -10,10 +10,10 @@ Adds a key/value pair to the <a href="http://msdn2.microsoft.com/en-us/library/s
 **C#**<br />
 ``` C#
 public static TValue AddOrUpdate<TKey, TValue>(
-	[NotNullAttribute] this IDictionary<TKey, TValue> dictionary,
+	this IDictionary<TKey, TValue> dictionary,
 	TKey key,
 	TValue addValue,
-	[NotNullAttribute][InstantHandleAttribute] Func<TKey, TValue, TValue> updateValueFactory
+	Func<TKey, TValue, TValue> updateValueFactory
 )
 
 ```
@@ -22,10 +22,10 @@ public static TValue AddOrUpdate<TKey, TValue>(
 ``` VB
 <ExtensionAttribute>
 Public Shared Function AddOrUpdate(Of TKey, TValue) ( 
-	<NotNullAttribute> dictionary As IDictionary(Of TKey, TValue),
+	dictionary As IDictionary(Of TKey, TValue),
 	key As TKey,
 	addValue As TValue,
-	<NotNullAttribute><InstantHandleAttribute> updateValueFactory As Func(Of TKey, TValue, TValue)
+	updateValueFactory As Func(Of TKey, TValue, TValue)
 ) As TValue
 ```
 
@@ -33,10 +33,10 @@ Public Shared Function AddOrUpdate(Of TKey, TValue) (
 ``` F#
 [<ExtensionAttribute>]
 static member AddOrUpdate : 
-        [<NotNullAttribute>] dictionary : IDictionary<'TKey, 'TValue> * 
+        dictionary : IDictionary<'TKey, 'TValue> * 
         key : 'TKey * 
         addValue : 'TValue * 
-        [<NotNullAttribute>][<InstantHandleAttribute>] updateValueFactory : Func<'TKey, 'TValue, 'TValue> -> 'TValue 
+        updateValueFactory : Func<'TKey, 'TValue, 'TValue> -> 'TValue 
 
 ```
 

@@ -9,33 +9,31 @@ Converts the string representation of the name or numeric *value* of one or more
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static T Parse<T>(
-	[NotNullAttribute] string value,
+	string value,
 	bool ignoreCase = true
 )
+where T : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
-<PureAttribute>
-Public Shared Function Parse(Of T) ( 
-	<NotNullAttribute> value As String,
+Public Shared Function Parse(Of T As {Structure, New}) ( 
+	value As String,
 	Optional ignoreCase As Boolean = true
 ) As T
 ```
 
 **F#**<br />
 ``` F#
-[<PureAttribute>]
 static member Parse : 
-        [<NotNullAttribute>] value : string * 
+        value : string * 
         ?ignoreCase : bool 
 (* Defaults:
         let _ignoreCase = defaultArg ignoreCase true
 *)
--> 'T 
+-> 'T  when 'T : struct, new()
 
 ```
 

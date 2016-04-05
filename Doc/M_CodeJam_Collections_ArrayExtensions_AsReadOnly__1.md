@@ -9,10 +9,8 @@ Returns a read-only wrapper for the specified array.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static ReadOnlyCollection<T> AsReadOnly<T>(
-	[NotNullAttribute] this T[] array
+	this T[] array
 )
 
 ```
@@ -20,20 +18,16 @@ public static ReadOnlyCollection<T> AsReadOnly<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function AsReadOnly(Of T) ( 
-	<NotNullAttribute> array As T()
+	array As T()
 ) As ReadOnlyCollection(Of T)
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member AsReadOnly : 
-        [<NotNullAttribute>] array : 'T[] -> ReadOnlyCollection<'T> 
+        array : 'T[] -> ReadOnlyCollection<'T> 
 
 ```
 

@@ -1,7 +1,7 @@
 # ExpressionHelper.GetConstructor Method 
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-Returns the contsructor.
+Returns the constructor.
 
 **Namespace:**&nbsp;<a href="N_CodeJam_Reflection">CodeJam.Reflection</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 
@@ -9,28 +9,22 @@ Returns the contsructor.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static ConstructorInfo GetConstructor(
-	[NotNullAttribute] LambdaExpression expression
+	LambdaExpression expression
 )
 ```
 
 **VB**<br />
 ``` VB
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function GetConstructor ( 
-	<NotNullAttribute> expression As LambdaExpression
+	expression As LambdaExpression
 ) As ConstructorInfo
 ```
 
 **F#**<br />
 ``` F#
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member GetConstructor : 
-        [<NotNullAttribute>] expression : LambdaExpression -> ConstructorInfo 
+        expression : LambdaExpression -> ConstructorInfo 
 
 ```
 

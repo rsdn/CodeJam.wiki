@@ -10,21 +10,21 @@ Gets thread from pool and run *runner* inside it.
 **C#**<br />
 ``` C#
 public static void RunAsync(
-	[NotNullAttribute] Action<AsyncOperation> runner
+	Action<AsyncOperation> runner
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Shared Sub RunAsync ( 
-	<NotNullAttribute> runner As Action(Of AsyncOperation)
+	runner As Action(Of AsyncOperation)
 )
 ```
 
 **F#**<br />
 ``` F#
 static member RunAsync : 
-        [<NotNullAttribute>] runner : Action<AsyncOperation> -> unit 
+        runner : Action<AsyncOperation> -> unit 
 
 ```
 

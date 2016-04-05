@@ -10,36 +10,30 @@ State assertion
 **C#**<br />
 ``` C#
 [ConditionalAttribute("DEBUG")]
-[AssertionMethodAttribute]
-[StringFormatMethodAttribute("messageFormat")]
 public static void AssertState(
 	bool condition,
-	[NotNullAttribute] string messageFormat,
-	[CanBeNullAttribute] params Object[] args
+	string messageFormat,
+	params Object[] args
 )
 ```
 
 **VB**<br />
 ``` VB
 <ConditionalAttribute("DEBUG")>
-<AssertionMethodAttribute>
-<StringFormatMethodAttribute("messageFormat")>
 Public Shared Sub AssertState ( 
 	condition As Boolean,
-	<NotNullAttribute> messageFormat As String,
-	<CanBeNullAttribute> ParamArray args As Object()
+	messageFormat As String,
+	ParamArray args As Object()
 )
 ```
 
 **F#**<br />
 ``` F#
 [<ConditionalAttribute("DEBUG")>]
-[<AssertionMethodAttribute>]
-[<StringFormatMethodAttribute("messageFormat")>]
 static member AssertState : 
         condition : bool * 
-        [<NotNullAttribute>] messageFormat : string * 
-        [<CanBeNullAttribute>] args : Object[] -> unit 
+        messageFormat : string * 
+        args : Object[] -> unit 
 
 ```
 

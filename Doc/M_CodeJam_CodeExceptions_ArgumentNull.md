@@ -9,25 +9,22 @@ Creates
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
 public static ArgumentNullException ArgumentNull(
-	[NotNullAttribute][InvokerParameterNameAttribute] string argumentName
+	string argumentName
 )
 ```
 
 **VB**<br />
 ``` VB
-<NotNullAttribute>
 Public Shared Function ArgumentNull ( 
-	<NotNullAttribute><InvokerParameterNameAttribute> argumentName As String
+	argumentName As String
 ) As ArgumentNullException
 ```
 
 **F#**<br />
 ``` F#
-[<NotNullAttribute>]
 static member ArgumentNull : 
-        [<NotNullAttribute>][<InvokerParameterNameAttribute>] argumentName : string -> ArgumentNullException 
+        argumentName : string -> ArgumentNullException 
 
 ```
 

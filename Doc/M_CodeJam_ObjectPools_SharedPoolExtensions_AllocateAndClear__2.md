@@ -9,10 +9,8 @@ Allocates a <a href="http://msdn2.microsoft.com/en-us/library/xfhwa508" target="
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static Dictionary<TKey, TValue> AllocateAndClear<TKey, TValue>(
-	[NotNullAttribute] this ObjectPool<Dictionary<TKey, TValue>> pool
+	this ObjectPool<Dictionary<TKey, TValue>> pool
 )
 
 ```
@@ -20,20 +18,16 @@ public static Dictionary<TKey, TValue> AllocateAndClear<TKey, TValue>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function AllocateAndClear(Of TKey, TValue) ( 
-	<NotNullAttribute> pool As ObjectPool(Of Dictionary(Of TKey, TValue))
+	pool As ObjectPool(Of Dictionary(Of TKey, TValue))
 ) As Dictionary(Of TKey, TValue)
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member AllocateAndClear : 
-        [<NotNullAttribute>] pool : ObjectPool<Dictionary<'TKey, 'TValue>> -> Dictionary<'TKey, 'TValue> 
+        pool : ObjectPool<Dictionary<'TKey, 'TValue>> -> Dictionary<'TKey, 'TValue> 
 
 ```
 

@@ -9,7 +9,6 @@ Returns value of *option*, or *defaultValue* if *option* hasn't it.
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static T GetValueOrDefault<T>(
 	this Option<T> option,
 	T defaultValue = null
@@ -20,7 +19,6 @@ public static T GetValueOrDefault<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
 Public Shared Function GetValueOrDefault(Of T) ( 
 	option As Option(Of T),
 	Optional defaultValue As T = Nothing
@@ -30,7 +28,6 @@ Public Shared Function GetValueOrDefault(Of T) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
 static member GetValueOrDefault : 
         option : Option<'T> * 
         ?defaultValue : 'T 

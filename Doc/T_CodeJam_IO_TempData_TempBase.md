@@ -12,14 +12,12 @@ Base class for temp file|directory objects. Contains logic to proof the removal 
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public abstract class TempBase : CriticalFinalizerObject, 
 	IDisposable
 ```
 
 **VB**<br />
 ``` VB
-<PublicAPIAttribute>
 Public MustInherit Class TempBase
 	Inherits CriticalFinalizerObject
 	Implements IDisposable
@@ -28,7 +26,6 @@ Public MustInherit Class TempBase
 **F#**<br />
 ``` F#
 [<AbstractClassAttribute>]
-[<PublicAPIAttribute>]
 type TempBase =  
     class
         inherit CriticalFinalizerObject

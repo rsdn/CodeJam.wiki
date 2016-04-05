@@ -9,20 +9,17 @@ Gets a <a href="http://msdn2.microsoft.com/en-us/library/tfakywbh" target="_blan
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
 public static Comparison<string> IgnoreCaseComparision { get; }
 ```
 
 **VB**<br />
 ``` VB
-<NotNullAttribute>
 Public Shared ReadOnly Property IgnoreCaseComparision As Comparison(Of String)
 	Get
 ```
 
 **F#**<br />
 ``` F#
-[<NotNullAttribute>]
 static member IgnoreCaseComparision : Comparison<string> with get
 
 ```

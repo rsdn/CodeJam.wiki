@@ -9,10 +9,9 @@ Assertion for object disposal
 
 **C#**<br />
 ``` C#
-[AssertionMethodAttribute]
 public static void DisposedIfNull<TResource, TDisposable>(
 	TResource resource,
-	[NotNullAttribute] TDisposable thisReference
+	TDisposable thisReference
 )
 where TResource : class
 where TDisposable : IDisposable
@@ -21,19 +20,17 @@ where TDisposable : IDisposable
 
 **VB**<br />
 ``` VB
-<AssertionMethodAttribute>
 Public Shared Sub DisposedIfNull(Of TResource As Class, TDisposable As IDisposable) ( 
 	resource As TResource,
-	<NotNullAttribute> thisReference As TDisposable
+	thisReference As TDisposable
 )
 ```
 
 **F#**<br />
 ``` F#
-[<AssertionMethodAttribute>]
 static member DisposedIfNull : 
         resource : 'TResource * 
-        [<NotNullAttribute>] thisReference : 'TDisposable -> unit  when 'TResource : not struct when 'TDisposable : IDisposable
+        thisReference : 'TDisposable -> unit  when 'TResource : not struct when 'TDisposable : IDisposable
 
 ```
 

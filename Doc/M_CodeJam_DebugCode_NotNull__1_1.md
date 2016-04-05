@@ -10,10 +10,9 @@ Ensures that *arg* != `null`
 **C#**<br />
 ``` C#
 [ConditionalAttribute("DEBUG")]
-[AssertionMethodAttribute]
 public static void NotNull<T>(
-	[CanBeNullAttribute][NoEnumerationAttribute] T arg,
-	[NotNullAttribute][InvokerParameterNameAttribute] string argName
+	T arg,
+	string argName
 )
 where T : class
 
@@ -22,20 +21,18 @@ where T : class
 **VB**<br />
 ``` VB
 <ConditionalAttribute("DEBUG")>
-<AssertionMethodAttribute>
 Public Shared Sub NotNull(Of T As Class) ( 
-	<CanBeNullAttribute><NoEnumerationAttribute> arg As T,
-	<NotNullAttribute><InvokerParameterNameAttribute> argName As String
+	arg As T,
+	argName As String
 )
 ```
 
 **F#**<br />
 ``` F#
 [<ConditionalAttribute("DEBUG")>]
-[<AssertionMethodAttribute>]
 static member NotNull : 
-        [<CanBeNullAttribute>][<NoEnumerationAttribute>] arg : 'T * 
-        [<NotNullAttribute>][<InvokerParameterNameAttribute>] argName : string -> unit  when 'T : not struct
+        arg : 'T * 
+        argName : string -> unit  when 'T : not struct
 
 ```
 

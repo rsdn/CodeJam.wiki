@@ -12,14 +12,12 @@ Parallel extensions.
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class ParallelExtensions
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PublicAPIAttribute>
 Public NotInheritable Class ParallelExtensions
 ```
 
@@ -28,7 +26,6 @@ Public NotInheritable Class ParallelExtensions
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
-[<PublicAPIAttribute>]
 type ParallelExtensions =  class end
 ```
 

@@ -9,10 +9,8 @@ Retrieves a substring from *str*.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static string Substring(
-	[NotNullAttribute] this string str,
+	this string str,
 	StringOrigin origin,
 	int length
 )
@@ -21,10 +19,8 @@ public static string Substring(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function Substring ( 
-	<NotNullAttribute> str As String,
+	str As String,
 	origin As StringOrigin,
 	length As Integer
 ) As String
@@ -33,10 +29,8 @@ Public Shared Function Substring (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member Substring : 
-        [<NotNullAttribute>] str : string * 
+        str : string * 
         origin : StringOrigin * 
         length : int -> string 
 

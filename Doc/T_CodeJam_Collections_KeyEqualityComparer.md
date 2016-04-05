@@ -12,13 +12,11 @@ Provides static methods for creating <a href="T_CodeJam_Collections_KeyEqualityC
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class KeyEqualityComparer
 ```
 
 **VB**<br />
 ``` VB
-<PublicAPIAttribute>
 Public NotInheritable Class KeyEqualityComparer
 ```
 
@@ -26,7 +24,6 @@ Public NotInheritable Class KeyEqualityComparer
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
-[<PublicAPIAttribute>]
 type KeyEqualityComparer =  class end
 ```
 

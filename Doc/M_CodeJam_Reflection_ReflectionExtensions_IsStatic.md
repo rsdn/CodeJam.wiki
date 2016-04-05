@@ -9,27 +9,24 @@ Gets a value indicating whether the *type* is declared static.
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static bool IsStatic(
-	[NotNullAttribute] this Type type
+	this Type type
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
 Public Shared Function IsStatic ( 
-	<NotNullAttribute> type As Type
+	type As Type
 ) As Boolean
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
 static member IsStatic : 
-        [<NotNullAttribute>] type : Type -> bool 
+        type : Type -> bool 
 
 ```
 

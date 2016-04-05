@@ -9,7 +9,6 @@ Dictionary with lazy values initialization.
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public interface ILazyDictionary<TKey, TValue> : IReadOnlyDictionary<TKey, TValue>, 
 	IReadOnlyCollection<KeyValuePair<TKey, TValue>>, IEnumerable<KeyValuePair<TKey, TValue>>, 
 	IEnumerable
@@ -18,7 +17,6 @@ public interface ILazyDictionary<TKey, TValue> : IReadOnlyDictionary<TKey, TValu
 
 **VB**<br />
 ``` VB
-<PublicAPIAttribute>
 Public Interface ILazyDictionary(Of TKey, TValue)
 	Inherits IReadOnlyDictionary(Of TKey, TValue), IReadOnlyCollection(Of KeyValuePair(Of TKey, TValue)), 
 	IEnumerable(Of KeyValuePair(Of TKey, TValue)), IEnumerable
@@ -26,7 +24,6 @@ Public Interface ILazyDictionary(Of TKey, TValue)
 
 **F#**<br />
 ``` F#
-[<PublicAPIAttribute>]
 type ILazyDictionary<'TKey, 'TValue> =  
     interface
         interface IReadOnlyDictionary<'TKey, 'TValue>
@@ -88,6 +85,8 @@ Returns first element, or specified *defaultValue*, if sequence is empty.
 Returns first element, or specified *defaultValue*, if sequence is empty.
  (Defined by <a href="T_CodeJam_Collections_EnumerableExtensions">EnumerableExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_Flatten__1">Flatten(KeyValuePair(TKey, TValue))</a></td><td>
 Returns a flattened sequence from a graph or hierarchy of elements by using the specified children selector.
+ (Defined by <a href="T_CodeJam_Collections_EnumerableExtensions">EnumerableExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_Index__1">Index(KeyValuePair(TKey, TValue))</a></td><td>
+Associates an index to each element of the source sequence.
  (Defined by <a href="T_CodeJam_Collections_EnumerableExtensions">EnumerableExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_IntersectBy__2">IntersectBy(KeyValuePair(TKey, TValue), TKey)(IEnumerable(KeyValuePair(TKey, TValue)), Func(KeyValuePair(TKey, TValue), TKey))</a></td><td>Overloaded.  
 Produces the set intersection of two sequences by using the specified key to compare values.
  (Defined by <a href="T_CodeJam_Collections_EnumerableExtensions">EnumerableExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_IntersectBy__2_1">IntersectBy(KeyValuePair(TKey, TValue), TKey)(IEnumerable(KeyValuePair(TKey, TValue)), Func(KeyValuePair(TKey, TValue), TKey), IEqualityComparer(TKey))</a></td><td>Overloaded.  
@@ -152,6 +151,8 @@ Invokes a *selector* on each element of a *source* and returns the item with min
 Sorts the elements of a sequence in ascending order.
  (Defined by <a href="T_CodeJam_Collections_EnumerableExtensions">EnumerableExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_OrderByDescending__1">OrderByDescending(KeyValuePair(TKey, TValue))</a></td><td>
 Sorts the elements of a sequence in descending order.
+ (Defined by <a href="T_CodeJam_Collections_EnumerableExtensions">EnumerableExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_Page__1">Page(KeyValuePair(TKey, TValue))</a></td><td>
+Extracts *pageSize* elements from a sequence at a particular one-based page number.
  (Defined by <a href="T_CodeJam_Collections_EnumerableExtensions">EnumerableExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_Prepend__1">Prepend(KeyValuePair(TKey, TValue))(KeyValuePair(TKey, TValue))</a></td><td>Overloaded.  
 Prepends specified *element* to the collection start.
  (Defined by <a href="T_CodeJam_Collections_EnumerableExtensions">EnumerableExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_Prepend__1_1">Prepend(KeyValuePair(TKey, TValue))(KeyValuePair(TKey, TValue)[])</a></td><td>Overloaded.  
@@ -168,7 +169,9 @@ Implements Provider-Consumer pattern.
 Implements Provider-Consumer pattern.
  (Defined by <a href="T_CodeJam_Threading_ParallelExtensions">ParallelExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Threading_ParallelExtensions_RunInParallel__2_3">RunInParallel(KeyValuePair(TKey, TValue), TTarget)(Int32, Func(KeyValuePair(TKey, TValue), TTarget), Int32, Action(TTarget), String)</a></td><td>Overloaded.  
 Implements Provider-Consumer pattern.
- (Defined by <a href="T_CodeJam_Threading_ParallelExtensions">ParallelExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_Split__1">Split(KeyValuePair(TKey, TValue))</a></td><td>
+ (Defined by <a href="T_CodeJam_Threading_ParallelExtensions">ParallelExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_Slice__1">Slice(KeyValuePair(TKey, TValue))</a></td><td>
+Extracts *count* elements from a sequence at a particular zero-based starting index.
+ (Defined by <a href="T_CodeJam_Collections_EnumerableExtensions">EnumerableExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_Split__1">Split(KeyValuePair(TKey, TValue))</a></td><td>
 Splits the input sequence into a sequence of chunks of the specified size.
  (Defined by <a href="T_CodeJam_Collections_EnumerableExtensions">EnumerableExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_TakeLast__1">TakeLast(KeyValuePair(TKey, TValue))</a></td><td>
 Returns a specified number of contiguous elements from the end of a sequence.

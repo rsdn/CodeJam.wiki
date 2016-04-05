@@ -9,28 +9,22 @@ Returns a composited name of the property.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static string GetFullPropertyName(
-	[NotNullAttribute] LambdaExpression expression
+	LambdaExpression expression
 )
 ```
 
 **VB**<br />
 ``` VB
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function GetFullPropertyName ( 
-	<NotNullAttribute> expression As LambdaExpression
+	expression As LambdaExpression
 ) As String
 ```
 
 **F#**<br />
 ``` F#
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member GetFullPropertyName : 
-        [<NotNullAttribute>] expression : LambdaExpression -> string 
+        expression : LambdaExpression -> string 
 
 ```
 

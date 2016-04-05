@@ -10,8 +10,8 @@ Ends the lifetime of an asynchronous operation.
 **C#**<br />
 ``` C#
 public static void PostOperationCompleted(
-	[NotNullAttribute] this AsyncOperation asyncOp,
-	[NotNullAttribute][InstantHandleAttribute] Action runner
+	this AsyncOperation asyncOp,
+	Action runner
 )
 ```
 
@@ -19,8 +19,8 @@ public static void PostOperationCompleted(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub PostOperationCompleted ( 
-	<NotNullAttribute> asyncOp As AsyncOperation,
-	<NotNullAttribute><InstantHandleAttribute> runner As Action
+	asyncOp As AsyncOperation,
+	runner As Action
 )
 ```
 
@@ -28,8 +28,8 @@ Public Shared Sub PostOperationCompleted (
 ``` F#
 [<ExtensionAttribute>]
 static member PostOperationCompleted : 
-        [<NotNullAttribute>] asyncOp : AsyncOperation * 
-        [<NotNullAttribute>][<InstantHandleAttribute>] runner : Action -> unit 
+        asyncOp : AsyncOperation * 
+        runner : Action -> unit 
 
 ```
 

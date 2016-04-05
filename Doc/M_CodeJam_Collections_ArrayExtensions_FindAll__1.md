@@ -9,11 +9,9 @@ Retrieves all the elements that match the conditions defined by the specified pr
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static T[] FindAll<T>(
-	[NotNullAttribute] this T[] array,
-	[NotNullAttribute][InstantHandleAttribute] Predicate<T> match
+	this T[] array,
+	Predicate<T> match
 )
 
 ```
@@ -21,22 +19,18 @@ public static T[] FindAll<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function FindAll(Of T) ( 
-	<NotNullAttribute> array As T(),
-	<NotNullAttribute><InstantHandleAttribute> match As Predicate(Of T)
+	array As T(),
+	match As Predicate(Of T)
 ) As T()
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member FindAll : 
-        [<NotNullAttribute>] array : 'T[] * 
-        [<NotNullAttribute>][<InstantHandleAttribute>] match : Predicate<'T> -> 'T[] 
+        array : 'T[] * 
+        match : Predicate<'T> -> 'T[] 
 
 ```
 

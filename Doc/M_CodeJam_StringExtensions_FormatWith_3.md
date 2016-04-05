@@ -9,11 +9,8 @@ Replaces the format items in a specified string with the string representations 
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
-[StringFormatMethodAttribute("format")]
 public static string FormatWith(
-	[NotNullAttribute] this string format,
+	this string format,
 	params Object[] args
 )
 ```
@@ -21,11 +18,8 @@ public static string FormatWith(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
-<StringFormatMethodAttribute("format")>
 Public Shared Function FormatWith ( 
-	<NotNullAttribute> format As String,
+	format As String,
 	ParamArray args As Object()
 ) As String
 ```
@@ -33,11 +27,8 @@ Public Shared Function FormatWith (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
-[<StringFormatMethodAttribute("format")>]
 static member FormatWith : 
-        [<NotNullAttribute>] format : string * 
+        format : string * 
         args : Object[] -> string 
 
 ```

@@ -9,11 +9,9 @@ Concatenates the members of a collection, using the specified separator between 
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static string Join<T>(
-	[NotNullAttribute][InstantHandleAttribute] this IEnumerable<T> values,
-	[CanBeNullAttribute] string separator
+	this IEnumerable<T> values,
+	string separator
 )
 
 ```
@@ -21,22 +19,18 @@ public static string Join<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function Join(Of T) ( 
-	<NotNullAttribute><InstantHandleAttribute> values As IEnumerable(Of T),
-	<CanBeNullAttribute> separator As String
+	values As IEnumerable(Of T),
+	separator As String
 ) As String
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member Join : 
-        [<NotNullAttribute>][<InstantHandleAttribute>] values : IEnumerable<'T> * 
-        [<CanBeNullAttribute>] separator : string -> string 
+        values : IEnumerable<'T> * 
+        separator : string -> string 
 
 ```
 

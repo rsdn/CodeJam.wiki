@@ -9,7 +9,6 @@ Infix form of <a href="http://msdn2.microsoft.com/en-us/library/270e786t" target
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static bool IsLowSurrogate(
 	this char chr
 )
@@ -18,7 +17,6 @@ public static bool IsLowSurrogate(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
 Public Shared Function IsLowSurrogate ( 
 	chr As Char
 ) As Boolean
@@ -27,7 +25,6 @@ Public Shared Function IsLowSurrogate (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
 static member IsLowSurrogate : 
         chr : char -> bool 
 

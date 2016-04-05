@@ -10,8 +10,8 @@ Runs in parallel actions for provided data source.
 **C#**<br />
 ``` C#
 public static void RunInParallel<T>(
-	[NotNullAttribute][InstantHandleAttribute] this IEnumerable<T> source,
-	[NotNullAttribute][InstantHandleAttribute] Action<T> action,
+	this IEnumerable<T> source,
+	Action<T> action,
 	string processName = "ParallelProcess"
 )
 
@@ -21,8 +21,8 @@ public static void RunInParallel<T>(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub RunInParallel(Of T) ( 
-	<NotNullAttribute><InstantHandleAttribute> source As IEnumerable(Of T),
-	<NotNullAttribute><InstantHandleAttribute> action As Action(Of T),
+	source As IEnumerable(Of T),
+	action As Action(Of T),
 	Optional processName As String = "ParallelProcess"
 )
 ```
@@ -31,8 +31,8 @@ Public Shared Sub RunInParallel(Of T) (
 ``` F#
 [<ExtensionAttribute>]
 static member RunInParallel : 
-        [<NotNullAttribute>][<InstantHandleAttribute>] source : IEnumerable<'T> * 
-        [<NotNullAttribute>][<InstantHandleAttribute>] action : Action<'T> * 
+        source : IEnumerable<'T> * 
+        action : Action<'T> * 
         ?processName : string 
 (* Defaults:
         let _processName = defaultArg processName "ParallelProcess"

@@ -12,14 +12,12 @@ Provides a helper class to get the property, field, ctor or method from an expre
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class InfoOf<T>
 
 ```
 
 **VB**<br />
 ``` VB
-<PublicAPIAttribute>
 Public NotInheritable Class InfoOf(Of T)
 ```
 
@@ -27,7 +25,6 @@ Public NotInheritable Class InfoOf(Of T)
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
-[<PublicAPIAttribute>]
 type InfoOf<'T> =  class end
 ```
 
@@ -40,10 +37,10 @@ The InfoOf(T) type exposes the following members.
 ## Methods
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_1_Constructor">Constructor</a></td><td>
 Returns the contsructor.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_1_Field__1">Field(TValue)</a></td><td>
-Returns the field.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_1_Method">Method</a></td><td>
+Returns the field.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_1_Member__1">Member(TValue)</a></td><td>
+Returns the property or field.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_1_Method">Method</a></td><td>
 Returns the method.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_1_Property__1">Property(TValue)</a></td><td>
-Returns the property.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_1_PropertyOrField__1">PropertyOrField(TValue)</a></td><td>
-Returns the property or field.</td></tr></table>&nbsp;
+Returns the property.</td></tr></table>&nbsp;
 <a href="#infoof(*t*)-class">Back to Top</a>
 
 ## See Also

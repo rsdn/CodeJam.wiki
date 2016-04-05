@@ -9,7 +9,6 @@ Infix form of <a href="http://msdn2.microsoft.com/en-us/library/cta536cf" target
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static bool IsSeparator(
 	this char chr
 )
@@ -18,7 +17,6 @@ public static bool IsSeparator(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
 Public Shared Function IsSeparator ( 
 	chr As Char
 ) As Boolean
@@ -27,7 +25,6 @@ Public Shared Function IsSeparator (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
 static member IsSeparator : 
         chr : char -> bool 
 

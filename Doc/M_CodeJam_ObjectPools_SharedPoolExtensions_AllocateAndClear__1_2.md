@@ -9,10 +9,8 @@ Allocates a <a href="http://msdn2.microsoft.com/en-us/library/7977ey2c" target="
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static Queue<T> AllocateAndClear<T>(
-	[NotNullAttribute] this ObjectPool<Queue<T>> pool
+	this ObjectPool<Queue<T>> pool
 )
 
 ```
@@ -20,20 +18,16 @@ public static Queue<T> AllocateAndClear<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function AllocateAndClear(Of T) ( 
-	<NotNullAttribute> pool As ObjectPool(Of Queue(Of T))
+	pool As ObjectPool(Of Queue(Of T))
 ) As Queue(Of T)
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member AllocateAndClear : 
-        [<NotNullAttribute>] pool : ObjectPool<Queue<'T>> -> Queue<'T> 
+        pool : ObjectPool<Queue<'T>> -> Queue<'T> 
 
 ```
 

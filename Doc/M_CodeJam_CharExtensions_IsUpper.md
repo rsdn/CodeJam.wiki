@@ -9,7 +9,6 @@ Infix form of <a href="http://msdn2.microsoft.com/en-us/library/9s91f3by" target
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static bool IsUpper(
 	this char chr
 )
@@ -18,7 +17,6 @@ public static bool IsUpper(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
 Public Shared Function IsUpper ( 
 	chr As Char
 ) As Boolean
@@ -27,7 +25,6 @@ Public Shared Function IsUpper (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
 static member IsUpper : 
         chr : char -> bool 
 

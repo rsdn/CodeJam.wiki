@@ -12,7 +12,6 @@ Generic implementation of object pooling pattern with predefined pool size limit
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public class ObjectPool<T>
 where T : class
 
@@ -20,13 +19,11 @@ where T : class
 
 **VB**<br />
 ``` VB
-<PublicAPIAttribute>
 Public Class ObjectPool(Of T As Class)
 ```
 
 **F#**<br />
 ``` F#
-[<PublicAPIAttribute>]
 type ObjectPool<'T when 'T : not struct> =  class end
 ```
 

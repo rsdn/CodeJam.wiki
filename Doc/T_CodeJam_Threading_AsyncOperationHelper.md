@@ -12,14 +12,12 @@ Extension and utility methods for <a href="http://msdn2.microsoft.com/en-us/libr
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class AsyncOperationHelper
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PublicAPIAttribute>
 Public NotInheritable Class AsyncOperationHelper
 ```
 
@@ -28,7 +26,6 @@ Public NotInheritable Class AsyncOperationHelper
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
-[<PublicAPIAttribute>]
 type AsyncOperationHelper =  class end
 ```
 

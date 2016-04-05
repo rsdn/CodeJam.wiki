@@ -9,11 +9,10 @@ Returns first element, or specified *defaultValue*, if sequence is empty.
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static T FirstOrDefault<T>(
-	[NotNullAttribute][InstantHandleAttribute] this IEnumerable<T> source,
+	this IEnumerable<T> source,
 	T defaultValue,
-	[NotNullAttribute][InstantHandleAttribute] Func<T, bool> predicate
+	Func<T, bool> predicate
 )
 
 ```
@@ -21,22 +20,20 @@ public static T FirstOrDefault<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
 Public Shared Function FirstOrDefault(Of T) ( 
-	<NotNullAttribute><InstantHandleAttribute> source As IEnumerable(Of T),
+	source As IEnumerable(Of T),
 	defaultValue As T,
-	<NotNullAttribute><InstantHandleAttribute> predicate As Func(Of T, Boolean)
+	predicate As Func(Of T, Boolean)
 ) As T
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
 static member FirstOrDefault : 
-        [<NotNullAttribute>][<InstantHandleAttribute>] source : IEnumerable<'T> * 
+        source : IEnumerable<'T> * 
         defaultValue : 'T * 
-        [<NotNullAttribute>][<InstantHandleAttribute>] predicate : Func<'T, bool> -> 'T 
+        predicate : Func<'T, bool> -> 'T 
 
 ```
 

@@ -10,8 +10,8 @@ Invokes a *runner* on the thread or context appropriate for the application mode
 **C#**<br />
 ``` C#
 public static T Send<T>(
-	[NotNullAttribute] this AsyncOperation asyncOp,
-	[NotNullAttribute] Func<T> runner
+	this AsyncOperation asyncOp,
+	Func<T> runner
 )
 
 ```
@@ -20,8 +20,8 @@ public static T Send<T>(
 ``` VB
 <ExtensionAttribute>
 Public Shared Function Send(Of T) ( 
-	<NotNullAttribute> asyncOp As AsyncOperation,
-	<NotNullAttribute> runner As Func(Of T)
+	asyncOp As AsyncOperation,
+	runner As Func(Of T)
 ) As T
 ```
 
@@ -29,8 +29,8 @@ Public Shared Function Send(Of T) (
 ``` F#
 [<ExtensionAttribute>]
 static member Send : 
-        [<NotNullAttribute>] asyncOp : AsyncOperation * 
-        [<NotNullAttribute>] runner : Func<'T> -> 'T 
+        asyncOp : AsyncOperation * 
+        runner : Func<'T> -> 'T 
 
 ```
 

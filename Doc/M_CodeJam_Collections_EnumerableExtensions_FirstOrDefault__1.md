@@ -9,9 +9,8 @@ Returns first element, or specified *defaultValue*, if sequence is empty.
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static T FirstOrDefault<T>(
-	[NotNullAttribute][InstantHandleAttribute] this IEnumerable<T> source,
+	this IEnumerable<T> source,
 	T defaultValue
 )
 
@@ -20,9 +19,8 @@ public static T FirstOrDefault<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
 Public Shared Function FirstOrDefault(Of T) ( 
-	<NotNullAttribute><InstantHandleAttribute> source As IEnumerable(Of T),
+	source As IEnumerable(Of T),
 	defaultValue As T
 ) As T
 ```
@@ -30,9 +28,8 @@ Public Shared Function FirstOrDefault(Of T) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
 static member FirstOrDefault : 
-        [<NotNullAttribute>][<InstantHandleAttribute>] source : IEnumerable<'T> * 
+        source : IEnumerable<'T> * 
         defaultValue : 'T -> 'T 
 
 ```

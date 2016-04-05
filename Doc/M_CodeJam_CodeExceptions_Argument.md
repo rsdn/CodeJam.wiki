@@ -9,34 +9,28 @@ Creates
 
 **C#**<br />
 ``` C#
-[StringFormatMethodAttribute("messageFormat")]
-[NotNullAttribute]
 public static ArgumentException Argument(
-	[NotNullAttribute][InvokerParameterNameAttribute] string argumentName,
-	[NotNullAttribute] string messageFormat,
-	[CanBeNullAttribute] params Object[] args
+	string argumentName,
+	string messageFormat,
+	params Object[] args
 )
 ```
 
 **VB**<br />
 ``` VB
-<StringFormatMethodAttribute("messageFormat")>
-<NotNullAttribute>
 Public Shared Function Argument ( 
-	<NotNullAttribute><InvokerParameterNameAttribute> argumentName As String,
-	<NotNullAttribute> messageFormat As String,
-	<CanBeNullAttribute> ParamArray args As Object()
+	argumentName As String,
+	messageFormat As String,
+	ParamArray args As Object()
 ) As ArgumentException
 ```
 
 **F#**<br />
 ``` F#
-[<StringFormatMethodAttribute("messageFormat")>]
-[<NotNullAttribute>]
 static member Argument : 
-        [<NotNullAttribute>][<InvokerParameterNameAttribute>] argumentName : string * 
-        [<NotNullAttribute>] messageFormat : string * 
-        [<CanBeNullAttribute>] args : Object[] -> ArgumentException 
+        argumentName : string * 
+        messageFormat : string * 
+        args : Object[] -> ArgumentException 
 
 ```
 

@@ -9,10 +9,8 @@ Allocates a <a href="http://msdn2.microsoft.com/en-us/library/bb359438" target="
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static HashSet<T> AllocateAndClear<T>(
-	[NotNullAttribute] this ObjectPool<HashSet<T>> pool
+	this ObjectPool<HashSet<T>> pool
 )
 
 ```
@@ -20,20 +18,16 @@ public static HashSet<T> AllocateAndClear<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function AllocateAndClear(Of T) ( 
-	<NotNullAttribute> pool As ObjectPool(Of HashSet(Of T))
+	pool As ObjectPool(Of HashSet(Of T))
 ) As HashSet(Of T)
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member AllocateAndClear : 
-        [<NotNullAttribute>] pool : ObjectPool<HashSet<'T>> -> HashSet<'T> 
+        pool : ObjectPool<HashSet<'T>> -> HashSet<'T> 
 
 ```
 

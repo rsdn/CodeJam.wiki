@@ -12,14 +12,12 @@
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class StringExtensions
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PublicAPIAttribute>
 Public NotInheritable Class StringExtensions
 ```
 
@@ -28,7 +26,6 @@ Public NotInheritable Class StringExtensions
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
-[<PublicAPIAttribute>]
 type StringExtensions =  class end
 ```
 
@@ -40,7 +37,8 @@ The StringExtensions type exposes the following members.
 Replaces one or more format items in a specified string with the string representation of a specified object.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_FormatWith_3">FormatWith(String, Object[])</a></td><td>
 Replaces the format items in a specified string with the string representations of corresponding objects in a specified array.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_FormatWith_1">FormatWith(String, Object, Object)</a></td><td>
 Replaces the format items in a specified string with the string representation of two specified objects.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_FormatWith_2">FormatWith(String, Object, Object, Object)</a></td><td>
-Replaces the format items in a specified string with the string representation of three specified objects.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_IsNullOrEmpty">IsNullOrEmpty</a></td><td>
+Replaces the format items in a specified string with the string representation of three specified objects.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_FromBase64">FromBase64</a></td><td>
+Converts the specified string, which encodes binary data as base-64 digits, to an equivalent byte array.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_IsNullOrEmpty">IsNullOrEmpty</a></td><td>
 Infix form of <a href="http://msdn2.microsoft.com/en-us/library/490acw3e" target="_blank">IsNullOrEmpty(String)</a>.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_IsNullOrWhiteSpace">IsNullOrWhiteSpace</a></td><td>
 Infix form of <a href="http://msdn2.microsoft.com/en-us/library/dd992422" target="_blank">IsNullOrWhiteSpace(String)</a>.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_Join">Join(IEnumerable(String), String)</a></td><td>
 Concatenates the members of a constructed <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable(T)</a> collection of type <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>, using the specified separator between each member.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_Join_1">Join(String[], String)</a></td><td>
@@ -50,13 +48,17 @@ Concatenates the members of a collection, using the specified separator between 
 Returns length of argument, even if argument is null.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_NotNullNorEmpty">NotNullNorEmpty</a></td><td>
 Returns true if argument is not null nor empty.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_NotNullNorWhiteSpace">NotNullNorWhiteSpace</a></td><td>
 Returns true if argument is not null nor whitespace.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_Prefix">Prefix</a></td><td>
-Retireves prefix of length *length*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_Substring">Substring</a></td><td>
+Retireves prefix of length *length*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_SplitWithTrim">SplitWithTrim</a></td><td>
+Splits *source* and returns whitespace trimmed parts.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_Substring">Substring</a></td><td>
 Retrieves a substring from *str*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_Suffix">Suffix</a></td><td>
-Retireves prefix of length *length*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_ToByteSizeString">ToByteSizeString(Int32)</a></td><td>
-Returns size in bytes string representation.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_ToByteSizeString_2">ToByteSizeString(Int64)</a></td><td>
-Returns size in bytes string representation.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_ToByteSizeString_1">ToByteSizeString(Int32, IFormatProvider)</a></td><td>
-Returns size in bytes string representation.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_ToByteSizeString_3">ToByteSizeString(Int64, IFormatProvider)</a></td><td>
-Returns size in bytes string representation.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_ToInvariantString__1">ToInvariantString(T)(T)</a></td><td>
+Retireves prefix of length *length*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_ToBase64">ToBase64</a></td><td>
+Converts an array of bytes to its equivalent string representation that is encoded with base-64 digits. A parameter specifies whether to insert line breaks in the return value.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_ToBytes">ToBytes(String)</a></td><td>
+Encodes all the characters in the specified string into a sequence of bytes using UTF-8 encoding.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_ToBytes_1">ToBytes(String, Encoding)</a></td><td>
+Encodes all the characters in the specified string into a sequence of bytes.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_ToByteSizeString">ToByteSizeString(Int64)</a></td><td>
+Returns size in bytes string representation.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_ToByteSizeString_1">ToByteSizeString(Int64, IFormatProvider)</a></td><td>
+Returns size in bytes string representation.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_ToHexString">ToHexString(Byte[])</a></td><td>
+Creates hex representation of byte array.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_ToHexString_1">ToHexString(Byte[], String)</a></td><td>
+Creates hex representation of byte array.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_ToInvariantString__1">ToInvariantString(T)(T)</a></td><td>
 Culture invariant version of <a href="http://msdn2.microsoft.com/en-us/library/bhf180ey" target="_blank">ToString(String, IFormatProvider)</a></td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_ToInvariantString__1_1">ToInvariantString(T)(T, String)</a></td><td>
 Culture invariant version of <a href="http://msdn2.microsoft.com/en-us/library/bhf180ey" target="_blank">ToString(String, IFormatProvider)</a></td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_TrimPrefix">TrimPrefix(String, String)</a></td><td>
 Trims *str* prefix if it equals to *prefix*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_StringExtensions_TrimPrefix_1">TrimPrefix(String, String, IEqualityComparer(String))</a></td><td>

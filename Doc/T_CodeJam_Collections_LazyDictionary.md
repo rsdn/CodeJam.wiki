@@ -12,13 +12,11 @@ Provides static methods for <a href="T_CodeJam_Collections_ILazyDictionary_2">IL
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class LazyDictionary
 ```
 
 **VB**<br />
 ``` VB
-<PublicAPIAttribute>
 Public NotInheritable Class LazyDictionary
 ```
 
@@ -26,7 +24,6 @@ Public NotInheritable Class LazyDictionary
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
-[<PublicAPIAttribute>]
 type LazyDictionary =  class end
 ```
 

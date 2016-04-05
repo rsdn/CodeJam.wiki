@@ -9,26 +9,24 @@ Returns an indication whether a constant with a specified value exists in a spec
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static bool IsDefined<T>(
 	T value
 )
+where T : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
-<PureAttribute>
-Public Shared Function IsDefined(Of T) ( 
+Public Shared Function IsDefined(Of T As {Structure, New}) ( 
 	value As T
 ) As Boolean
 ```
 
 **F#**<br />
 ``` F#
-[<PureAttribute>]
 static member IsDefined : 
-        value : 'T -> bool 
+        value : 'T -> bool  when 'T : struct, new()
 
 ```
 

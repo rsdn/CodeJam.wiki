@@ -12,14 +12,12 @@ The <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class DisposableExtensions
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PublicAPIAttribute>
 Public NotInheritable Class DisposableExtensions
 ```
 
@@ -28,7 +26,6 @@ Public NotInheritable Class DisposableExtensions
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
-[<PublicAPIAttribute>]
 type DisposableExtensions =  class end
 ```
 

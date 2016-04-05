@@ -10,8 +10,8 @@ Sorts the elements in an <a href="http://msdn2.microsoft.com/en-us/library/czz5h
 **C#**<br />
 ``` C#
 public static void Sort<T>(
-	[NotNullAttribute] this T[] array,
-	[NotNullAttribute][InstantHandleAttribute] Comparison<T> comparison
+	this T[] array,
+	Comparison<T> comparison
 )
 
 ```
@@ -20,8 +20,8 @@ public static void Sort<T>(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub Sort(Of T) ( 
-	<NotNullAttribute> array As T(),
-	<NotNullAttribute><InstantHandleAttribute> comparison As Comparison(Of T)
+	array As T(),
+	comparison As Comparison(Of T)
 )
 ```
 
@@ -29,8 +29,8 @@ Public Shared Sub Sort(Of T) (
 ``` F#
 [<ExtensionAttribute>]
 static member Sort : 
-        [<NotNullAttribute>] array : 'T[] * 
-        [<NotNullAttribute>][<InstantHandleAttribute>] comparison : Comparison<'T> -> unit 
+        array : 'T[] * 
+        comparison : Comparison<'T> -> unit 
 
 ```
 

@@ -10,5 +10,6 @@ The <a href="http://msdn2.microsoft.com/en-us/library/xbe1wdx9" target="_blank">
 Helper methods for enumeration.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Reflection_ExpressionHelper">ExpressionHelper</a></td><td>
 Provides a helper class to get the property, field, ctor or method from an expression.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Reflection_InfoOf">InfoOf</a></td><td>
 Provides a helper class to get the property, field, ctor or method from an expression.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Reflection_InfoOf_1">InfoOf(T)</a></td><td>
-Provides a helper class to get the property, field, ctor or method from an expression.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Reflection_ReflectionExtensions">ReflectionExtensions</a></td><td>
+Provides a helper class to get the property, field, ctor or method from an expression.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Reflection_ParamInfo">ParamInfo</a></td><td>
+Parameter data for CreateInstance method.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Reflection_ReflectionExtensions">ReflectionExtensions</a></td><td>
 Reflection extension methods.</td></tr></table>&nbsp;

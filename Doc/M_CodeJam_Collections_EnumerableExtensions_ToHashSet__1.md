@@ -9,10 +9,8 @@ Creates a <a href="http://msdn2.microsoft.com/en-us/library/bb359438" target="_b
 
 **C#**<br />
 ``` C#
-[PureAttribute]
-[NotNullAttribute]
 public static HashSet<T> ToHashSet<T>(
-	[NotNullAttribute] this IEnumerable<T> source
+	this IEnumerable<T> source
 )
 
 ```
@@ -20,20 +18,16 @@ public static HashSet<T> ToHashSet<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
-<NotNullAttribute>
 Public Shared Function ToHashSet(Of T) ( 
-	<NotNullAttribute> source As IEnumerable(Of T)
+	source As IEnumerable(Of T)
 ) As HashSet(Of T)
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
-[<NotNullAttribute>]
 static member ToHashSet : 
-        [<NotNullAttribute>] source : IEnumerable<'T> -> HashSet<'T> 
+        source : IEnumerable<'T> -> HashSet<'T> 
 
 ```
 

@@ -10,7 +10,7 @@ Clears and returns objects to the pool.
 **C#**<br />
 ``` C#
 public static void ClearAndFree<T>(
-	[NotNullAttribute] this ObjectPool<HashSet<T>> pool,
+	this ObjectPool<HashSet<T>> pool,
 	HashSet<T> set
 )
 
@@ -20,7 +20,7 @@ public static void ClearAndFree<T>(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub ClearAndFree(Of T) ( 
-	<NotNullAttribute> pool As ObjectPool(Of HashSet(Of T)),
+	pool As ObjectPool(Of HashSet(Of T)),
 	set As HashSet(Of T)
 )
 ```
@@ -29,7 +29,7 @@ Public Shared Sub ClearAndFree(Of T) (
 ``` F#
 [<ExtensionAttribute>]
 static member ClearAndFree : 
-        [<NotNullAttribute>] pool : ObjectPool<HashSet<'T>> * 
+        pool : ObjectPool<HashSet<'T>> * 
         set : HashSet<'T> -> unit 
 
 ```

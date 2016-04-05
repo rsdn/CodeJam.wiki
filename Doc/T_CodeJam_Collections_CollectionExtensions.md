@@ -12,14 +12,12 @@ Various collections extensions.
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class CollectionExtensions
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PublicAPIAttribute>
 Public NotInheritable Class CollectionExtensions
 ```
 
@@ -28,7 +26,6 @@ Public NotInheritable Class CollectionExtensions
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
-[<PublicAPIAttribute>]
 type CollectionExtensions =  class end
 ```
 

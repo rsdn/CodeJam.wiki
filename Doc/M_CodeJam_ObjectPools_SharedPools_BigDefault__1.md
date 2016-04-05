@@ -9,7 +9,6 @@ The pool that uses default constructor with 100 elements pooled
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
 public static ObjectPool<T> BigDefault<T>()
 where T : class, new()
 
@@ -17,13 +16,11 @@ where T : class, new()
 
 **VB**<br />
 ``` VB
-<NotNullAttribute>
 Public Shared Function BigDefault(Of T As {Class, New}) As ObjectPool(Of T)
 ```
 
 **F#**<br />
 ``` F#
-[<NotNullAttribute>]
 static member BigDefault : unit -> ObjectPool<'T>  when 'T : not struct, new()
 
 ```

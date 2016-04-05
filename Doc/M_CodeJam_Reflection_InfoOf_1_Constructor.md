@@ -9,28 +9,22 @@ Returns the contsructor.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static ConstructorInfo Constructor(
-	[NotNullAttribute] Expression<Func<T>> expression
+	Expression<Func<T>> expression
 )
 ```
 
 **VB**<br />
 ``` VB
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function Constructor ( 
-	<NotNullAttribute> expression As Expression(Of Func(Of T))
+	expression As Expression(Of Func(Of T))
 ) As ConstructorInfo
 ```
 
 **F#**<br />
 ``` F#
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member Constructor : 
-        [<NotNullAttribute>] expression : Expression<Func<'T>> -> ConstructorInfo 
+        expression : Expression<Func<'T>> -> ConstructorInfo 
 
 ```
 

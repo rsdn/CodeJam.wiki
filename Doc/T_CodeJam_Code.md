@@ -1,6 +1,8 @@
 # Code Class
  _**\[This is preliminary documentation and is subject to change.\]**_
 
+Assertions class. Part that excluded from debug assertions generation.
+
 Assertions class.
 
 
@@ -12,13 +14,11 @@ Assertions class.
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class Code
 ```
 
 **VB**<br />
 ``` VB
-<PublicAPIAttribute>
 Public NotInheritable Class Code
 ```
 
@@ -26,7 +26,6 @@ Public NotInheritable Class Code
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
-[<PublicAPIAttribute>]
 type Code =  class end
 ```
 
@@ -44,10 +43,17 @@ Assertion for object disposal</td></tr><tr><td>![Public method](media/pubmethod.
 Assertion for object disposal</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Code_DisposedIfNull__2">DisposedIfNull(TResource, TDisposable)(TResource, TDisposable)</a></td><td>
 Assertion for object disposal</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Code_DisposedIfNull__2_1">DisposedIfNull(TResource, TDisposable)(TResource, TDisposable, String)</a></td><td>
 Assertion for object disposal</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Code_DisposedIfNull__2_2">DisposedIfNull(TResource, TDisposable)(TResource, TDisposable, String, Object[])</a></td><td>
-Assertion for object disposal</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Code_NotNull__1">NotNull(T)(Nullable(T), String)</a></td><td>
+Assertion for object disposal</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Code_InRange">InRange(Int32, String, Int32, Int32)</a></td><td>
+Assertion for the argument in range</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Code_InRange__1">InRange(T)(T, String, T, T)</a></td><td>
+Assertion for the argument in range</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Code_NotNull__1">NotNull(T)(Nullable(T), String)</a></td><td>
 Ensures that *arg* != `null`</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Code_NotNull__1_1">NotNull(T)(T, String)</a></td><td>
 Ensures that *arg* != `null`</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Code_NotNullNorEmpty">NotNullNorEmpty</a></td><td>
-Ensures that *arg* is not null nor empty</td></tr></table>&nbsp;
+Ensures that *arg* is not null nor empty</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Code_NotNullNorWhiteSpace">NotNullNorWhiteSpace</a></td><td>
+Ensures that *arg* is not null nor white space</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Code_ValidIndex">ValidIndex(Int32, String)</a></td><td>
+Assertion for index in range</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Code_ValidIndex_1">ValidIndex(Int32, String, Int32)</a></td><td>
+Assertion for index in range</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Code_ValidIndexAndCount">ValidIndexAndCount</a></td><td>
+Assertion for startIndex-count pair</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Code_ValidIndexPair">ValidIndexPair</a></td><td>
+Assertion for from-to index pair</td></tr></table>&nbsp;
 <a href="#code-class">Back to Top</a>
 
 ## See Also

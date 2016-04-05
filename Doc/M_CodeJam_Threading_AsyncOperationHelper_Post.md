@@ -10,8 +10,8 @@ Invokes a *runner* on the thread or context appropriate for the application mode
 **C#**<br />
 ``` C#
 public static void Post(
-	[NotNullAttribute] this AsyncOperation asyncOp,
-	[NotNullAttribute][InstantHandleAttribute] Action runner
+	this AsyncOperation asyncOp,
+	Action runner
 )
 ```
 
@@ -19,8 +19,8 @@ public static void Post(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub Post ( 
-	<NotNullAttribute> asyncOp As AsyncOperation,
-	<NotNullAttribute><InstantHandleAttribute> runner As Action
+	asyncOp As AsyncOperation,
+	runner As Action
 )
 ```
 
@@ -28,8 +28,8 @@ Public Shared Sub Post (
 ``` F#
 [<ExtensionAttribute>]
 static member Post : 
-        [<NotNullAttribute>] asyncOp : AsyncOperation * 
-        [<NotNullAttribute>][<InstantHandleAttribute>] runner : Action -> unit 
+        asyncOp : AsyncOperation * 
+        runner : Action -> unit 
 
 ```
 

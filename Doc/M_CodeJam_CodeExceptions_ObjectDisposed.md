@@ -9,28 +9,22 @@ Throw this if the object is disposed.
 
 **C#**<br />
 ``` C#
-[StringFormatMethodAttribute("messageFormat")]
-[NotNullAttribute]
 public static ObjectDisposedException ObjectDisposed(
-	[CanBeNullAttribute] Type typeofDisposedObject
+	Type typeofDisposedObject
 )
 ```
 
 **VB**<br />
 ``` VB
-<StringFormatMethodAttribute("messageFormat")>
-<NotNullAttribute>
 Public Shared Function ObjectDisposed ( 
-	<CanBeNullAttribute> typeofDisposedObject As Type
+	typeofDisposedObject As Type
 ) As ObjectDisposedException
 ```
 
 **F#**<br />
 ``` F#
-[<StringFormatMethodAttribute("messageFormat")>]
-[<NotNullAttribute>]
 static member ObjectDisposed : 
-        [<CanBeNullAttribute>] typeofDisposedObject : Type -> ObjectDisposedException 
+        typeofDisposedObject : Type -> ObjectDisposedException 
 
 ```
 

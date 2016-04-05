@@ -12,13 +12,11 @@ Shared object pool for roslyn Use this shared pool if only concern is reducing o
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class SharedPools
 ```
 
 **VB**<br />
 ``` VB
-<PublicAPIAttribute>
 Public NotInheritable Class SharedPools
 ```
 
@@ -26,7 +24,6 @@ Public NotInheritable Class SharedPools
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
-[<PublicAPIAttribute>]
 type SharedPools =  class end
 ```
 

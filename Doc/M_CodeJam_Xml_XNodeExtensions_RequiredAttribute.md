@@ -9,33 +9,27 @@ Returns attribute with name *name*, or thows an exception if attribute does not 
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static XAttribute RequiredAttribute(
-	[NotNullAttribute] this XElement element,
-	[NotNullAttribute] XName name
+	this XElement element,
+	XName name
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function RequiredAttribute ( 
-	<NotNullAttribute> element As XElement,
-	<NotNullAttribute> name As XName
+	element As XElement,
+	name As XName
 ) As XAttribute
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member RequiredAttribute : 
-        [<NotNullAttribute>] element : XElement * 
-        [<NotNullAttribute>] name : XName -> XAttribute 
+        element : XElement * 
+        name : XName -> XAttribute 
 
 ```
 

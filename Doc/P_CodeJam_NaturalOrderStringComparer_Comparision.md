@@ -9,20 +9,17 @@ Gets a <a href="http://msdn2.microsoft.com/en-us/library/tfakywbh" target="_blan
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
 public static Comparison<string> Comparision { get; }
 ```
 
 **VB**<br />
 ``` VB
-<NotNullAttribute>
 Public Shared ReadOnly Property Comparision As Comparison(Of String)
 	Get
 ```
 
 **F#**<br />
 ``` F#
-[<NotNullAttribute>]
 static member Comparision : Comparison<string> with get
 
 ```

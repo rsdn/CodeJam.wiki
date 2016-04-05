@@ -9,7 +9,6 @@ Infix form of <a href="http://msdn2.microsoft.com/en-us/library/6w3ahtyy" target
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static bool IsPunctuation(
 	this char chr
 )
@@ -18,7 +17,6 @@ public static bool IsPunctuation(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
 Public Shared Function IsPunctuation ( 
 	chr As Char
 ) As Boolean
@@ -27,7 +25,6 @@ Public Shared Function IsPunctuation (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
 static member IsPunctuation : 
         chr : char -> bool 
 

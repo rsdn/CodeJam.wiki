@@ -9,10 +9,8 @@ Retireves prefix of length *length*.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static string Prefix(
-	[NotNullAttribute] this string str,
+	this string str,
 	int length
 )
 ```
@@ -20,10 +18,8 @@ public static string Prefix(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function Prefix ( 
-	<NotNullAttribute> str As String,
+	str As String,
 	length As Integer
 ) As String
 ```
@@ -31,10 +27,8 @@ Public Shared Function Prefix (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member Prefix : 
-        [<NotNullAttribute>] str : string * 
+        str : string * 
         length : int -> string 
 
 ```

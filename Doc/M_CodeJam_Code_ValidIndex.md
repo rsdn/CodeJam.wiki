@@ -1,0 +1,42 @@
+# Code.ValidIndex Method (Int32, String)
+ _**\[This is preliminary documentation and is subject to change.\]**_
+
+Assertion for index in range
+
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static void ValidIndex(
+	int index,
+	string argName
+)
+```
+
+**VB**<br />
+``` VB
+Public Shared Sub ValidIndex ( 
+	index As Integer,
+	argName As String
+)
+```
+
+**F#**<br />
+``` F#
+static member ValidIndex : 
+        index : int * 
+        argName : string -> unit 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="index"/> documentation for "M:CodeJam.Code.ValidIndex(System.Int32,System.String)"\]</dd><dt>argName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="argName"/> documentation for "M:CodeJam.Code.ValidIndex(System.Int32,System.String)"\]</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_Code">Code Class</a><br /><a href="Overload_CodeJam_Code_ValidIndex">ValidIndex Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

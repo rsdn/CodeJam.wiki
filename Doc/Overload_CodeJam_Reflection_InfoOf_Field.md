@@ -1,0 +1,15 @@
+# InfoOf.Field Method 
+ _**\[This is preliminary documentation and is subject to change.\]**_
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_Field">Field(Expression(Func(Object)))</a></td><td>
+Returns the field.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_Field__1">Field(T)(Expression(Func(T, Object)))</a></td><td>
+Returns the field.</td></tr></table>&nbsp;
+<a href="#infoof.field-method">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_Reflection_InfoOf">InfoOf Class</a><br /><a href="N_CodeJam_Reflection">CodeJam.Reflection Namespace</a><br />

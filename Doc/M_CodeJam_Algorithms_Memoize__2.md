@@ -9,10 +9,8 @@ Caches function value for specific argument.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static Func<TArg, TResult> Memoize<TArg, TResult>(
-	[NotNullAttribute] this Func<TArg, TResult> func,
+	this Func<TArg, TResult> func,
 	bool threadSafe = false
 )
 
@@ -21,10 +19,8 @@ public static Func<TArg, TResult> Memoize<TArg, TResult>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function Memoize(Of TArg, TResult) ( 
-	<NotNullAttribute> func As Func(Of TArg, TResult),
+	func As Func(Of TArg, TResult),
 	Optional threadSafe As Boolean = false
 ) As Func(Of TArg, TResult)
 ```
@@ -32,10 +28,8 @@ Public Shared Function Memoize(Of TArg, TResult) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member Memoize : 
-        [<NotNullAttribute>] func : Func<'TArg, 'TResult> * 
+        func : Func<'TArg, 'TResult> * 
         ?threadSafe : bool 
 (* Defaults:
         let _threadSafe = defaultArg threadSafe false

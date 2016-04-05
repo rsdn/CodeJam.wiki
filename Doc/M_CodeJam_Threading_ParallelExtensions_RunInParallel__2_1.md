@@ -10,10 +10,10 @@ Implements Provider-Consumer pattern.
 **C#**<br />
 ``` C#
 public static void RunInParallel<TSource, TTarget>(
-	[NotNullAttribute][InstantHandleAttribute] this IEnumerable<TSource> source,
-	[NotNullAttribute][InstantHandleAttribute] Func<TSource, TTarget> providerFunc,
+	this IEnumerable<TSource> source,
+	Func<TSource, TTarget> providerFunc,
 	int consumerCount,
-	[NotNullAttribute][InstantHandleAttribute] Action<TTarget> consumerAction,
+	Action<TTarget> consumerAction,
 	string processName = "ParallelProcess"
 )
 
@@ -23,10 +23,10 @@ public static void RunInParallel<TSource, TTarget>(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub RunInParallel(Of TSource, TTarget) ( 
-	<NotNullAttribute><InstantHandleAttribute> source As IEnumerable(Of TSource),
-	<NotNullAttribute><InstantHandleAttribute> providerFunc As Func(Of TSource, TTarget),
+	source As IEnumerable(Of TSource),
+	providerFunc As Func(Of TSource, TTarget),
 	consumerCount As Integer,
-	<NotNullAttribute><InstantHandleAttribute> consumerAction As Action(Of TTarget),
+	consumerAction As Action(Of TTarget),
 	Optional processName As String = "ParallelProcess"
 )
 ```
@@ -35,10 +35,10 @@ Public Shared Sub RunInParallel(Of TSource, TTarget) (
 ``` F#
 [<ExtensionAttribute>]
 static member RunInParallel : 
-        [<NotNullAttribute>][<InstantHandleAttribute>] source : IEnumerable<'TSource> * 
-        [<NotNullAttribute>][<InstantHandleAttribute>] providerFunc : Func<'TSource, 'TTarget> * 
+        source : IEnumerable<'TSource> * 
+        providerFunc : Func<'TSource, 'TTarget> * 
         consumerCount : int * 
-        [<NotNullAttribute>][<InstantHandleAttribute>] consumerAction : Action<'TTarget> * 
+        consumerAction : Action<'TTarget> * 
         ?processName : string 
 (* Defaults:
         let _processName = defaultArg processName "ParallelProcess"

@@ -9,28 +9,22 @@ Returns a name of the method.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static string GetMethodName(
-	[NotNullAttribute] LambdaExpression expression
+	LambdaExpression expression
 )
 ```
 
 **VB**<br />
 ``` VB
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function GetMethodName ( 
-	<NotNullAttribute> expression As LambdaExpression
+	expression As LambdaExpression
 ) As String
 ```
 
 **F#**<br />
 ``` F#
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member GetMethodName : 
-        [<NotNullAttribute>] expression : LambdaExpression -> string 
+        expression : LambdaExpression -> string 
 
 ```
 

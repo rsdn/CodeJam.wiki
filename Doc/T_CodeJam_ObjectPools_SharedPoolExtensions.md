@@ -12,14 +12,12 @@ The <a href="T_CodeJam_ObjectPools_ObjectPool_1">ObjectPool(T)</a> extension.
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class SharedPoolExtensions
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PublicAPIAttribute>
 Public NotInheritable Class SharedPoolExtensions
 ```
 
@@ -28,7 +26,6 @@ Public NotInheritable Class SharedPoolExtensions
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
 [<ExtensionAttribute>]
-[<PublicAPIAttribute>]
 type SharedPoolExtensions =  class end
 ```
 

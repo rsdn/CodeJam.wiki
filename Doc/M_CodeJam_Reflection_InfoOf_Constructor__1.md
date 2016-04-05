@@ -1,4 +1,4 @@
-# InfoOf.Constructor(*T*) Method 
+# InfoOf.Constructor(*T*) Method (Expression(Func(*T*, Object)))
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Returns the contsructor.
@@ -9,35 +9,29 @@ Returns the contsructor.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static ConstructorInfo Constructor<T>(
-	[NotNullAttribute] Expression<Func<T>> expression
+	Expression<Func<T, Object>> expression
 )
 
 ```
 
 **VB**<br />
 ``` VB
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function Constructor(Of T) ( 
-	<NotNullAttribute> expression As Expression(Of Func(Of T))
+	expression As Expression(Of Func(Of T, Object))
 ) As ConstructorInfo
 ```
 
 **F#**<br />
 ``` F#
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member Constructor : 
-        [<NotNullAttribute>] expression : Expression<Func<'T>> -> ConstructorInfo 
+        expression : Expression<Func<'T, Object>> -> ConstructorInfo 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>expression</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb335710" target="_blank">System.Linq.Expressions.Expression</a>(<a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">Func</a>(*T*))<br />The expression to analyze.</dd></dl>
+&nbsp;<dl><dt>expression</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb335710" target="_blank">System.Linq.Expressions.Expression</a>(<a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">Func</a>(*T*, <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>))<br />The expression to analyze.</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd /></dl>
@@ -49,4 +43,4 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/b89d2dac" target="_blank
 
 
 #### Reference
-<a href="T_CodeJam_Reflection_InfoOf">InfoOf Class</a><br /><a href="N_CodeJam_Reflection">CodeJam.Reflection Namespace</a><br />
+<a href="T_CodeJam_Reflection_InfoOf">InfoOf Class</a><br /><a href="Overload_CodeJam_Reflection_InfoOf_Constructor">Constructor Overload</a><br /><a href="N_CodeJam_Reflection">CodeJam.Reflection Namespace</a><br />

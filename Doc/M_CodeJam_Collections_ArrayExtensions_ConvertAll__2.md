@@ -9,11 +9,9 @@ Converts an array of one type to an array of another type.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static TOutput[] ConvertAll<TInput, TOutput>(
-	[NotNullAttribute] this TInput[] array,
-	[NotNullAttribute][InstantHandleAttribute] Converter<TInput, TOutput> converter
+	this TInput[] array,
+	Converter<TInput, TOutput> converter
 )
 
 ```
@@ -21,22 +19,18 @@ public static TOutput[] ConvertAll<TInput, TOutput>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function ConvertAll(Of TInput, TOutput) ( 
-	<NotNullAttribute> array As TInput(),
-	<NotNullAttribute><InstantHandleAttribute> converter As Converter(Of TInput, TOutput)
+	array As TInput(),
+	converter As Converter(Of TInput, TOutput)
 ) As TOutput()
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member ConvertAll : 
-        [<NotNullAttribute>] array : 'TInput[] * 
-        [<NotNullAttribute>][<InstantHandleAttribute>] converter : Converter<'TInput, 'TOutput> -> 'TOutput[] 
+        array : 'TInput[] * 
+        converter : Converter<'TInput, 'TOutput> -> 'TOutput[] 
 
 ```
 

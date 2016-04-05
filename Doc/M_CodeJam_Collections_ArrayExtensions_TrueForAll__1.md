@@ -9,10 +9,9 @@ Determines whether every element in the array matches the conditions defined by 
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static bool TrueForAll<T>(
-	[NotNullAttribute] this T[] array,
-	[NotNullAttribute][InstantHandleAttribute] Predicate<T> match
+	this T[] array,
+	Predicate<T> match
 )
 
 ```
@@ -20,20 +19,18 @@ public static bool TrueForAll<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
 Public Shared Function TrueForAll(Of T) ( 
-	<NotNullAttribute> array As T(),
-	<NotNullAttribute><InstantHandleAttribute> match As Predicate(Of T)
+	array As T(),
+	match As Predicate(Of T)
 ) As Boolean
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
 static member TrueForAll : 
-        [<NotNullAttribute>] array : 'T[] * 
-        [<NotNullAttribute>][<InstantHandleAttribute>] match : Predicate<'T> -> bool 
+        array : 'T[] * 
+        match : Predicate<'T> -> bool 
 
 ```
 

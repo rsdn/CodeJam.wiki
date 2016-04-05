@@ -9,31 +9,25 @@ Creates . Used to be thrown from default: switch clause
 
 **C#**<br />
 ``` C#
-[StringFormatMethodAttribute("messageFormat")]
-[NotNullAttribute]
 public static InvalidOperationException UnexpectedValue(
-	[NotNullAttribute] string messageFormat,
-	[CanBeNullAttribute] params Object[] args
+	string messageFormat,
+	params Object[] args
 )
 ```
 
 **VB**<br />
 ``` VB
-<StringFormatMethodAttribute("messageFormat")>
-<NotNullAttribute>
 Public Shared Function UnexpectedValue ( 
-	<NotNullAttribute> messageFormat As String,
-	<CanBeNullAttribute> ParamArray args As Object()
+	messageFormat As String,
+	ParamArray args As Object()
 ) As InvalidOperationException
 ```
 
 **F#**<br />
 ``` F#
-[<StringFormatMethodAttribute("messageFormat")>]
-[<NotNullAttribute>]
 static member UnexpectedValue : 
-        [<NotNullAttribute>] messageFormat : string * 
-        [<CanBeNullAttribute>] args : Object[] -> InvalidOperationException 
+        messageFormat : string * 
+        args : Object[] -> InvalidOperationException 
 
 ```
 

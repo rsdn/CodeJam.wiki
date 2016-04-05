@@ -10,27 +10,27 @@ Initializes a new instance of the <a href="T_CodeJam_ObjectPools_PooledObject_1"
 **C#**<br />
 ``` C#
 public PooledObject(
-	[NotNullAttribute] ObjectPool<T> pool,
-	[NotNullAttribute] Func<ObjectPool<T>, T> allocator,
-	[NotNullAttribute] Action<ObjectPool<T>, T> releaser
+	ObjectPool<T> pool,
+	Func<ObjectPool<T>, T> allocator,
+	Action<ObjectPool<T>, T> releaser
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Sub New ( 
-	<NotNullAttribute> pool As ObjectPool(Of T),
-	<NotNullAttribute> allocator As Func(Of ObjectPool(Of T), T),
-	<NotNullAttribute> releaser As Action(Of ObjectPool(Of T), T)
+	pool As ObjectPool(Of T),
+	allocator As Func(Of ObjectPool(Of T), T),
+	releaser As Action(Of ObjectPool(Of T), T)
 )
 ```
 
 **F#**<br />
 ``` F#
 new : 
-        [<NotNullAttribute>] pool : ObjectPool<'T> * 
-        [<NotNullAttribute>] allocator : Func<ObjectPool<'T>, 'T> * 
-        [<NotNullAttribute>] releaser : Action<ObjectPool<'T>, 'T> -> PooledObject
+        pool : ObjectPool<'T> * 
+        allocator : Func<ObjectPool<'T>, 'T> * 
+        releaser : Action<ObjectPool<'T>, 'T> -> PooledObject
 ```
 
 

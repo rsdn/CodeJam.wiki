@@ -10,7 +10,7 @@ Sorts the elements in an <a href="http://msdn2.microsoft.com/en-us/library/czz5h
 **C#**<br />
 ``` C#
 public static void Sort<T>(
-	[NotNullAttribute] this T[] array,
+	this T[] array,
 	IComparer<T> comparer
 )
 
@@ -20,7 +20,7 @@ public static void Sort<T>(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub Sort(Of T) ( 
-	<NotNullAttribute> array As T(),
+	array As T(),
 	comparer As IComparer(Of T)
 )
 ```
@@ -29,7 +29,7 @@ Public Shared Sub Sort(Of T) (
 ``` F#
 [<ExtensionAttribute>]
 static member Sort : 
-        [<NotNullAttribute>] array : 'T[] * 
+        array : 'T[] * 
         comparer : IComparer<'T> -> unit 
 
 ```

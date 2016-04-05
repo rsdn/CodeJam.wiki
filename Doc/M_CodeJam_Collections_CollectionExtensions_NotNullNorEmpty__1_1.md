@@ -9,8 +9,6 @@ Indicates whether the specified array is is not null nor empty.
 
 **C#**<br />
 ``` C#
-[PureAttribute]
-[ContractAnnotationAttribute("array:null => false")]
 public static bool NotNullNorEmpty<T>(
 	this T[] array
 )
@@ -20,8 +18,6 @@ public static bool NotNullNorEmpty<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
-<ContractAnnotationAttribute("array:null => false")>
 Public Shared Function NotNullNorEmpty(Of T) ( 
 	array As T()
 ) As Boolean
@@ -30,8 +26,6 @@ Public Shared Function NotNullNorEmpty(Of T) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
-[<ContractAnnotationAttribute("array:null => false")>]
 static member NotNullNorEmpty : 
         array : 'T[] -> bool 
 

@@ -9,29 +9,24 @@ Retrieves the name of the constant in the specified enumeration that has the spe
 
 **C#**<br />
 ``` C#
-[CanBeNullAttribute]
-[PureAttribute]
 public static string GetName<T>(
 	T value
 )
+where T : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
-<CanBeNullAttribute>
-<PureAttribute>
-Public Shared Function GetName(Of T) ( 
+Public Shared Function GetName(Of T As {Structure, New}) ( 
 	value As T
 ) As String
 ```
 
 **F#**<br />
 ``` F#
-[<CanBeNullAttribute>]
-[<PureAttribute>]
 static member GetName : 
-        value : 'T -> string 
+        value : 'T -> string  when 'T : struct, new()
 
 ```
 

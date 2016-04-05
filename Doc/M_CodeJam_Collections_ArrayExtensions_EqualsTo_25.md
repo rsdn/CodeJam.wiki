@@ -9,30 +9,27 @@ Returns true, if length and content of *a* equals *b*.
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static bool EqualsTo(
-	[CanBeNullAttribute] this TimeSpan[] a,
-	[CanBeNullAttribute] TimeSpan[] b
+	this TimeSpan[] a,
+	TimeSpan[] b
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
 Public Shared Function EqualsTo ( 
-	<CanBeNullAttribute> a As TimeSpan(),
-	<CanBeNullAttribute> b As TimeSpan()
+	a As TimeSpan(),
+	b As TimeSpan()
 ) As Boolean
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
 static member EqualsTo : 
-        [<CanBeNullAttribute>] a : TimeSpan[] * 
-        [<CanBeNullAttribute>] b : TimeSpan[] -> bool 
+        a : TimeSpan[] * 
+        b : TimeSpan[] -> bool 
 
 ```
 

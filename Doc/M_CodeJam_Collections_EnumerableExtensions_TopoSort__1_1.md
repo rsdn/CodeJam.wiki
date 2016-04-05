@@ -9,12 +9,10 @@ Performs topological sort on *source*.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static List<T> TopoSort<T>(
-	[NotNullAttribute] this IEnumerable<T> source,
-	[NotNullAttribute][InstantHandleAttribute] Func<T, IEnumerable<T>> dependsOnGetter,
-	[NotNullAttribute] IEqualityComparer<T> equalityComparer
+	this IEnumerable<T> source,
+	Func<T, IEnumerable<T>> dependsOnGetter,
+	IEqualityComparer<T> equalityComparer
 )
 
 ```
@@ -22,24 +20,20 @@ public static List<T> TopoSort<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function TopoSort(Of T) ( 
-	<NotNullAttribute> source As IEnumerable(Of T),
-	<NotNullAttribute><InstantHandleAttribute> dependsOnGetter As Func(Of T, IEnumerable(Of T)),
-	<NotNullAttribute> equalityComparer As IEqualityComparer(Of T)
+	source As IEnumerable(Of T),
+	dependsOnGetter As Func(Of T, IEnumerable(Of T)),
+	equalityComparer As IEqualityComparer(Of T)
 ) As List(Of T)
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member TopoSort : 
-        [<NotNullAttribute>] source : IEnumerable<'T> * 
-        [<NotNullAttribute>][<InstantHandleAttribute>] dependsOnGetter : Func<'T, IEnumerable<'T>> * 
-        [<NotNullAttribute>] equalityComparer : IEqualityComparer<'T> -> List<'T> 
+        source : IEnumerable<'T> * 
+        dependsOnGetter : Func<'T, IEnumerable<'T>> * 
+        equalityComparer : IEqualityComparer<'T> -> List<'T> 
 
 ```
 

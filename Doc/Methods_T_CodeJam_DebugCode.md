@@ -9,10 +9,17 @@ The <a href="T_CodeJam_DebugCode">DebugCode</a> type exposes the following membe
 Assertion for the argument value</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_DebugCode_AssertArgument_1">AssertArgument(Boolean, String, String, Object[])</a></td><td>
 Assertion for the argument value</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_DebugCode_AssertState">AssertState(Boolean, String)</a></td><td>
 State assertion</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_DebugCode_AssertState_1">AssertState(Boolean, String, Object[])</a></td><td>
-State assertion</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_DebugCode_NotNull__1">NotNull(T)(Nullable(T), String)</a></td><td>
+State assertion</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_DebugCode_InRange">InRange(Int32, String, Int32, Int32)</a></td><td>
+Assertion for the argument in range</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_DebugCode_InRange__1">InRange(T)(T, String, T, T)</a></td><td>
+Assertion for the argument in range</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_DebugCode_NotNull__1">NotNull(T)(Nullable(T), String)</a></td><td>
 Ensures that *arg* != `null`</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_DebugCode_NotNull__1_1">NotNull(T)(T, String)</a></td><td>
 Ensures that *arg* != `null`</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_DebugCode_NotNullNorEmpty">NotNullNorEmpty</a></td><td>
-Ensures that *arg* is not null nor empty</td></tr></table>&nbsp;
+Ensures that *arg* is not null nor empty</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_DebugCode_NotNullNorWhiteSpace">NotNullNorWhiteSpace</a></td><td>
+Ensures that *arg* is not null nor white space</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_DebugCode_ValidIndex">ValidIndex(Int32, String)</a></td><td>
+Assertion for index in range</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_DebugCode_ValidIndex_1">ValidIndex(Int32, String, Int32)</a></td><td>
+Assertion for index in range</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_DebugCode_ValidIndexAndCount">ValidIndexAndCount</a></td><td>
+Assertion for startIndex-count pair</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_DebugCode_ValidIndexPair">ValidIndexPair</a></td><td>
+Assertion for from-to index pair</td></tr></table>&nbsp;
 <a href="#debugcode-methods">Back to Top</a>
 
 ## See Also

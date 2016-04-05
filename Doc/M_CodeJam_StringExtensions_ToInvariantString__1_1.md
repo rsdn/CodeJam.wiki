@@ -9,10 +9,8 @@ Culture invariant version of <a href="http://msdn2.microsoft.com/en-us/library/b
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static string ToInvariantString<T>(
-	[NotNullAttribute] this T s,
+	this T s,
 	string format
 )
 where T : IFormattable
@@ -22,10 +20,8 @@ where T : IFormattable
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function ToInvariantString(Of T As IFormattable) ( 
-	<NotNullAttribute> s As T,
+	s As T,
 	format As String
 ) As String
 ```
@@ -33,10 +29,8 @@ Public Shared Function ToInvariantString(Of T As IFormattable) (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member ToInvariantString : 
-        [<NotNullAttribute>] s : 'T * 
+        s : 'T * 
         format : string -> string  when 'T : IFormattable
 
 ```

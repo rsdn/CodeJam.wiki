@@ -10,9 +10,9 @@ Copies a range of elements from an <a href="http://msdn2.microsoft.com/en-us/lib
 **C#**<br />
 ``` C#
 public static void ConstrainedCopy(
-	[NotNullAttribute] this Array sourceArray,
+	this Array sourceArray,
 	int sourceIndex,
-	[NotNullAttribute] Array destinationArray,
+	Array destinationArray,
 	int destinationIndex,
 	int length
 )
@@ -22,9 +22,9 @@ public static void ConstrainedCopy(
 ``` VB
 <ExtensionAttribute>
 Public Shared Sub ConstrainedCopy ( 
-	<NotNullAttribute> sourceArray As Array,
+	sourceArray As Array,
 	sourceIndex As Integer,
-	<NotNullAttribute> destinationArray As Array,
+	destinationArray As Array,
 	destinationIndex As Integer,
 	length As Integer
 )
@@ -34,9 +34,9 @@ Public Shared Sub ConstrainedCopy (
 ``` F#
 [<ExtensionAttribute>]
 static member ConstrainedCopy : 
-        [<NotNullAttribute>] sourceArray : Array * 
+        sourceArray : Array * 
         sourceIndex : int * 
-        [<NotNullAttribute>] destinationArray : Array * 
+        destinationArray : Array * 
         destinationIndex : int * 
         length : int -> unit 
 

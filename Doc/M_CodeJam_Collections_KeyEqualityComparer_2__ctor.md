@@ -10,21 +10,21 @@ Initializes a new instance of the <a href="T_CodeJam_Collections_KeyEqualityComp
 **C#**<br />
 ``` C#
 public KeyEqualityComparer(
-	[NotNullAttribute] Func<T, TKey> keySelector
+	Func<T, TKey> keySelector
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Sub New ( 
-	<NotNullAttribute> keySelector As Func(Of T, TKey)
+	keySelector As Func(Of T, TKey)
 )
 ```
 
 **F#**<br />
 ``` F#
 new : 
-        [<NotNullAttribute>] keySelector : Func<'T, 'TKey> -> KeyEqualityComparer
+        keySelector : Func<'T, 'TKey> -> KeyEqualityComparer
 ```
 
 

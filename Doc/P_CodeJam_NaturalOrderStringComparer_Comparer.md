@@ -9,20 +9,17 @@ Gets a <a href="T_CodeJam_NaturalOrderStringComparer">NaturalOrderStringComparer
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
 public static NaturalOrderStringComparer Comparer { get; }
 ```
 
 **VB**<br />
 ``` VB
-<NotNullAttribute>
 Public Shared ReadOnly Property Comparer As NaturalOrderStringComparer
 	Get
 ```
 
 **F#**<br />
 ``` F#
-[<NotNullAttribute>]
 static member Comparer : NaturalOrderStringComparer with get
 
 ```

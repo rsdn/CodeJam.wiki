@@ -9,20 +9,17 @@ Temp path.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
 public string Path { get; }
 ```
 
 **VB**<br />
 ``` VB
-<NotNullAttribute>
 Public ReadOnly Property Path As String
 	Get
 ```
 
 **F#**<br />
 ``` F#
-[<NotNullAttribute>]
 member Path : string with get
 
 ```

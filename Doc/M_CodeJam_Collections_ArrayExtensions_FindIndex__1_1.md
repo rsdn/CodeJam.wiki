@@ -9,11 +9,10 @@ Searches for an element that matches the conditions defined by the specified pre
 
 **C#**<br />
 ``` C#
-[PureAttribute]
 public static int FindIndex<T>(
-	[NotNullAttribute] this T[] array,
+	this T[] array,
 	int startIndex,
-	[NotNullAttribute][InstantHandleAttribute] Predicate<T> match
+	Predicate<T> match
 )
 
 ```
@@ -21,22 +20,20 @@ public static int FindIndex<T>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<PureAttribute>
 Public Shared Function FindIndex(Of T) ( 
-	<NotNullAttribute> array As T(),
+	array As T(),
 	startIndex As Integer,
-	<NotNullAttribute><InstantHandleAttribute> match As Predicate(Of T)
+	match As Predicate(Of T)
 ) As Integer
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<PureAttribute>]
 static member FindIndex : 
-        [<NotNullAttribute>] array : 'T[] * 
+        array : 'T[] * 
         startIndex : int * 
-        [<NotNullAttribute>][<InstantHandleAttribute>] match : Predicate<'T> -> int 
+        match : Predicate<'T> -> int 
 
 ```
 

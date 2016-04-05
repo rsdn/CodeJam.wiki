@@ -9,22 +9,16 @@ Returns an <a href="http://msdn2.microsoft.com/en-us/library/a0c2kc7s" target="_
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static AsyncOperation CreateOperation()
 ```
 
 **VB**<br />
 ``` VB
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function CreateOperation As AsyncOperation
 ```
 
 **F#**<br />
 ``` F#
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member CreateOperation : unit -> AsyncOperation 
 
 ```

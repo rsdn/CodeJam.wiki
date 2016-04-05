@@ -9,30 +9,24 @@ Combine multiple <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" tar
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static IDisposable Merge(
-	[NotNullAttribute] this IEnumerable<IDisposable> disposables
+	this IEnumerable<IDisposable> disposables
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function Merge ( 
-	<NotNullAttribute> disposables As IEnumerable(Of IDisposable)
+	disposables As IEnumerable(Of IDisposable)
 ) As IDisposable
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member Merge : 
-        [<NotNullAttribute>] disposables : IEnumerable<IDisposable> -> IDisposable 
+        disposables : IEnumerable<IDisposable> -> IDisposable 
 
 ```
 

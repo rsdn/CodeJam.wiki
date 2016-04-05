@@ -12,14 +12,12 @@ Helper methods for <a href="http://msdn2.microsoft.com/en-us/library/bb534960" t
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class Fn<T>
 
 ```
 
 **VB**<br />
 ``` VB
-<PublicAPIAttribute>
 Public NotInheritable Class Fn(Of T)
 ```
 
@@ -27,7 +25,6 @@ Public NotInheritable Class Fn(Of T)
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
-[<PublicAPIAttribute>]
 type Fn<'T> =  class end
 ```
 

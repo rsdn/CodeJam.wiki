@@ -1,4 +1,4 @@
-# InfoOf.Method Method 
+# InfoOf.Method Method (Expression(Action))
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Returns the method.
@@ -9,28 +9,22 @@ Returns the method.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static MethodInfo Method(
-	[NotNullAttribute] Expression<Action> expression
+	Expression<Action> expression
 )
 ```
 
 **VB**<br />
 ``` VB
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function Method ( 
-	<NotNullAttribute> expression As Expression(Of Action)
+	expression As Expression(Of Action)
 ) As MethodInfo
 ```
 
 **F#**<br />
 ``` F#
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member Method : 
-        [<NotNullAttribute>] expression : Expression<Action> -> MethodInfo 
+        expression : Expression<Action> -> MethodInfo 
 
 ```
 
@@ -45,4 +39,4 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/1wa35kh5" target="_blank
 
 
 #### Reference
-<a href="T_CodeJam_Reflection_InfoOf">InfoOf Class</a><br /><a href="N_CodeJam_Reflection">CodeJam.Reflection Namespace</a><br />
+<a href="T_CodeJam_Reflection_InfoOf">InfoOf Class</a><br /><a href="Overload_CodeJam_Reflection_InfoOf_Method">Method Overload</a><br /><a href="N_CodeJam_Reflection">CodeJam.Reflection Namespace</a><br />

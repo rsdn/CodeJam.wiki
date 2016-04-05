@@ -9,36 +9,30 @@ Trims *str* prefix if it equals to *prefix*.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static string TrimPrefix(
-	[NotNullAttribute] this string str,
-	[CanBeNullAttribute] string prefix,
-	[NotNullAttribute] IEqualityComparer<string> comparer
+	this string str,
+	string prefix,
+	IEqualityComparer<string> comparer
 )
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function TrimPrefix ( 
-	<NotNullAttribute> str As String,
-	<CanBeNullAttribute> prefix As String,
-	<NotNullAttribute> comparer As IEqualityComparer(Of String)
+	str As String,
+	prefix As String,
+	comparer As IEqualityComparer(Of String)
 ) As String
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member TrimPrefix : 
-        [<NotNullAttribute>] str : string * 
-        [<CanBeNullAttribute>] prefix : string * 
-        [<NotNullAttribute>] comparer : IEqualityComparer<string> -> string 
+        str : string * 
+        prefix : string * 
+        comparer : IEqualityComparer<string> -> string 
 
 ```
 

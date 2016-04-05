@@ -9,26 +9,23 @@ Creates . Used to be thrown from the default: switch clause
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
 public static InvalidOperationException UnexpectedValue<T>(
-	[CanBeNullAttribute] T value
+	T value
 )
 
 ```
 
 **VB**<br />
 ``` VB
-<NotNullAttribute>
 Public Shared Function UnexpectedValue(Of T) ( 
-	<CanBeNullAttribute> value As T
+	value As T
 ) As InvalidOperationException
 ```
 
 **F#**<br />
 ``` F#
-[<NotNullAttribute>]
 static member UnexpectedValue : 
-        [<CanBeNullAttribute>] value : 'T -> InvalidOperationException 
+        value : 'T -> InvalidOperationException 
 
 ```
 

@@ -9,13 +9,11 @@ Performs topological sort on *source*.
 
 **C#**<br />
 ``` C#
-[NotNullAttribute]
-[PureAttribute]
 public static List<T> TopoSort<T, TKey>(
-	[NotNullAttribute] this IEnumerable<T> source,
-	[NotNullAttribute][InstantHandleAttribute] Func<T, IEnumerable<T>> dependsOnGetter,
-	[NotNullAttribute][InstantHandleAttribute] Func<T, TKey> keySelector,
-	[NotNullAttribute] IEqualityComparer<TKey> keyComparer
+	this IEnumerable<T> source,
+	Func<T, IEnumerable<T>> dependsOnGetter,
+	Func<T, TKey> keySelector,
+	IEqualityComparer<TKey> keyComparer
 )
 
 ```
@@ -23,26 +21,22 @@ public static List<T> TopoSort<T, TKey>(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-<NotNullAttribute>
-<PureAttribute>
 Public Shared Function TopoSort(Of T, TKey) ( 
-	<NotNullAttribute> source As IEnumerable(Of T),
-	<NotNullAttribute><InstantHandleAttribute> dependsOnGetter As Func(Of T, IEnumerable(Of T)),
-	<NotNullAttribute><InstantHandleAttribute> keySelector As Func(Of T, TKey),
-	<NotNullAttribute> keyComparer As IEqualityComparer(Of TKey)
+	source As IEnumerable(Of T),
+	dependsOnGetter As Func(Of T, IEnumerable(Of T)),
+	keySelector As Func(Of T, TKey),
+	keyComparer As IEqualityComparer(Of TKey)
 ) As List(Of T)
 ```
 
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-[<NotNullAttribute>]
-[<PureAttribute>]
 static member TopoSort : 
-        [<NotNullAttribute>] source : IEnumerable<'T> * 
-        [<NotNullAttribute>][<InstantHandleAttribute>] dependsOnGetter : Func<'T, IEnumerable<'T>> * 
-        [<NotNullAttribute>][<InstantHandleAttribute>] keySelector : Func<'T, 'TKey> * 
-        [<NotNullAttribute>] keyComparer : IEqualityComparer<'TKey> -> List<'T> 
+        source : IEnumerable<'T> * 
+        dependsOnGetter : Func<'T, IEnumerable<'T>> * 
+        keySelector : Func<'T, 'TKey> * 
+        keyComparer : IEqualityComparer<'TKey> -> List<'T> 
 
 ```
 

@@ -9,31 +9,28 @@ Assertion for the argument value
 
 **C#**<br />
 ``` C#
-[AssertionMethodAttribute]
 public static void AssertArgument(
 	bool condition,
-	[NotNullAttribute][InvokerParameterNameAttribute] string argName,
-	[NotNullAttribute] string message
+	string argName,
+	string message
 )
 ```
 
 **VB**<br />
 ``` VB
-<AssertionMethodAttribute>
 Public Shared Sub AssertArgument ( 
 	condition As Boolean,
-	<NotNullAttribute><InvokerParameterNameAttribute> argName As String,
-	<NotNullAttribute> message As String
+	argName As String,
+	message As String
 )
 ```
 
 **F#**<br />
 ``` F#
-[<AssertionMethodAttribute>]
 static member AssertArgument : 
         condition : bool * 
-        [<NotNullAttribute>][<InvokerParameterNameAttribute>] argName : string * 
-        [<NotNullAttribute>] message : string -> unit 
+        argName : string * 
+        message : string -> unit 
 
 ```
 

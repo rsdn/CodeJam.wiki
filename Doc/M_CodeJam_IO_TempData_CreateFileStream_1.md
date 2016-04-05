@@ -10,8 +10,8 @@ Creates stream and returns disposable handler.
 **C#**<br />
 ``` C#
 public static FileStream CreateFileStream(
-	[NotNullAttribute] string dirPath,
-	[CanBeNullAttribute] string fileName = null,
+	string dirPath,
+	string fileName = null,
 	FileAccess fileAccess = FileAccess.ReadWrite
 )
 ```
@@ -19,8 +19,8 @@ public static FileStream CreateFileStream(
 **VB**<br />
 ``` VB
 Public Shared Function CreateFileStream ( 
-	<NotNullAttribute> dirPath As String,
-	<CanBeNullAttribute> Optional fileName As String = Nothing,
+	dirPath As String,
+	Optional fileName As String = Nothing,
 	Optional fileAccess As FileAccess = FileAccess.ReadWrite
 ) As FileStream
 ```
@@ -28,8 +28,8 @@ Public Shared Function CreateFileStream (
 **F#**<br />
 ``` F#
 static member CreateFileStream : 
-        [<NotNullAttribute>] dirPath : string * 
-        [<CanBeNullAttribute>] ?fileName : string * 
+        dirPath : string * 
+        ?fileName : string * 
         ?fileAccess : FileAccess 
 (* Defaults:
         let _fileName = defaultArg fileName null

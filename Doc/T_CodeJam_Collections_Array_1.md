@@ -12,14 +12,12 @@
 
 **C#**<br />
 ``` C#
-[PublicAPIAttribute]
 public static class Array<T>
 
 ```
 
 **VB**<br />
 ``` VB
-<PublicAPIAttribute>
 Public NotInheritable Class Array(Of T)
 ```
 
@@ -27,7 +25,6 @@ Public NotInheritable Class Array(Of T)
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
-[<PublicAPIAttribute>]
 type Array<'T> =  class end
 ```
 
