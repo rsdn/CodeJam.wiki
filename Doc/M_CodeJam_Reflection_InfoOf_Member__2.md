@@ -1,4 +1,4 @@
-# InfoOf.Member Method (Expression(Func(Object)))
+# InfoOf.Member(*T*, *TValue*) Method (Expression(Func(*T*, *TValue*)))
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Returns the <a href="http://msdn2.microsoft.com/en-us/library/8fek28hz" target="_blank">MemberInfo</a>.
@@ -9,28 +9,32 @@ Returns the <a href="http://msdn2.microsoft.com/en-us/library/8fek28hz" target="
 
 **C#**<br />
 ``` C#
-public static MemberInfo Member(
-	Expression<Func<Object>> expression
+public static MemberInfo Member<T, TValue>(
+	Expression<Func<T, TValue>> expression
 )
+
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Function Member ( 
-	expression As Expression(Of Func(Of Object))
+Public Shared Function Member(Of T, TValue) ( 
+	expression As Expression(Of Func(Of T, TValue))
 ) As MemberInfo
 ```
 
 **F#**<br />
 ``` F#
 static member Member : 
-        expression : Expression<Func<Object>> -> MemberInfo 
+        expression : Expression<Func<'T, 'TValue>> -> MemberInfo 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>expression</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb335710" target="_blank">System.Linq.Expressions.Expression</a>(<a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">Func</a>(<a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>))<br />The expression to analyze.</dd></dl>
+&nbsp;<dl><dt>expression</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb335710" target="_blank">System.Linq.Expressions.Expression</a>(<a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">Func</a>(*T*, *TValue*))<br />The expression to analyze.</dd></dl>
+
+#### Type Parameters
+&nbsp;<dl><dt>T</dt><dd /><dt>TValue</dt><dd /></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/8fek28hz" target="_blank">MemberInfo</a><br />The <a href="http://msdn2.microsoft.com/en-us/library/8fek28hz" target="_blank">MemberInfo</a> instance.

@@ -3,8 +3,9 @@
 
 
 ## Overload List
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_Field">Field(Expression(Func(Object)))</a></td><td>
-Returns the field.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_Field__1">Field(T)(Expression(Func(T, Object)))</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_Field__1">Field(TValue)(Expression(Func(TValue)))</a></td><td>
+Returns the field.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_Field__1_1">Field(T)(Expression(Func(T, Object)))</a></td><td>
+Returns the field.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_Field__2">Field(T, TValue)(Expression(Func(T, TValue)))</a></td><td>
 Returns the field.</td></tr></table>&nbsp;
 <a href="#infoof.field-method">Back to Top</a>
 

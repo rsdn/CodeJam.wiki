@@ -1,4 +1,4 @@
-# InfoOf.Field(*T*) Method (Expression(Func(*T*, Object)))
+# InfoOf.Field(*TValue*) Method (Expression(Func(*TValue*)))
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Returns the field.
@@ -9,32 +9,32 @@ Returns the field.
 
 **C#**<br />
 ``` C#
-public static FieldInfo Field<T>(
-	Expression<Func<T, Object>> expression
+public static FieldInfo Field<TValue>(
+	Expression<Func<TValue>> expression
 )
 
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Function Field(Of T) ( 
-	expression As Expression(Of Func(Of T, Object))
+Public Shared Function Field(Of TValue) ( 
+	expression As Expression(Of Func(Of TValue))
 ) As FieldInfo
 ```
 
 **F#**<br />
 ``` F#
 static member Field : 
-        expression : Expression<Func<'T, Object>> -> FieldInfo 
+        expression : Expression<Func<'TValue>> -> FieldInfo 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>expression</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb335710" target="_blank">System.Linq.Expressions.Expression</a>(<a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">Func</a>(*T*, <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>))<br />The expression to analyze.</dd></dl>
+&nbsp;<dl><dt>expression</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb335710" target="_blank">System.Linq.Expressions.Expression</a>(<a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">Func</a>(*TValue*))<br />The expression to analyze.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>TValue</dt><dd /></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/d8c2tewk" target="_blank">FieldInfo</a><br />The <a href="http://msdn2.microsoft.com/en-us/library/d8c2tewk" target="_blank">FieldInfo</a> instance.

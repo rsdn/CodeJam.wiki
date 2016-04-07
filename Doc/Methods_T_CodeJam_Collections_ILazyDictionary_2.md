@@ -142,6 +142,8 @@ Performs topological sort on *source*.
 Performs topological sort on *source*.
  (Defined by <a href="T_CodeJam_Collections_EnumerableExtensions">EnumerableExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_ToStrings__1">ToStrings(KeyValuePair(TKey, TValue))</a></td><td>
 Returns string representations of *source* items.
+ (Defined by <a href="T_CodeJam_Collections_EnumerableExtensions">EnumerableExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_Union__1">Union(KeyValuePair(TKey, TValue))</a></td><td>
+Produces the set union of two sequences by using the default equality comparer.
  (Defined by <a href="T_CodeJam_Collections_EnumerableExtensions">EnumerableExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_UnionBy__2">UnionBy(KeyValuePair(TKey, TValue), TKey)(IEnumerable(KeyValuePair(TKey, TValue)), Func(KeyValuePair(TKey, TValue), TKey))</a></td><td>Overloaded.  
 Produces the set union of two sequences by using the specified key to compare values.
  (Defined by <a href="T_CodeJam_Collections_EnumerableExtensions">EnumerableExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Collections_EnumerableExtensions_UnionBy__2_1">UnionBy(KeyValuePair(TKey, TValue), TKey)(IEnumerable(KeyValuePair(TKey, TValue)), Func(KeyValuePair(TKey, TValue), TKey), IEqualityComparer(TKey))</a></td><td>Overloaded.  

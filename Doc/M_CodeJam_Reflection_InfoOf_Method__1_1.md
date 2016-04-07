@@ -1,4 +1,4 @@
-# InfoOf.Method(*T*) Method (Expression(Func(*T*, Object)))
+# InfoOf.Method(*T*) Method (Expression(Func(*T*)))
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Returns the method.
@@ -10,7 +10,7 @@ Returns the method.
 **C#**<br />
 ``` C#
 public static MethodInfo Method<T>(
-	Expression<Func<T, Object>> expression
+	Expression<Func<T>> expression
 )
 
 ```
@@ -18,20 +18,20 @@ public static MethodInfo Method<T>(
 **VB**<br />
 ``` VB
 Public Shared Function Method(Of T) ( 
-	expression As Expression(Of Func(Of T, Object))
+	expression As Expression(Of Func(Of T))
 ) As MethodInfo
 ```
 
 **F#**<br />
 ``` F#
 static member Method : 
-        expression : Expression<Func<'T, Object>> -> MethodInfo 
+        expression : Expression<Func<'T>> -> MethodInfo 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>expression</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb335710" target="_blank">System.Linq.Expressions.Expression</a>(<a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">Func</a>(*T*, <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>))<br />The expression to analyze.</dd></dl>
+&nbsp;<dl><dt>expression</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb335710" target="_blank">System.Linq.Expressions.Expression</a>(<a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">Func</a>(*T*))<br />The expression to analyze.</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd /></dl>

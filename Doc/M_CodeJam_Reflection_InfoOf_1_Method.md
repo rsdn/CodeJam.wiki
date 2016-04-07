@@ -1,4 +1,4 @@
-# InfoOf(*T*).Method Method 
+# InfoOf(*T*).Method Method (Expression(Action(*T*)))
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Returns the method.
@@ -39,4 +39,4 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/1wa35kh5" target="_blank
 
 
 #### Reference
-<a href="T_CodeJam_Reflection_InfoOf_1">InfoOf(T) Class</a><br /><a href="N_CodeJam_Reflection">CodeJam.Reflection Namespace</a><br />
+<a href="T_CodeJam_Reflection_InfoOf_1">InfoOf(T) Class</a><br /><a href="Overload_CodeJam_Reflection_InfoOf_1_Method">Method Overload</a><br /><a href="N_CodeJam_Reflection">CodeJam.Reflection Namespace</a><br />

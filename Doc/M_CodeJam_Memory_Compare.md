@@ -3,7 +3,7 @@
 
 Determines whether the first count of bytes of the *p1* is equal to the *p2*.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Utilities">CodeJam.Utilities</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 
 ## Syntax
 
@@ -37,4 +37,4 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank
 
 
 #### Reference
-<a href="T_CodeJam_Utilities_Memory">Memory Class</a><br /><a href="N_CodeJam_Utilities">CodeJam.Utilities Namespace</a><br />
+<a href="T_CodeJam_Memory">Memory Class</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />
