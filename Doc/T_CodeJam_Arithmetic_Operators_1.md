@@ -34,6 +34,20 @@ type Operators<'T> =  class end
 The Operators(T) type exposes the following members.
 
 
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_BitwiseAnd">BitwiseAnd</a></td><td>
+BitwiseAnd operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_BitwiseOr">BitwiseOr</a></td><td>
+BitwiseOr operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Div">Div</a></td><td>
+Div operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_LeftShift">LeftShift</a></td><td>
+LeftShift operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Minus">Minus</a></td><td>
+Minus operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Modulo">Modulo</a></td><td>
+Modulo operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Mul">Mul</a></td><td>
+Mul operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Plus">Plus</a></td><td>
+Plus operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_RightShift">RightShift</a></td><td>
+RightShift operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Xor">Xor</a></td><td>
+Xor operator.</td></tr></table>&nbsp;
+<a href="#operators(*t*)-class">Back to Top</a>
+
 ## Fields
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_CodeJam_Arithmetic_Operators_1_AreEqual">AreEqual</a></td><td>
 Equality comparison callback</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_CodeJam_Arithmetic_Operators_1_AreNotEqual">AreNotEqual</a></td><td>

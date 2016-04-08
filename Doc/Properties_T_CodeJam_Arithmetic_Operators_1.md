@@ -1,0 +1,25 @@
+# Operators(*T*) Properties
+ _**\[This is preliminary documentation and is subject to change.\]**_
+
+The <a href="T_CodeJam_Arithmetic_Operators_1">Operators(T)</a> generic type exposes the following members.
+
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_BitwiseAnd">BitwiseAnd</a></td><td>
+BitwiseAnd operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_BitwiseOr">BitwiseOr</a></td><td>
+BitwiseOr operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Div">Div</a></td><td>
+Div operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_LeftShift">LeftShift</a></td><td>
+LeftShift operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Minus">Minus</a></td><td>
+Minus operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Modulo">Modulo</a></td><td>
+Modulo operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Mul">Mul</a></td><td>
+Mul operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Plus">Plus</a></td><td>
+Plus operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_RightShift">RightShift</a></td><td>
+RightShift operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Xor">Xor</a></td><td>
+Xor operator.</td></tr></table>&nbsp;
+<a href="#operators(*t*)-properties">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_Arithmetic_Operators_1">Operators(T) Class</a><br /><a href="N_CodeJam_Arithmetic">CodeJam.Arithmetic Namespace</a><br />
