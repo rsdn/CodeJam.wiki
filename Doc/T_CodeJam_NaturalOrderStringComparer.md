@@ -32,14 +32,6 @@ type NaturalOrderStringComparer =
 The NaturalOrderStringComparer type exposes the following members.
 
 
-## Properties
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_NaturalOrderStringComparer_Comparer">Comparer</a></td><td>
-Gets a NaturalOrderStringComparer object that performs a string comparison using a "natural order" algorithm.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_NaturalOrderStringComparer_Comparision">Comparision</a></td><td>
-Gets a <a href="http://msdn2.microsoft.com/en-us/library/tfakywbh" target="_blank">Comparison(T)</a> delegate that performs a string comparison using a "natural order" algorithm.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_NaturalOrderStringComparer_IgnoreCaseComparer">IgnoreCaseComparer</a></td><td>
-Gets a NaturalOrderStringComparer object that performs a case-insensitive string comparison using a "natural order" algorithm.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_NaturalOrderStringComparer_IgnoreCaseComparision">IgnoreCaseComparision</a></td><td>
-Gets a <a href="http://msdn2.microsoft.com/en-us/library/tfakywbh" target="_blank">Comparison(T)</a> delegate that performs a case-insensitive string comparison using a "natural order" algorithm.</td></tr></table>&nbsp;
-<a href="#naturalorderstringcomparer-class">Back to Top</a>
-
 ## Methods
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_NaturalOrderStringComparer_Compare">Compare(String, String)</a></td><td>
 Compares two objects and returns a value indicating whether one is less than, equal to, or greater than the other.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_NaturalOrderStringComparer_Compare_1">Compare(String, String, Boolean)</a></td><td>
@@ -56,6 +48,14 @@ Creates a shallow copy of the current <a href="http://msdn2.microsoft.com/en-us/
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2" target="_blank">ToString</a></td><td>
 Returns a string that represents the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr></table>&nbsp;
+<a href="#naturalorderstringcomparer-class">Back to Top</a>
+
+## Fields
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_CodeJam_NaturalOrderStringComparer_Comparer">Comparer</a></td><td>
+Gets a NaturalOrderStringComparer object that performs a string comparison using a "natural order" algorithm.</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_CodeJam_NaturalOrderStringComparer_Comparision">Comparision</a></td><td>
+Gets a <a href="http://msdn2.microsoft.com/en-us/library/tfakywbh" target="_blank">Comparison(T)</a> delegate that performs a string comparison using a "natural order" algorithm.</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_CodeJam_NaturalOrderStringComparer_IgnoreCaseComparer">IgnoreCaseComparer</a></td><td>
+Gets a NaturalOrderStringComparer object that performs a case-insensitive string comparison using a "natural order" algorithm.</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_CodeJam_NaturalOrderStringComparer_IgnoreCaseComparision">IgnoreCaseComparision</a></td><td>
+Gets a <a href="http://msdn2.microsoft.com/en-us/library/tfakywbh" target="_blank">Comparison(T)</a> delegate that performs a case-insensitive string comparison using a "natural order" algorithm.</td></tr></table>&nbsp;
 <a href="#naturalorderstringcomparer-class">Back to Top</a>
 
 ## See Also

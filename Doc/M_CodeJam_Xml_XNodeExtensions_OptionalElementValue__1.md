@@ -1,4 +1,4 @@
-# XNodeExtensions.OptionalElementValue(*T*) Method (XElement, XName, Func(XElement, *T*), *T*)
+# XNodeExtensions.OptionalElementValue(*T*) Method (XElement, XName, Func(String, *T*), *T*)
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Returns value of optional element.
@@ -12,7 +12,7 @@ Returns value of optional element.
 public static T OptionalElementValue<T>(
 	this XElement parent,
 	XName name,
-	Func<XElement, T> valueSelector,
+	Func<string, T> valueSelector,
 	T defaultValue
 )
 
@@ -24,7 +24,7 @@ public static T OptionalElementValue<T>(
 Public Shared Function OptionalElementValue(Of T) ( 
 	parent As XElement,
 	name As XName,
-	valueSelector As Func(Of XElement, T),
+	valueSelector As Func(Of String, T),
 	defaultValue As T
 ) As T
 ```
@@ -35,14 +35,14 @@ Public Shared Function OptionalElementValue(Of T) (
 static member OptionalElementValue : 
         parent : XElement * 
         name : XName * 
-        valueSelector : Func<XElement, 'T> * 
+        valueSelector : Func<string, 'T> * 
         defaultValue : 'T -> 'T 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>parent</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb340098" target="_blank">System.Xml.Linq.XElement</a><br />Parent element.</dd><dt>name</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb347810" target="_blank">System.Xml.Linq.XName</a><br />Element name.</dd><dt>valueSelector</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(<a href="http://msdn2.microsoft.com/en-us/library/bb340098" target="_blank">XElement</a>, *T*)<br />Function to select element value</dd><dt>defaultValue</dt><dd>Type: *T*<br />Default value.</dd></dl>
+&nbsp;<dl><dt>parent</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb340098" target="_blank">System.Xml.Linq.XElement</a><br />Parent element.</dd><dt>name</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb347810" target="_blank">System.Xml.Linq.XName</a><br />Element name.</dd><dt>valueSelector</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>, *T*)<br />Function to parse element value</dd><dt>defaultValue</dt><dd>Type: *T*<br />Default value.</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd /></dl>

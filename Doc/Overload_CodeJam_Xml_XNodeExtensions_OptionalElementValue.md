@@ -4,7 +4,8 @@
 
 ## Overload List
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Xml_XNodeExtensions_OptionalElementValue">OptionalElementValue(XElement, XName, String)</a></td><td>
-Returns string value of optional element.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Xml_XNodeExtensions_OptionalElementValue__1">OptionalElementValue(T)(XElement, XName, Func(XElement, T), T)</a></td><td>
+Returns string value of optional element.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Xml_XNodeExtensions_OptionalElementValue__1">OptionalElementValue(T)(XElement, XName, Func(String, T), T)</a></td><td>
+Returns value of optional element.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Xml_XNodeExtensions_OptionalElementValue__1_1">OptionalElementValue(T)(XElement, XName, Func(XElement, T), T)</a></td><td>
 Returns value of optional element.</td></tr></table>&nbsp;
 <a href="#xnodeextensions.optionalelementvalue-method">Back to Top</a>
 

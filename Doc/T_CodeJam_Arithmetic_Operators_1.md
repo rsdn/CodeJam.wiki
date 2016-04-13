@@ -42,9 +42,11 @@ Div operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public 
 LeftShift operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Minus">Minus</a></td><td>
 Minus operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Modulo">Modulo</a></td><td>
 Modulo operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Mul">Mul</a></td><td>
-Mul operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Plus">Plus</a></td><td>
+Mul operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_OnesComplement">OnesComplement</a></td><td>
+OnesComplement operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Plus">Plus</a></td><td>
 Plus operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_RightShift">RightShift</a></td><td>
-RightShift operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Xor">Xor</a></td><td>
+RightShift operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_UnaryMinus">UnaryMinus</a></td><td>
+UnaryMinus operator.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CodeJam_Arithmetic_Operators_1_Xor">Xor</a></td><td>
 Xor operator.</td></tr></table>&nbsp;
 <a href="#operators(*t*)-class">Back to Top</a>
 
