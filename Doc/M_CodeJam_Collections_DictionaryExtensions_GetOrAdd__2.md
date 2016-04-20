@@ -1,4 +1,4 @@
-# DictionaryExtensions.GetOrAdd(*TKey*, *TValue*) Method (IDictionary(*TKey*, *TValue*), *TKey*, Func(*TKey*, *TValue*))
+# DictionaryExtensions.GetOrAdd(*TKey*, *TValue*) Method (IDictionary(*TKey*, *TValue*), *TKey*)
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Adds a key/value pair to the <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">IDictionary(TKey, TValue)</a> if the key does not already exist.
@@ -11,19 +11,18 @@ Adds a key/value pair to the <a href="http://msdn2.microsoft.com/en-us/library/s
 ``` C#
 public static TValue GetOrAdd<TKey, TValue>(
 	this IDictionary<TKey, TValue> dictionary,
-	TKey key,
-	Func<TKey, TValue> valueFactory
+	TKey key
 )
+where TValue : new()
 
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-Public Shared Function GetOrAdd(Of TKey, TValue) ( 
+Public Shared Function GetOrAdd(Of TKey, TValue As New) ( 
 	dictionary As IDictionary(Of TKey, TValue),
-	key As TKey,
-	valueFactory As Func(Of TKey, TValue)
+	key As TKey
 ) As TValue
 ```
 
@@ -32,14 +31,13 @@ Public Shared Function GetOrAdd(Of TKey, TValue) (
 [<ExtensionAttribute>]
 static member GetOrAdd : 
         dictionary : IDictionary<'TKey, 'TValue> * 
-        key : 'TKey * 
-        valueFactory : Func<'TKey, 'TValue> -> 'TValue 
+        key : 'TKey -> 'TValue  when 'TValue : new()
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>dictionary</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">System.Collections.Generic.IDictionary</a>(*TKey*, *TValue*)<br /></dd><dt>key</dt><dd>Type: *TKey*<br />The key of the element to add.</dd><dt>valueFactory</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(*TKey*, *TValue*)<br />The function used to generate a value for the key</dd></dl>
+&nbsp;<dl><dt>dictionary</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">System.Collections.Generic.IDictionary</a>(*TKey*, *TValue*)<br /></dd><dt>key</dt><dd>Type: *TKey*<br />The key of the element to add.</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>TKey</dt><dd /><dt>TValue</dt><dd /></dl>

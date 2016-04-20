@@ -1,7 +1,7 @@
 # InterlockedOperations.Initialize(*T*) Method (*T*, *T*)
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-Initialize the value referenced by *target* in a thread-safe manner. The value is changed to *value* only if the current value is null.
+Initialize the value referenced by *target* in a thread-safe manner. The value is changed to *value* only if the current value is default(T).
 
 **Namespace:**&nbsp;<a href="N_CodeJam_Threading">CodeJam.Threading</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 
@@ -35,7 +35,7 @@ static member Initialize :
 
 
 #### Parameters
-&nbsp;<dl><dt>target</dt><dd>Type: *T*<br />Reference to the target location.</dd><dt>value</dt><dd>Type: *T*<br />The value to use if the target is currently null.</dd></dl>
+&nbsp;<dl><dt>target</dt><dd>Type: *T*<br />Reference to the target location.</dd><dt>value</dt><dd>Type: *T*<br />The value to use if the target is equal to default(T).</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd>Type of value.</dd></dl>

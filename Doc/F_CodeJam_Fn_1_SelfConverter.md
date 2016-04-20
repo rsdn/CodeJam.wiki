@@ -1,0 +1,33 @@
+# Fn(*T*).SelfConverter Field
+ _**\[This is preliminary documentation and is subject to change.\]**_
+
+The function that returns the same object which was passed as parameter.
+
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static readonly Converter<T, T> SelfConverter
+```
+
+**VB**<br />
+``` VB
+Public Shared ReadOnly SelfConverter As Converter(Of T, T)
+```
+
+**F#**<br />
+``` F#
+static val SelfConverter: Converter<'T, 'T>
+```
+
+
+#### Field Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/kt456a2y" target="_blank">Converter</a>(<a href="T_CodeJam_Fn_1">*T*</a>, <a href="T_CodeJam_Fn_1">*T*</a>)
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_Fn_1">Fn(T) Class</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

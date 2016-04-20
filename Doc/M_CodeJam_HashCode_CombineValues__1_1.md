@@ -10,7 +10,7 @@ Combines hash codes.
 **C#**<br />
 ``` C#
 public static int CombineValues<T>(
-	T[] values
+	params T[] values
 )
 
 ```
@@ -18,7 +18,7 @@ public static int CombineValues<T>(
 **VB**<br />
 ``` VB
 Public Shared Function CombineValues(Of T) ( 
-	values As T()
+	ParamArray values As T()
 ) As Integer
 ```
 

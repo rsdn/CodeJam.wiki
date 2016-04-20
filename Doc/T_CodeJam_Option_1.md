@@ -59,15 +59,15 @@ Creates a new object initialized to a specified value.</td></tr></table>&nbsp;
 <a href="#option(*t*)-structure">Back to Top</a>
 
 ## Extension Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_OptionExtensions_GetValueOrDefault__1">GetValueOrDefault(T)</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Option_GetValueOrDefault__1">GetValueOrDefault(T)</a></td><td>
 Returns value of *option*, or *defaultValue* if *option* hasn't it.
- (Defined by <a href="T_CodeJam_OptionExtensions">OptionExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_OptionExtensions_Map__2">Map(T, TResult)</a></td><td>
+ (Defined by <a href="T_CodeJam_Option">Option</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Option_Map__2">Map(T, TResult)</a></td><td>
 Converts *option* value to another option with *selectFunc*.
- (Defined by <a href="T_CodeJam_OptionExtensions">OptionExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_OptionExtensions_Match__1">Match(T)(Action(Option(T)), Action)</a></td><td>Overloaded.  
+ (Defined by <a href="T_CodeJam_Option">Option</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Option_Match__1">Match(T)(Action(Option(T)), Action)</a></td><td>Overloaded.  
 Calls *someAction* if *option* has value, and *noneAction* otherwise.
- (Defined by <a href="T_CodeJam_OptionExtensions">OptionExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_OptionExtensions_Match__2">Match(T, TResult)(Func(Option(T), TResult), Func(TResult))</a></td><td>Overloaded.  
+ (Defined by <a href="T_CodeJam_Option">Option</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Option_Match__2">Match(T, TResult)(Func(Option(T), TResult), Func(TResult))</a></td><td>Overloaded.  
 Calls *someFunc* if *option* has value, and *noneFunc* otherwise.
- (Defined by <a href="T_CodeJam_OptionExtensions">OptionExtensions</a>.)</td></tr></table>&nbsp;
+ (Defined by <a href="T_CodeJam_Option">Option</a>.)</td></tr></table>&nbsp;
 <a href="#option(*t*)-structure">Back to Top</a>
 
 ## See Also

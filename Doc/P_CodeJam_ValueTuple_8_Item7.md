@@ -1,0 +1,35 @@
+# ValueTuple(*T1*, *T2*, *T3*, *T4*, *T5*, *T6*, *T7*, *T8*).Item7 Property 
+ _**\[This is preliminary documentation and is subject to change.\]**_
+
+The value of the component 7 of the tuple.
+
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public T7 Item7 { get; }
+```
+
+**VB**<br />
+``` VB
+Public ReadOnly Property Item7 As T7
+	Get
+```
+
+**F#**<br />
+``` F#
+member Item7 : 'T7 with get
+
+```
+
+
+#### Property Value
+Type: <a href="T_CodeJam_ValueTuple_8">*T7*</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_ValueTuple_8">ValueTuple(T1, T2, T3, T4, T5, T6, T7, T8) Structure</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

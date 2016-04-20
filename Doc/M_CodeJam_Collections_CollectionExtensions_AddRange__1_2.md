@@ -11,7 +11,7 @@ Adds the elements to the end of the <a href="http://msdn2.microsoft.com/en-us/li
 ``` C#
 public static void AddRange<T>(
 	this ICollection<T> source,
-	T[] items
+	params T[] items
 )
 
 ```
@@ -21,7 +21,7 @@ public static void AddRange<T>(
 <ExtensionAttribute>
 Public Shared Sub AddRange(Of T) ( 
 	source As ICollection(Of T),
-	items As T()
+	ParamArray items As T()
 )
 ```
 

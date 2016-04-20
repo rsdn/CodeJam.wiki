@@ -1,4 +1,4 @@
-# CodeExceptions.ArgumentOutOfRange(*T*) Method (String, *T*, *T*, *T*)
+# CodeExceptions.ArgumentOutOfRange(*T*) Method (String, *T*, *T*)
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Creates 
@@ -12,8 +12,7 @@ Creates
 public static ArgumentOutOfRangeException ArgumentOutOfRange<T>(
 	string argumentName,
 	T value,
-	T fromValue,
-	T toValue
+	T fromValue
 )
 
 ```
@@ -23,8 +22,7 @@ public static ArgumentOutOfRangeException ArgumentOutOfRange<T>(
 Public Shared Function ArgumentOutOfRange(Of T) ( 
 	argumentName As String,
 	value As T,
-	fromValue As T,
-	toValue As T
+	fromValue As T
 ) As ArgumentOutOfRangeException
 ```
 
@@ -33,20 +31,19 @@ Public Shared Function ArgumentOutOfRange(Of T) (
 static member ArgumentOutOfRange : 
         argumentName : string * 
         value : 'T * 
-        fromValue : 'T * 
-        toValue : 'T -> ArgumentOutOfRangeException 
+        fromValue : 'T -> ArgumentOutOfRangeException 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>argumentName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="argumentName"/> documentation for "M:CodeJam.CodeExceptions.ArgumentOutOfRange``1(System.String,``0,``0,``0)"\]</dd><dt>value</dt><dd>Type: *T*<br />\[Missing <param name="value"/> documentation for "M:CodeJam.CodeExceptions.ArgumentOutOfRange``1(System.String,``0,``0,``0)"\]</dd><dt>fromValue</dt><dd>Type: *T*<br />\[Missing <param name="fromValue"/> documentation for "M:CodeJam.CodeExceptions.ArgumentOutOfRange``1(System.String,``0,``0,``0)"\]</dd><dt>toValue</dt><dd>Type: *T*<br />\[Missing <param name="toValue"/> documentation for "M:CodeJam.CodeExceptions.ArgumentOutOfRange``1(System.String,``0,``0,``0)"\]</dd></dl>
+&nbsp;<dl><dt>argumentName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="argumentName"/> documentation for "M:CodeJam.CodeExceptions.ArgumentOutOfRange``1(System.String,``0,``0)"\]</dd><dt>value</dt><dd>Type: *T*<br />\[Missing <param name="value"/> documentation for "M:CodeJam.CodeExceptions.ArgumentOutOfRange``1(System.String,``0,``0)"\]</dd><dt>fromValue</dt><dd>Type: *T*<br />\[Missing <param name="fromValue"/> documentation for "M:CodeJam.CodeExceptions.ArgumentOutOfRange``1(System.String,``0,``0)"\]</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd /></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/8xt94y6e" target="_blank">ArgumentOutOfRangeException</a><br />\[Missing <returns> documentation for "M:CodeJam.CodeExceptions.ArgumentOutOfRange``1(System.String,``0,``0,``0)"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/8xt94y6e" target="_blank">ArgumentOutOfRangeException</a><br />\[Missing <returns> documentation for "M:CodeJam.CodeExceptions.ArgumentOutOfRange``1(System.String,``0,``0)"\]
 
 ## See Also
 

@@ -1,4 +1,4 @@
-# Algorithms.UpperBound(*TElement*, *TValue*) Method (IList(*TElement*), *TValue*, Func(*TElement*, *TValue*, Int32))
+# Algorithms.UpperBound(*TElement*, *TValue*) Method (IList(*TElement*), *TValue*)
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Returns the minimum index i in the range [0, list.Count - 1] such that list[i] > value or list.Count if no such i exists
@@ -11,19 +11,18 @@ Returns the minimum index i in the range [0, list.Count - 1] such that list[i] >
 ``` C#
 public static int UpperBound<TElement, TValue>(
 	this IList<TElement> list,
-	TValue value,
-	Func<TElement, TValue, int> comparer
+	TValue value
 )
+where TElement : Object, IComparable<TValue>
 
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-Public Shared Function UpperBound(Of TElement, TValue) ( 
+Public Shared Function UpperBound(Of TElement As {Object, IComparable(Of TValue)}, TValue) ( 
 	list As IList(Of TElement),
-	value As TValue,
-	comparer As Func(Of TElement, TValue, Integer)
+	value As TValue
 ) As Integer
 ```
 
@@ -32,17 +31,19 @@ Public Shared Function UpperBound(Of TElement, TValue) (
 [<ExtensionAttribute>]
 static member UpperBound : 
         list : IList<'TElement> * 
-        value : 'TValue * 
-        comparer : Func<'TElement, 'TValue, int> -> int 
+        value : 'TValue -> int  when 'TElement : Object and IComparable<'TValue>
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>list</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(*TElement*)<br />The sorted list</dd><dt>value</dt><dd>Type: *TValue*<br />The value to compare</dd><dt>comparer</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534647" target="_blank">System.Func</a>(*TElement*, *TValue*, <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>)<br />The function with the Comparer<T>.Compare semantics</dd></dl>
+&nbsp;<dl><dt>list</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(*TElement*)<br />The sorted list</dd><dt>value</dt><dd>Type: *TValue*<br />The value to compare</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>TElement</dt><dd>The list element type</dd><dt>TValue</dt><dd>The type of the value</dd></dl>
+&nbsp;<dl><dt>TElement</dt><dd>The list element type 
+
+## Remarks
+Should implement IComparable<TValue></dd><dt>TValue</dt><dd>The type of the value</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />The upper bound for the value
