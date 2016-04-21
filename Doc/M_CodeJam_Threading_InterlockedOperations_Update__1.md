@@ -35,13 +35,13 @@ static member Update :
 
 
 #### Parameters
-&nbsp;<dl><dt>value</dt><dd>Type: *T*<br />\[Missing <param name="value"/> documentation for "M:CodeJam.Threading.InterlockedOperations.Update``1(``0@,System.Func{``0,``0})"\]</dd><dt>updateCallback</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(*T*, *T*)<br />\[Missing <param name="updateCallback"/> documentation for "M:CodeJam.Threading.InterlockedOperations.Update``1(``0@,System.Func{``0,``0})"\]</dd></dl>
+&nbsp;<dl><dt>value</dt><dd>Type: *T*<br />Value to change.</dd><dt>updateCallback</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(*T*, *T*)<br />Function to calculate new value.</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd /></dl>
 
 #### Return Value
-Type: *T*<br />\[Missing <returns> documentation for "M:CodeJam.Threading.InterlockedOperations.Update``1(``0@,System.Func{``0,``0})"\]
+Type: *T*<br />New value.
 
 ## Remarks
 Uses the same approach that used by c# compiler in event subscription methods

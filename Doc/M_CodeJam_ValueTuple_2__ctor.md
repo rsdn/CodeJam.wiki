@@ -32,7 +32,7 @@ new :
 
 
 #### Parameters
-&nbsp;<dl><dt>item1</dt><dd>Type: <a href="T_CodeJam_ValueTuple_2">*T1*</a><br />\[Missing <param name="item1"/> documentation for "M:CodeJam.ValueTuple`2.#ctor(`0,`1)"\]</dd><dt>item2</dt><dd>Type: <a href="T_CodeJam_ValueTuple_2">*T2*</a><br />\[Missing <param name="item2"/> documentation for "M:CodeJam.ValueTuple`2.#ctor(`0,`1)"\]</dd></dl>
+&nbsp;<dl><dt>item1</dt><dd>Type: <a href="T_CodeJam_ValueTuple_2">*T1*</a><br />Item 1 value.</dd><dt>item2</dt><dd>Type: <a href="T_CodeJam_ValueTuple_2">*T2*</a><br />Item 2 value.</dd></dl>
 
 ## See Also
 

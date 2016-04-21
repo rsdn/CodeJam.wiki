@@ -38,7 +38,7 @@ new :
 
 
 #### Parameters
-&nbsp;<dl><dt>item1</dt><dd>Type: <a href="T_CodeJam_ValueTuple_4">*T1*</a><br />\[Missing <param name="item1"/> documentation for "M:CodeJam.ValueTuple`4.#ctor(`0,`1,`2,`3)"\]</dd><dt>item2</dt><dd>Type: <a href="T_CodeJam_ValueTuple_4">*T2*</a><br />\[Missing <param name="item2"/> documentation for "M:CodeJam.ValueTuple`4.#ctor(`0,`1,`2,`3)"\]</dd><dt>item3</dt><dd>Type: <a href="T_CodeJam_ValueTuple_4">*T3*</a><br />\[Missing <param name="item3"/> documentation for "M:CodeJam.ValueTuple`4.#ctor(`0,`1,`2,`3)"\]</dd><dt>item4</dt><dd>Type: <a href="T_CodeJam_ValueTuple_4">*T4*</a><br />\[Missing <param name="item4"/> documentation for "M:CodeJam.ValueTuple`4.#ctor(`0,`1,`2,`3)"\]</dd></dl>
+&nbsp;<dl><dt>item1</dt><dd>Type: <a href="T_CodeJam_ValueTuple_4">*T1*</a><br />Item 1 value.</dd><dt>item2</dt><dd>Type: <a href="T_CodeJam_ValueTuple_4">*T2*</a><br />Item 2 value.</dd><dt>item3</dt><dd>Type: <a href="T_CodeJam_ValueTuple_4">*T3*</a><br />Item 3 value.</dd><dt>item4</dt><dd>Type: <a href="T_CodeJam_ValueTuple_4">*T4*</a><br />Item 4 value.</dd></dl>
 
 ## See Also
 

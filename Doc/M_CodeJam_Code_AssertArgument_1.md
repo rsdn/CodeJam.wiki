@@ -1,4 +1,4 @@
-# Code.AssertArgument Method (Boolean, String, String)
+# Code.AssertArgument Method (Boolean, String, String, Object[])
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Assertion for the argument value
@@ -12,7 +12,8 @@ Assertion for the argument value
 public static void AssertArgument(
 	bool condition,
 	string argName,
-	string message
+	string messageFormat,
+	params Object[] args
 )
 ```
 
@@ -21,7 +22,8 @@ public static void AssertArgument(
 Public Shared Sub AssertArgument ( 
 	condition As Boolean,
 	argName As String,
-	message As String
+	messageFormat As String,
+	ParamArray args As Object()
 )
 ```
 
@@ -30,13 +32,14 @@ Public Shared Sub AssertArgument (
 static member AssertArgument : 
         condition : bool * 
         argName : string * 
-        message : string -> unit 
+        messageFormat : string * 
+        args : Object[] -> unit 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>condition</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="condition"/> documentation for "M:CodeJam.Code.AssertArgument(System.Boolean,System.String,System.String)"\]</dd><dt>argName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="argName"/> documentation for "M:CodeJam.Code.AssertArgument(System.Boolean,System.String,System.String)"\]</dd><dt>message</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="message"/> documentation for "M:CodeJam.Code.AssertArgument(System.Boolean,System.String,System.String)"\]</dd></dl>
+&nbsp;<dl><dt>condition</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="condition"/> documentation for "M:CodeJam.Code.AssertArgument(System.Boolean,System.String,System.String,System.Object[])"\]</dd><dt>argName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="argName"/> documentation for "M:CodeJam.Code.AssertArgument(System.Boolean,System.String,System.String,System.Object[])"\]</dd><dt>messageFormat</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="messageFormat"/> documentation for "M:CodeJam.Code.AssertArgument(System.Boolean,System.String,System.String,System.Object[])"\]</dd><dt>args</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a>[]<br />\[Missing <param name="args"/> documentation for "M:CodeJam.Code.AssertArgument(System.Boolean,System.String,System.String,System.Object[])"\]</dd></dl>
 
 ## See Also
 
