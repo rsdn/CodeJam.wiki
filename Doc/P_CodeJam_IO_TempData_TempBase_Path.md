@@ -26,7 +26,7 @@ member Path : string with get
 
 
 #### Property Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>
+Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />The path.
 
 ## See Also
 

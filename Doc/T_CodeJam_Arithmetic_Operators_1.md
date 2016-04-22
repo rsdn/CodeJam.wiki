@@ -3,6 +3,8 @@
 
 Callbacks for common arithmetic actions. Look at OperatorsPerformanceTest to see why.
 
+Callbacks for common arithmetic actions. Look at OperatorsPerformanceTest to see why.
+
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;CodeJam.Arithmetic.Operators(T)<br />
@@ -30,7 +32,7 @@ type Operators<'T> =  class end
 
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>&nbsp;
+&nbsp;<dl><dt>T</dt><dd>The type of the operands.</dd></dl>&nbsp;
 The Operators(T) type exposes the following members.
 
 

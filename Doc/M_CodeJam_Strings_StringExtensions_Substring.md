@@ -38,7 +38,7 @@ static member Substring :
 
 
 #### Parameters
-&nbsp;<dl><dt>str</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br /></dd><dt>origin</dt><dd>Type: <a href="T_CodeJam_Strings_StringOrigin">CodeJam.Strings.StringOrigin</a><br />Specifies the beginning, or the end as a reference point for offset, using a value of type <a href="T_CodeJam_Strings_StringOrigin">StringOrigin</a>.</dd><dt>length</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The number of characters in the substring.</dd></dl>
+&nbsp;<dl><dt>str</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />String to retrieve substring from.</dd><dt>origin</dt><dd>Type: <a href="T_CodeJam_Strings_StringOrigin">CodeJam.Strings.StringOrigin</a><br />Specifies the beginning, or the end as a reference point for offset, using a value of type <a href="T_CodeJam_Strings_StringOrigin">StringOrigin</a>.</dd><dt>length</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The number of characters in the substring.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />A string that is equivalent to the substring of length *length* that begins at *origin* in *str*, or Empty if length of *str* or *length* is zero.

@@ -36,13 +36,13 @@ static member ObjectDisposed :
 
 
 #### Parameters
-&nbsp;<dl><dt>typeofDisposedObject</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">System.Type</a><br />\[Missing <param name="typeofDisposedObject"/> documentation for "M:CodeJam.CodeExceptions.ObjectDisposed(System.Type,System.String,System.Object[])"\]</dd><dt>messageFormat</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="messageFormat"/> documentation for "M:CodeJam.CodeExceptions.ObjectDisposed(System.Type,System.String,System.Object[])"\]</dd><dt>args</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a>[]<br />\[Missing <param name="args"/> documentation for "M:CodeJam.CodeExceptions.ObjectDisposed(System.Type,System.String,System.Object[])"\]</dd></dl>
+&nbsp;<dl><dt>typeofDisposedObject</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">System.Type</a><br />The typeof disposed object.</dd><dt>messageFormat</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The message format.</dd><dt>args</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a>[]<br />The arguments.</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/y31w16ca" target="_blank">ObjectDisposedException</a><br />\[Missing <returns> documentation for "M:CodeJam.CodeExceptions.ObjectDisposed(System.Type,System.String,System.Object[])"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/y31w16ca" target="_blank">ObjectDisposedException</a><br />Initialized instance of 
 
 ## See Also
 
 
 #### Reference
-<a href="T_CodeJam_CodeExceptions">CodeExceptions Class</a><br /><a href="Overload_CodeJam_CodeExceptions_ObjectDisposed">ObjectDisposed Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />
+<a href="T_CodeJam_CodeExceptions">CodeExceptions Class</a><br /><a href="Overload_CodeJam_CodeExceptions_ObjectDisposed">ObjectDisposed Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br /><a href="http://msdn2.microsoft.com/en-us/library/y31w16ca" target="_blank">System.ObjectDisposedException</a><br />

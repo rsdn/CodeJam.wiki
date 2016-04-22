@@ -26,7 +26,7 @@ static member Xor : Func<'T, 'T, 'T> with get
 
 
 #### Property Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534647" target="_blank">Func</a>(<a href="T_CodeJam_Arithmetic_Operators_1">*T*</a>, <a href="T_CodeJam_Arithmetic_Operators_1">*T*</a>, <a href="T_CodeJam_Arithmetic_Operators_1">*T*</a>)
+Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534647" target="_blank">Func</a>(<a href="T_CodeJam_Arithmetic_Operators_1">*T*</a>, <a href="T_CodeJam_Arithmetic_Operators_1">*T*</a>, <a href="T_CodeJam_Arithmetic_Operators_1">*T*</a>)<br />The Xor operator.
 
 ## See Also
 

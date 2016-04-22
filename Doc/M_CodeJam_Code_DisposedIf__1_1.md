@@ -38,10 +38,10 @@ static member DisposedIf :
 
 
 #### Parameters
-&nbsp;<dl><dt>disposed</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="disposed"/> documentation for "M:CodeJam.Code.DisposedIf``1(System.Boolean,``0,System.String)"\]</dd><dt>thisReference</dt><dd>Type: *TDisposable*<br />\[Missing <param name="thisReference"/> documentation for "M:CodeJam.Code.DisposedIf``1(System.Boolean,``0,System.String)"\]</dd><dt>message</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="message"/> documentation for "M:CodeJam.Code.DisposedIf``1(System.Boolean,``0,System.String)"\]</dd></dl>
+&nbsp;<dl><dt>disposed</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />Dispose condition.</dd><dt>thisReference</dt><dd>Type: *TDisposable*<br />The this reference.</dd><dt>message</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The message.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>TDisposable</dt><dd /></dl>
+&nbsp;<dl><dt>TDisposable</dt><dd>The type of the disposable.</dd></dl>
 
 ## See Also
 

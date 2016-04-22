@@ -35,10 +35,10 @@ static member NotNull :
 
 
 #### Parameters
-&nbsp;<dl><dt>arg</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">System.Nullable</a>(*T*)<br />\[Missing <param name="arg"/> documentation for "M:CodeJam.Code.NotNull``1(System.Nullable{``0},System.String)"\]</dd><dt>argName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="argName"/> documentation for "M:CodeJam.Code.NotNull``1(System.Nullable{``0},System.String)"\]</dd></dl>
+&nbsp;<dl><dt>arg</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">System.Nullable</a>(*T*)<br />The argument.</dd><dt>argName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Name of the argument.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>Type of the value. Auto-inferred in most cases</dd></dl>
 
 ## See Also
 

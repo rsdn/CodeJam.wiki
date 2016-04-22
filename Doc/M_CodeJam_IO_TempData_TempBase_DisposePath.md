@@ -33,7 +33,7 @@ abstract DisposePath :
 
 
 #### Parameters
-&nbsp;<dl><dt>path</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="path"/> documentation for "M:CodeJam.IO.TempData.TempBase.DisposePath(System.String,System.Boolean)"\]</dd><dt>disposing</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="disposing"/> documentation for "M:CodeJam.IO.TempData.TempBase.DisposePath(System.String,System.Boolean)"\]</dd></dl>
+&nbsp;<dl><dt>path</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The path.</dd><dt>disposing</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />`true` to release both managed and unmanaged resources; `false` to release only unmanaged resources.</dd></dl>
 
 ## See Also
 

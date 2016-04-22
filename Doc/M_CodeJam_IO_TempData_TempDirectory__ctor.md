@@ -1,7 +1,7 @@
 # TempData.TempDirectory Constructor 
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-Initialize instance.
+Initializes a new instance of the <a href="T_CodeJam_IO_TempData_TempDirectory">TempData.TempDirectory</a> class.
 
 **Namespace:**&nbsp;<a href="N_CodeJam_IO">CodeJam.IO</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 
@@ -29,7 +29,7 @@ new :
 
 
 #### Parameters
-&nbsp;<dl><dt>path</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="path"/> documentation for "M:CodeJam.IO.TempData.TempDirectory.#ctor(System.String)"\]</dd></dl>
+&nbsp;<dl><dt>path</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The path.</dd></dl>
 
 ## See Also
 

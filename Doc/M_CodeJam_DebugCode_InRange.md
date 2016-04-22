@@ -1,4 +1,4 @@
-# DebugCode.InRange Method (Int32, String, Int32)
+# DebugCode.InRange Method (Int32, String, Int32, Int32)
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Assertion for the argument in range
@@ -13,7 +13,8 @@ Assertion for the argument in range
 public static void InRange(
 	int value,
 	string argName,
-	int fromValue
+	int fromValue,
+	int toValue
 )
 ```
 
@@ -23,7 +24,8 @@ public static void InRange(
 Public Shared Sub InRange ( 
 	value As Integer,
 	argName As String,
-	fromValue As Integer
+	fromValue As Integer,
+	toValue As Integer
 )
 ```
 
@@ -33,13 +35,14 @@ Public Shared Sub InRange (
 static member InRange : 
         value : int * 
         argName : string * 
-        fromValue : int -> unit 
+        fromValue : int * 
+        toValue : int -> unit 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="value"/> documentation for "M:CodeJam.DebugCode.InRange(System.Int32,System.String,System.Int32)"\]</dd><dt>argName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="argName"/> documentation for "M:CodeJam.DebugCode.InRange(System.Int32,System.String,System.Int32)"\]</dd><dt>fromValue</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="fromValue"/> documentation for "M:CodeJam.DebugCode.InRange(System.Int32,System.String,System.Int32)"\]</dd></dl>
+&nbsp;<dl><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The value.</dd><dt>argName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Name of the argument.</dd><dt>fromValue</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />From value.</dd><dt>toValue</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />To value.</dd></dl>
 
 ## See Also
 

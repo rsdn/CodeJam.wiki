@@ -1,4 +1,4 @@
-# Code.InRange(*T*) Method (*T*, String, *T*)
+# Code.InRange(*T*) Method (*T*, String, *T*, *T*)
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Assertion for the argument in range
@@ -12,7 +12,8 @@ Assertion for the argument in range
 public static void InRange<T>(
 	T value,
 	string argName,
-	T fromValue
+	T fromValue,
+	T toValue
 )
 
 ```
@@ -22,7 +23,8 @@ public static void InRange<T>(
 Public Shared Sub InRange(Of T) ( 
 	value As T,
 	argName As String,
-	fromValue As T
+	fromValue As T,
+	toValue As T
 )
 ```
 
@@ -31,16 +33,17 @@ Public Shared Sub InRange(Of T) (
 static member InRange : 
         value : 'T * 
         argName : string * 
-        fromValue : 'T -> unit 
+        fromValue : 'T * 
+        toValue : 'T -> unit 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>value</dt><dd>Type: *T*<br />\[Missing <param name="value"/> documentation for "M:CodeJam.Code.InRange``1(``0,System.String,``0)"\]</dd><dt>argName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="argName"/> documentation for "M:CodeJam.Code.InRange``1(``0,System.String,``0)"\]</dd><dt>fromValue</dt><dd>Type: *T*<br />\[Missing <param name="fromValue"/> documentation for "M:CodeJam.Code.InRange``1(``0,System.String,``0)"\]</dd></dl>
+&nbsp;<dl><dt>value</dt><dd>Type: *T*<br />The value.</dd><dt>argName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Name of the argument.</dd><dt>fromValue</dt><dd>Type: *T*<br />From value.</dd><dt>toValue</dt><dd>Type: *T*<br />To value.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>Type of the value</dd></dl>
 
 ## See Also
 

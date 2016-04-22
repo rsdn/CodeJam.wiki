@@ -30,7 +30,7 @@ member Item : 'T with get
 
 
 #### Parameters
-&nbsp;<dl><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />Elmement's index</dd></dl>
+&nbsp;<dl><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />Element's index</dd></dl>
 
 #### Property Value
 Type: <a href="T_CodeJam_Collections_DisjointSets_1">*T*</a>

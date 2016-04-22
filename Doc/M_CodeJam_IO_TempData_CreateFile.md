@@ -25,7 +25,7 @@ static member CreateFile : unit -> TempData.TempFile
 
 
 #### Return Value
-Type: <a href="T_CodeJam_IO_TempData_TempFile">TempData.TempFile</a><br />\[Missing <returns> documentation for "M:CodeJam.IO.TempData.CreateFile"\]
+Type: <a href="T_CodeJam_IO_TempData_TempFile">TempData.TempFile</a><br />Temp file to be freed on dispose.
 
 ## See Also
 

@@ -29,7 +29,7 @@ new :
 
 
 #### Parameters
-&nbsp;<dl><dt>path</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="path"/> documentation for "M:CodeJam.IO.TempData.TempFile.#ctor(System.String)"\]</dd></dl>
+&nbsp;<dl><dt>path</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The path.</dd></dl>
 
 ## See Also
 

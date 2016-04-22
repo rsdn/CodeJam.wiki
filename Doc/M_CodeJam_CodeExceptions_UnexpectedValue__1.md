@@ -31,16 +31,16 @@ static member UnexpectedValue :
 
 
 #### Parameters
-&nbsp;<dl><dt>value</dt><dd>Type: *T*<br />\[Missing <param name="value"/> documentation for "M:CodeJam.CodeExceptions.UnexpectedValue``1(``0)"\]</dd></dl>
+&nbsp;<dl><dt>value</dt><dd>Type: *T*<br />The value.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>The type of the value. Auto-inferred.</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/2asft85a" target="_blank">InvalidOperationException</a><br />\[Missing <returns> documentation for "M:CodeJam.CodeExceptions.UnexpectedValue``1(``0)"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/2asft85a" target="_blank">InvalidOperationException</a><br />Initialized instance of 
 
 ## See Also
 
 
 #### Reference
-<a href="T_CodeJam_CodeExceptions">CodeExceptions Class</a><br /><a href="Overload_CodeJam_CodeExceptions_UnexpectedValue">UnexpectedValue Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br /><a href="http://msdn2.microsoft.com/en-us/library/2asft85a" target="_blank">System.InvalidOperationException</a><br />
+<a href="T_CodeJam_CodeExceptions">CodeExceptions Class</a><br /><a href="Overload_CodeJam_CodeExceptions_UnexpectedValue">UnexpectedValue Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br /><a href="http://msdn2.microsoft.com/en-us/library/2asft85a" target="_blank">System.InvalidOperationException</a><br /><a href="http://msdn2.microsoft.com/en-us/library/2asft85a" target="_blank">System.InvalidOperationException</a><br />

@@ -6,7 +6,7 @@ The <a href="T_CodeJam_Reflection_InfoOf">InfoOf</a> type exposes the following 
 
 ## Methods
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_Constructor__1">Constructor(T)</a></td><td>
-Returns the contsructor.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_Field__1">Field(TValue)(Expression(Func(TValue)))</a></td><td>
+Returns the constructor.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_Field__1">Field(TValue)(Expression(Func(TValue)))</a></td><td>
 Returns the field.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_Field__1_1">Field(T)(Expression(Func(T, Object)))</a></td><td>
 Returns the field.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_Field__2">Field(T, TValue)(Expression(Func(T, TValue)))</a></td><td>
 Returns the field.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Reflection_InfoOf_Member__1">Member(TValue)(Expression(Func(TValue)))</a></td><td>

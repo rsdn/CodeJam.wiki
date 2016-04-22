@@ -30,10 +30,10 @@ static member Merge :
 
 
 #### Parameters
-&nbsp;<dl><dt>disposables</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">System.IDisposable</a>[]<br />\[Missing <param name="disposables"/> documentation for "M:CodeJam.Disposable.Merge(System.IDisposable[])"\]</dd></dl>
+&nbsp;<dl><dt>disposables</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">System.IDisposable</a>[]<br />The disposables.</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a><br />\[Missing <returns> documentation for "M:CodeJam.Disposable.Merge(System.IDisposable[])"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a><br />Instance of <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a> that will dispose the specified disposables.
 
 ## See Also
 

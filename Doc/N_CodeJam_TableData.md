@@ -1,13 +1,14 @@
 # CodeJam.TableData Namespace
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-\[Missing <summary> documentation for "N:CodeJam.TableData"\]
+The CodeJam.TableData namespace contains types for working with CSV and fixed with text data formats.
 
 
 ## Classes
 &nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_TableData_CsvFormat">CsvFormat</a></td><td>
 CSV format support.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_TableData_FixedWidthFormat">FixedWidthFormat</a></td><td>
-Fixed width format support.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_TableData_TableDataParser">TableDataParser</a></td><td></td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_TableData_TableDataPrinter">TableDataPrinter</a></td><td>
+Fixed width format support.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_TableData_NamespaceDoc">NamespaceDoc</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_TableData_TableDataParser">TableDataParser</a></td><td>
+Contains methods for table data parsing.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_TableData_TableDataPrinter">TableDataPrinter</a></td><td>
 Prints table data.</td></tr></table>
 
 ## Structures

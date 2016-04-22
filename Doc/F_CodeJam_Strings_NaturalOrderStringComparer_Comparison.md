@@ -1,4 +1,4 @@
-# NaturalOrderStringComparer.Comparision Field
+# NaturalOrderStringComparer.Comparison Field
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Gets a <a href="http://msdn2.microsoft.com/en-us/library/tfakywbh" target="_blank">Comparison(T)</a> delegate that performs a string comparison using a "natural order" algorithm.
@@ -9,17 +9,17 @@ Gets a <a href="http://msdn2.microsoft.com/en-us/library/tfakywbh" target="_blan
 
 **C#**<br />
 ``` C#
-public static readonly Comparison<string> Comparision
+public static readonly Comparison<string> Comparison
 ```
 
 **VB**<br />
 ``` VB
-Public Shared ReadOnly Comparision As Comparison(Of String)
+Public Shared ReadOnly Comparison As Comparison(Of String)
 ```
 
 **F#**<br />
 ``` F#
-static val Comparision: Comparison<string>
+static val Comparison: Comparison<string>
 ```
 
 

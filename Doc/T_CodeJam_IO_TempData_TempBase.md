@@ -38,7 +38,7 @@ The TempData.TempBase type exposes the following members.
 
 ## Constructors
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_CodeJam_IO_TempData_TempBase__ctor">TempData.TempBase</a></td><td>
-Initialize instance.</td></tr></table>&nbsp;
+Initializes a new instance of the TempData.TempBase class.</td></tr></table>&nbsp;
 <a href="#tempdata.tempbase-class">Back to Top</a>
 
 ## Properties

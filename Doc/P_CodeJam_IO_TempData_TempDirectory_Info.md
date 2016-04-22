@@ -26,7 +26,7 @@ member Info : DirectoryInfo with get
 
 
 #### Property Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/8s2fzb02" target="_blank">DirectoryInfo</a>
+Type: <a href="http://msdn2.microsoft.com/en-us/library/8s2fzb02" target="_blank">DirectoryInfo</a><br />The DirectoryInfo object.
 
 ## See Also
 

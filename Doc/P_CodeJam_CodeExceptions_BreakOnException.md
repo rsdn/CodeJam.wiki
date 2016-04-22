@@ -1,7 +1,7 @@
 # CodeExceptions.BreakOnException Property 
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-If true, breaks execution on assertion failure. Enabled by default.
+If true, breaks execution if debugger is attached and assertion is failed. Enabled by default.
 
 **Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 
@@ -27,7 +27,7 @@ static member BreakOnException : bool with get, set
 
 
 #### Property Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a>
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`true` if the execution will break on exception creation, otherwise, `false`.
 
 ## See Also
 

@@ -36,10 +36,10 @@ static member DisposedIfNull :
 
 
 #### Parameters
-&nbsp;<dl><dt>resource</dt><dd>Type: *TResource*<br />\[Missing <param name="resource"/> documentation for "M:CodeJam.Code.DisposedIfNull``2(``0,``1)"\]</dd><dt>thisReference</dt><dd>Type: *TDisposable*<br />\[Missing <param name="thisReference"/> documentation for "M:CodeJam.Code.DisposedIfNull``2(``0,``1)"\]</dd></dl>
+&nbsp;<dl><dt>resource</dt><dd>Type: *TResource*<br />The resource. Should be not null if the object is not disposed.</dd><dt>thisReference</dt><dd>Type: *TDisposable*<br />The this reference.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>TResource</dt><dd /><dt>TDisposable</dt><dd /></dl>
+&nbsp;<dl><dt>TResource</dt><dd>The type of the resource.</dd><dt>TDisposable</dt><dd>The type of the disposable.</dd></dl>
 
 ## See Also
 

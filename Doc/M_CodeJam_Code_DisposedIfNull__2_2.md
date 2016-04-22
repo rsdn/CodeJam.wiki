@@ -42,10 +42,10 @@ static member DisposedIfNull :
 
 
 #### Parameters
-&nbsp;<dl><dt>resource</dt><dd>Type: *TResource*<br />\[Missing <param name="resource"/> documentation for "M:CodeJam.Code.DisposedIfNull``2(``0,``1,System.String,System.Object[])"\]</dd><dt>thisReference</dt><dd>Type: *TDisposable*<br />\[Missing <param name="thisReference"/> documentation for "M:CodeJam.Code.DisposedIfNull``2(``0,``1,System.String,System.Object[])"\]</dd><dt>messageFormat</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="messageFormat"/> documentation for "M:CodeJam.Code.DisposedIfNull``2(``0,``1,System.String,System.Object[])"\]</dd><dt>args</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a>[]<br />\[Missing <param name="args"/> documentation for "M:CodeJam.Code.DisposedIfNull``2(``0,``1,System.String,System.Object[])"\]</dd></dl>
+&nbsp;<dl><dt>resource</dt><dd>Type: *TResource*<br />The resource. Should be not null if the object is not disposed.</dd><dt>thisReference</dt><dd>Type: *TDisposable*<br />The this reference.</dd><dt>messageFormat</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The message format.</dd><dt>args</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a>[]<br />The arguments.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>TResource</dt><dd /><dt>TDisposable</dt><dd /></dl>
+&nbsp;<dl><dt>TResource</dt><dd>The type of the resource.</dd><dt>TDisposable</dt><dd>The type of the disposable.</dd></dl>
 
 ## See Also
 

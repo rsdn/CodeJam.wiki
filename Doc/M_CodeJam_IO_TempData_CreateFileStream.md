@@ -34,10 +34,10 @@ static member CreateFileStream :
 
 
 #### Parameters
-&nbsp;<dl><dt>fileAccess (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/4z36sx0f" target="_blank">System.IO.FileAccess</a><br />\[Missing <param name="fileAccess"/> documentation for "M:CodeJam.IO.TempData.CreateFileStream(System.IO.FileAccess)"\]</dd></dl>
+&nbsp;<dl><dt>fileAccess (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/4z36sx0f" target="_blank">System.IO.FileAccess</a><br />The file access.</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/y0bs3w9t" target="_blank">FileStream</a><br />\[Missing <returns> documentation for "M:CodeJam.IO.TempData.CreateFileStream(System.IO.FileAccess)"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/y0bs3w9t" target="_blank">FileStream</a><br />Temp stream to be freed on dispose.
 
 ## See Also
 

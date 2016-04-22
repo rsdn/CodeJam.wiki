@@ -30,7 +30,7 @@ member Dispose :
 
 
 #### Parameters
-&nbsp;<dl><dt>disposing</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />True to release both managed and unmanaged resources; false to release only unmanaged resources</dd></dl>
+&nbsp;<dl><dt>disposing</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />`true` to release both managed and unmanaged resources; `false` to release only unmanaged resources.</dd></dl>
 
 ## See Also
 

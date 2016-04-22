@@ -1,7 +1,7 @@
 # Disposable.EmptyDisposable Structure
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-<a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a> implementation with no action on <a href="M_CodeJam_Disposable_EmptyDisposable_Dispose">Dispose()</a>
+The <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a> implementation with no action on <a href="M_CodeJam_Disposable_EmptyDisposable_Dispose">Dispose()</a>
 
 **Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 

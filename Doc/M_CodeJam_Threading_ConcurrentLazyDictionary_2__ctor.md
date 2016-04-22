@@ -1,7 +1,7 @@
 # ConcurrentLazyDictionary(*TKey*, *TValue*) Constructor (Func(*TKey*, *TValue*))
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-Initiailze instance.
+Initialize instance.
 
 **Namespace:**&nbsp;<a href="N_CodeJam_Threading">CodeJam.Threading</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 

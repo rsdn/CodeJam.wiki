@@ -9,7 +9,7 @@ Creates <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_bla
 
 **C#**<br />
 ``` C#
-public static Disposable.AnonymousDisposable Create(
+public static IDisposable Create(
 	Action disposeAction
 )
 ```
@@ -18,22 +18,22 @@ public static Disposable.AnonymousDisposable Create(
 ``` VB
 Public Shared Function Create ( 
 	disposeAction As Action
-) As Disposable.AnonymousDisposable
+) As IDisposable
 ```
 
 **F#**<br />
 ``` F#
 static member Create : 
-        disposeAction : Action -> Disposable.AnonymousDisposable 
+        disposeAction : Action -> IDisposable 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>disposeAction</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534741" target="_blank">System.Action</a><br />\[Missing <param name="disposeAction"/> documentation for "M:CodeJam.Disposable.Create(System.Action)"\]</dd></dl>
+&nbsp;<dl><dt>disposeAction</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534741" target="_blank">System.Action</a><br />The dispose action.</dd></dl>
 
 #### Return Value
-Type: <a href="T_CodeJam_Disposable_AnonymousDisposable">Disposable.AnonymousDisposable</a><br />\[Missing <returns> documentation for "M:CodeJam.Disposable.Create(System.Action)"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a><br />Instance of <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a> that calls *disposeAction* on disposing.
 
 ## See Also
 

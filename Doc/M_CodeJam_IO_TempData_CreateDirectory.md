@@ -25,7 +25,7 @@ static member CreateDirectory : unit -> TempData.TempDirectory
 
 
 #### Return Value
-Type: <a href="T_CodeJam_IO_TempData_TempDirectory">TempData.TempDirectory</a><br />\[Missing <returns> documentation for "M:CodeJam.IO.TempData.CreateDirectory"\]
+Type: <a href="T_CodeJam_IO_TempData_TempDirectory">TempData.TempDirectory</a><br />Temp directory to be freed on dispose.
 
 ## See Also
 

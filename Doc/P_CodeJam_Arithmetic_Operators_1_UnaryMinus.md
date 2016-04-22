@@ -26,7 +26,7 @@ static member UnaryMinus : Func<'T, 'T> with get
 
 
 #### Property Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">Func</a>(<a href="T_CodeJam_Arithmetic_Operators_1">*T*</a>, <a href="T_CodeJam_Arithmetic_Operators_1">*T*</a>)
+Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">Func</a>(<a href="T_CodeJam_Arithmetic_Operators_1">*T*</a>, <a href="T_CodeJam_Arithmetic_Operators_1">*T*</a>)<br />The UnaryMinus operator.
 
 ## See Also
 

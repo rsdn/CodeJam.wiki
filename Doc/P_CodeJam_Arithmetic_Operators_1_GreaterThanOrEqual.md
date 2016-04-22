@@ -26,7 +26,7 @@ static member GreaterThanOrEqual : Func<'T, 'T, bool> with get
 
 
 #### Property Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534647" target="_blank">Func</a>(<a href="T_CodeJam_Arithmetic_Operators_1">*T*</a>, <a href="T_CodeJam_Arithmetic_Operators_1">*T*</a>, <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a>)
+Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534647" target="_blank">Func</a>(<a href="T_CodeJam_Arithmetic_Operators_1">*T*</a>, <a href="T_CodeJam_Arithmetic_Operators_1">*T*</a>, <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a>)<br />The GreaterThanOrEqual operator.
 
 ## See Also
 

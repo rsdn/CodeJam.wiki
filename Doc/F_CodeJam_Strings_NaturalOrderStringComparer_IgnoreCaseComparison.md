@@ -1,4 +1,4 @@
-# NaturalOrderStringComparer.IgnoreCaseComparision Field
+# NaturalOrderStringComparer.IgnoreCaseComparison Field
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Gets a <a href="http://msdn2.microsoft.com/en-us/library/tfakywbh" target="_blank">Comparison(T)</a> delegate that performs a case-insensitive string comparison using a "natural order" algorithm.
@@ -9,17 +9,17 @@ Gets a <a href="http://msdn2.microsoft.com/en-us/library/tfakywbh" target="_blan
 
 **C#**<br />
 ``` C#
-public static readonly Comparison<string> IgnoreCaseComparision
+public static readonly Comparison<string> IgnoreCaseComparison
 ```
 
 **VB**<br />
 ``` VB
-Public Shared ReadOnly IgnoreCaseComparision As Comparison(Of String)
+Public Shared ReadOnly IgnoreCaseComparison As Comparison(Of String)
 ```
 
 **F#**<br />
 ``` F#
-static val IgnoreCaseComparision: Comparison<string>
+static val IgnoreCaseComparison: Comparison<string>
 ```
 
 

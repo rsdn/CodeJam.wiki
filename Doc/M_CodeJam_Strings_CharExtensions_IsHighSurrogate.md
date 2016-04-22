@@ -1,4 +1,4 @@
-# CharExtensions.IsHightSurrogate Method 
+# CharExtensions.IsHighSurrogate Method 
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Infix form of <a href="http://msdn2.microsoft.com/en-us/library/xcwwfbb8" target="_blank">IsHighSurrogate(Char)</a>.
@@ -9,7 +9,7 @@ Infix form of <a href="http://msdn2.microsoft.com/en-us/library/xcwwfbb8" target
 
 **C#**<br />
 ``` C#
-public static bool IsHightSurrogate(
+public static bool IsHighSurrogate(
 	this char chr
 )
 ```
@@ -17,7 +17,7 @@ public static bool IsHightSurrogate(
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-Public Shared Function IsHightSurrogate ( 
+Public Shared Function IsHighSurrogate ( 
 	chr As Char
 ) As Boolean
 ```
@@ -25,17 +25,17 @@ Public Shared Function IsHightSurrogate (
 **F#**<br />
 ``` F#
 [<ExtensionAttribute>]
-static member IsHightSurrogate : 
+static member IsHighSurrogate : 
         chr : char -> bool 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>chr</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/k493b04s" target="_blank">System.Char</a><br />\[Missing <param name="chr"/> documentation for "M:CodeJam.Strings.CharExtensions.IsHightSurrogate(System.Char)"\]</dd></dl>
+&nbsp;<dl><dt>chr</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/k493b04s" target="_blank">System.Char</a><br />\[Missing <param name="chr"/> documentation for "M:CodeJam.Strings.CharExtensions.IsHighSurrogate(System.Char)"\]</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:CodeJam.Strings.CharExtensions.IsHightSurrogate(System.Char)"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:CodeJam.Strings.CharExtensions.IsHighSurrogate(System.Char)"\]
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/k493b04s" target="_blank">Char</a>. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.

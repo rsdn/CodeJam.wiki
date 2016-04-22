@@ -39,7 +39,7 @@ static member GetOrAdd :
 
 
 #### Parameters
-&nbsp;<dl><dt>dictionary</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">System.Collections.Generic.IDictionary</a>(*TKey*, *TValue*)<br /></dd><dt>key</dt><dd>Type: *TKey*<br />The key of the element to add.</dd><dt>value</dt><dd>Type: *TValue*<br />the value to be added, if the key does not already exist</dd></dl>
+&nbsp;<dl><dt>dictionary</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">System.Collections.Generic.IDictionary</a>(*TKey*, *TValue*)<br />The dictionary.</dd><dt>key</dt><dd>Type: *TKey*<br />The key of the element to add.</dd><dt>value</dt><dd>Type: *TValue*<br />the value to be added, if the key does not already exist</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>TKey</dt><dd /><dt>TValue</dt><dd /></dl>

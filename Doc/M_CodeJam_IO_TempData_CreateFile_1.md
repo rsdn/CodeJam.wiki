@@ -37,10 +37,10 @@ static member CreateFile :
 
 
 #### Parameters
-&nbsp;<dl><dt>dirPath</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="dirPath"/> documentation for "M:CodeJam.IO.TempData.CreateFile(System.String,System.String)"\]</dd><dt>fileName (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="fileName"/> documentation for "M:CodeJam.IO.TempData.CreateFile(System.String,System.String)"\]</dd></dl>
+&nbsp;<dl><dt>dirPath</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The dir path.</dd><dt>fileName (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Name of the temp file.</dd></dl>
 
 #### Return Value
-Type: <a href="T_CodeJam_IO_TempData_TempFile">TempData.TempFile</a><br />\[Missing <returns> documentation for "M:CodeJam.IO.TempData.CreateFile(System.String,System.String)"\]
+Type: <a href="T_CodeJam_IO_TempData_TempFile">TempData.TempFile</a><br />Temp file to be freed on dispose.
 
 ## Exceptions
 &nbsp;<table><tr><th>Exception</th><th>Condition</th></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/27426hcy" target="_blank">ArgumentNullException</a></td><td>*dirPath* is null.</td></tr></table>

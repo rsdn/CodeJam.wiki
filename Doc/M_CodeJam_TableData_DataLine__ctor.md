@@ -32,7 +32,7 @@ new :
 
 
 #### Parameters
-&nbsp;<dl><dt>lineNum</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="lineNum"/> documentation for "M:CodeJam.TableData.DataLine.#ctor(System.Int32,System.String[])"\]</dd><dt>values</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a>[]<br />\[Missing <param name="values"/> documentation for "M:CodeJam.TableData.DataLine.#ctor(System.Int32,System.String[])"\]</dd></dl>
+&nbsp;<dl><dt>lineNum</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The line number.</dd><dt>values</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a>[]<br />Line values.</dd></dl>
 
 ## See Also
 

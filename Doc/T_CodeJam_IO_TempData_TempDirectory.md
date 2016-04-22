@@ -35,7 +35,7 @@ The TempData.TempDirectory type exposes the following members.
 
 ## Constructors
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_IO_TempData_TempDirectory__ctor">TempData.TempDirectory</a></td><td>
-Initialize instance.</td></tr></table>&nbsp;
+Initializes a new instance of the TempData.TempDirectory class.</td></tr></table>&nbsp;
 <a href="#tempdata.tempdirectory-class">Back to Top</a>
 
 ## Properties

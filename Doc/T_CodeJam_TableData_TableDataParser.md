@@ -1,7 +1,7 @@
 # TableDataParser Class
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-\[Missing <summary> documentation for "T:CodeJam.TableData.TableDataParser"\]
+Contains methods for table data parsing.
 
 
 ## Inheritance Hierarchy
