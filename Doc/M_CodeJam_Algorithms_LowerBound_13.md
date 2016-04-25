@@ -1,7 +1,7 @@
 # Algorithms.LowerBound Method (IList(TimeSpan), TimeSpan, Int32)
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-Returns the minimum index i in the range [from, list.Count - 1] such that list[i] >= value or list.Count if no such i exists
+Returns the minimum index i in the range [startIndex, list.Count - 1] such that list[i] >= value or list.Count if no such i exists
 
 **Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 
@@ -12,7 +12,7 @@ Returns the minimum index i in the range [from, list.Count - 1] such that list[i
 public static int LowerBound(
 	this IList<TimeSpan> list,
 	TimeSpan value,
-	int from
+	int startIndex
 )
 ```
 
@@ -22,7 +22,7 @@ public static int LowerBound(
 Public Shared Function LowerBound ( 
 	list As IList(Of TimeSpan),
 	value As TimeSpan,
-	from As Integer
+	startIndex As Integer
 ) As Integer
 ```
 
@@ -32,13 +32,13 @@ Public Shared Function LowerBound (
 static member LowerBound : 
         list : IList<TimeSpan> * 
         value : TimeSpan * 
-        from : int -> int 
+        startIndex : int -> int 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>list</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(<a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">TimeSpan</a>)<br />The sorted list</dd><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">System.TimeSpan</a><br />The value to compare</dd><dt>from</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The minimum index</dd></dl>
+&nbsp;<dl><dt>list</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(<a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">TimeSpan</a>)<br />The sorted list</dd><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">System.TimeSpan</a><br />The value to compare</dd><dt>startIndex</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The minimum index</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />The lower bound for the value

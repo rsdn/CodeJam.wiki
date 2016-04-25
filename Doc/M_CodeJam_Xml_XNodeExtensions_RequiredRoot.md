@@ -32,13 +32,16 @@ static member RequiredRoot :
 
 
 #### Parameters
-&nbsp;<dl><dt>document</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb345449" target="_blank">System.Xml.Linq.XDocument</a><br />\[Missing <param name="document"/> documentation for "M:CodeJam.Xml.XNodeExtensions.RequiredRoot(System.Xml.Linq.XDocument)"\]</dd></dl>
+&nbsp;<dl><dt>document</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb345449" target="_blank">System.Xml.Linq.XDocument</a><br />The document.</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/bb340098" target="_blank">XElement</a><br />\[Missing <returns> documentation for "M:CodeJam.Xml.XNodeExtensions.RequiredRoot(System.Xml.Linq.XDocument)"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/bb340098" target="_blank">XElement</a><br />Document root
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/bb345449" target="_blank">XDocument</a>. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
+
+## Exceptions
+&nbsp;<table><tr><th>Exception</th><th>Condition</th></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/27426hcy" target="_blank">ArgumentNullException</a></td><td>*document* is null</td></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/k6s18s52" target="_blank">XmlException</a></td><td>Document has no root.</td></tr></table>
 
 ## See Also
 

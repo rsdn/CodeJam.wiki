@@ -12,7 +12,7 @@ Initializes a new instance of the <a href="T_CodeJam_Reflection_ParamInfo">Param
 public static ParamInfo Param(
 	string name,
 	Object value,
-	bool required = false
+	bool required = true
 )
 ```
 
@@ -21,7 +21,7 @@ public static ParamInfo Param(
 Public Shared Function Param ( 
 	name As String,
 	value As Object,
-	Optional required As Boolean = false
+	Optional required As Boolean = true
 ) As ParamInfo
 ```
 
@@ -32,7 +32,7 @@ static member Param :
         value : Object * 
         ?required : bool 
 (* Defaults:
-        let _required = defaultArg required false
+        let _required = defaultArg required true
 *)
 -> ParamInfo 
 
@@ -40,10 +40,10 @@ static member Param :
 
 
 #### Parameters
-&nbsp;<dl><dt>name</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="name"/> documentation for "M:CodeJam.Reflection.ParamInfo.Param(System.String,System.Object,System.Boolean)"\]</dd><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />\[Missing <param name="value"/> documentation for "M:CodeJam.Reflection.ParamInfo.Param(System.String,System.Object,System.Boolean)"\]</dd><dt>required (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="required"/> documentation for "M:CodeJam.Reflection.ParamInfo.Param(System.String,System.Object,System.Boolean)"\]</dd></dl>
+&nbsp;<dl><dt>name</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Name of the parameter.</dd><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />Value of the parameter.</dd><dt>required (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />`True` if parameter required.</dd></dl>
 
 #### Return Value
-Type: <a href="T_CodeJam_Reflection_ParamInfo">ParamInfo</a><br />\[Missing <returns> documentation for "M:CodeJam.Reflection.ParamInfo.Param(System.String,System.Object,System.Boolean)"\]
+Type: <a href="T_CodeJam_Reflection_ParamInfo">ParamInfo</a><br />Instance of <a href="T_CodeJam_Reflection_ParamInfo">ParamInfo</a>.
 
 ## See Also
 

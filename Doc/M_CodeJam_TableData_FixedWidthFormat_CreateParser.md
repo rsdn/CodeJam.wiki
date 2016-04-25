@@ -9,7 +9,7 @@ Creates fixed width format parser.
 
 **C#**<br />
 ``` C#
-public static TableDataParser.Parser CreateParser(
+public static Parser CreateParser(
 	int[] widths
 )
 ```
@@ -18,13 +18,13 @@ public static TableDataParser.Parser CreateParser(
 ``` VB
 Public Shared Function CreateParser ( 
 	widths As Integer()
-) As TableDataParser.Parser
+) As Parser
 ```
 
 **F#**<br />
 ``` F#
 static member CreateParser : 
-        widths : int[] -> TableDataParser.Parser 
+        widths : int[] -> Parser 
 
 ```
 
@@ -33,7 +33,7 @@ static member CreateParser :
 &nbsp;<dl><dt>widths</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a>[]<br />Array of column widths</dd></dl>
 
 #### Return Value
-Type: <a href="T_CodeJam_TableData_TableDataParser_Parser">TableDataParser.Parser</a><br />Parser to use with <a href="M_CodeJam_TableData_TableDataParser_Parse_1">Parse(TableDataParser.Parser, String)</a>
+Type: <a href="T_CodeJam_TableData_Parser">Parser</a><br />Parser to use with <a href="M_CodeJam_TableData_TableDataParser_Parse_1">Parse(Parser, String)</a>
 
 ## See Also
 

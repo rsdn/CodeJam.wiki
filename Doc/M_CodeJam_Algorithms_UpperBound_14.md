@@ -1,7 +1,7 @@
 # Algorithms.UpperBound Method (IList(TimeSpan), TimeSpan, Int32, Int32)
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-Returns the minimum index i in the range [from, to - 1] such that list[i] > value or "to" if no such i exists
+Returns the minimum index i in the range [startIndex, endIndex - 1] such that list[i] > value or endIndex if no such i exists
 
 **Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 
@@ -12,8 +12,8 @@ Returns the minimum index i in the range [from, to - 1] such that list[i] > valu
 public static int UpperBound(
 	this IList<TimeSpan> list,
 	TimeSpan value,
-	int from,
-	int to
+	int startIndex,
+	int endIndex
 )
 ```
 
@@ -23,8 +23,8 @@ public static int UpperBound(
 Public Shared Function UpperBound ( 
 	list As IList(Of TimeSpan),
 	value As TimeSpan,
-	from As Integer,
-	to As Integer
+	startIndex As Integer,
+	endIndex As Integer
 ) As Integer
 ```
 
@@ -34,14 +34,14 @@ Public Shared Function UpperBound (
 static member UpperBound : 
         list : IList<TimeSpan> * 
         value : TimeSpan * 
-        from : int * 
-        to : int -> int 
+        startIndex : int * 
+        endIndex : int -> int 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>list</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(<a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">TimeSpan</a>)<br />The sorted list</dd><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">System.TimeSpan</a><br />The value to compare</dd><dt>from</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The minimum index</dd><dt>to</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The upper bound for the index (not included)</dd></dl>
+&nbsp;<dl><dt>list</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(<a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">TimeSpan</a>)<br />The sorted list</dd><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">System.TimeSpan</a><br />The value to compare</dd><dt>startIndex</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The minimum index</dd><dt>endIndex</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The upper bound for the index (not included)</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />The upper bound for the value

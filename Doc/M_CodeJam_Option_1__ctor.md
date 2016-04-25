@@ -29,7 +29,7 @@ new :
 
 
 #### Parameters
-&nbsp;<dl><dt>value</dt><dd>Type: <a href="T_CodeJam_Option_1">*T*</a><br />\[Missing <param name="value"/> documentation for "M:CodeJam.Option`1.#ctor(`0)"\]</dd></dl>
+&nbsp;<dl><dt>value</dt><dd>Type: <a href="T_CodeJam_Option_1">*T*</a><br />The value.</dd></dl>
 
 ## See Also
 

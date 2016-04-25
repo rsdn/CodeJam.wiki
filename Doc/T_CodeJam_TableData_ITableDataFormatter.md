@@ -27,8 +27,7 @@ The ITableDataFormatter type exposes the following members.
 
 ## Methods
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_TableData_ITableDataFormatter_FormatLine">FormatLine</a></td><td>
-Prints line of table data.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_TableData_ITableDataFormatter_GetValueLength">GetValueLength</a></td><td>
-Returns length of formatted value.</td></tr></table>&nbsp;
+Prints line of table data.</td></tr></table>&nbsp;
 <a href="#itabledataformatter-interface">Back to Top</a>
 
 ## Extension Methods

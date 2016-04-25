@@ -1,7 +1,7 @@
 # Algorithms.PartitionPoint(*T*) Method (IList(*T*), Int32, Int32, Predicate(*T*))
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-Returns the index i in the range [from, to - 1] such that predicate(list[j]) = true for j < i and predicate(list[k]) = false for k >= i or "to" if no such i exists 
+Returns the index i in the range [startIndex, endIndex - 1] such that predicate(list[j]) = true for j < i and predicate(list[k]) = false for k >= i or endIndex if no such i exists 
 
 ## Remarks
 The list should be partitioned according to the predicate
@@ -14,8 +14,8 @@ The list should be partitioned according to the predicate
 ``` C#
 public static int PartitionPoint<T>(
 	this IList<T> list,
-	int from,
-	int to,
+	int startIndex,
+	int endIndex,
 	Predicate<T> predicate
 )
 
@@ -26,8 +26,8 @@ public static int PartitionPoint<T>(
 <ExtensionAttribute>
 Public Shared Function PartitionPoint(Of T) ( 
 	list As IList(Of T),
-	from As Integer,
-	to As Integer,
+	startIndex As Integer,
+	endIndex As Integer,
 	predicate As Predicate(Of T)
 ) As Integer
 ```
@@ -37,15 +37,15 @@ Public Shared Function PartitionPoint(Of T) (
 [<ExtensionAttribute>]
 static member PartitionPoint : 
         list : IList<'T> * 
-        from : int * 
-        to : int * 
+        startIndex : int * 
+        endIndex : int * 
         predicate : Predicate<'T> -> int 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>list</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(*T*)<br />The sorted list</dd><dt>from</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The minimum index</dd><dt>to</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The upper bound for the index (not included)</dd><dt>predicate</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bfcke1bz" target="_blank">System.Predicate</a>(*T*)<br />The predicate</dd></dl>
+&nbsp;<dl><dt>list</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(*T*)<br />The sorted list</dd><dt>startIndex</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The minimum index</dd><dt>endIndex</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The upper bound for the index (not included)</dd><dt>predicate</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bfcke1bz" target="_blank">System.Predicate</a>(*T*)<br />The predicate</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd>The list element type</dd></dl>

@@ -36,13 +36,13 @@ static member Concat :
 
 
 #### Parameters
-&nbsp;<dl><dt>source</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">System.Collections.Generic.IEnumerable</a>(*T*)<br />\[Missing <param name="source"/> documentation for "M:CodeJam.Collections.EnumerableExtensions.Concat``1(System.Collections.Generic.IEnumerable{``0},``0[])"\]</dd><dt>elements</dt><dd>Type: *T*[]<br />\[Missing <param name="elements"/> documentation for "M:CodeJam.Collections.EnumerableExtensions.Concat``1(System.Collections.Generic.IEnumerable{``0},``0[])"\]</dd></dl>
+&nbsp;<dl><dt>source</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">System.Collections.Generic.IEnumerable</a>(*T*)<br />The source enumerable.</dd><dt>elements</dt><dd>Type: *T*[]<br />Elements to concat.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>Type of element.</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a>(*T*)<br />\[Missing <returns> documentation for "M:CodeJam.Collections.EnumerableExtensions.Concat``1(System.Collections.Generic.IEnumerable{``0},``0[])"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a>(*T*)<br />Concatenated enumerable
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a>(*T*). When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.

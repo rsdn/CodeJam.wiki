@@ -31,8 +31,8 @@ type TableDataParser =  class end
 
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_TableData_TableDataParser_Parse">Parse(TableDataParser.Parser, TextReader)</a></td><td>
-Parses table data.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_TableData_TableDataParser_Parse_1">Parse(TableDataParser.Parser, String)</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_TableData_TableDataParser_Parse">Parse(Parser, TextReader)</a></td><td>
+Parses table data.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_TableData_TableDataParser_Parse_1">Parse(Parser, String)</a></td><td>
 Parses table data.</td></tr></table>&nbsp;
 <a href="#tabledataparser-class">Back to Top</a>
 

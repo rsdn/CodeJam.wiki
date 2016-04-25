@@ -1,7 +1,7 @@
 # Algorithms.LowerBound(*TElement*, *TValue*) Method (IList(*TElement*), *TValue*, Int32)
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-Returns the minimum index i in the range [from, list.Count - 1] such that list[i] >= value or list.Count if no such i exists
+Returns the minimum index i in the range [startIndex, list.Count - 1] such that list[i] >= value or list.Count if no such i exists
 
 **Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 
@@ -12,7 +12,7 @@ Returns the minimum index i in the range [from, list.Count - 1] such that list[i
 public static int LowerBound<TElement, TValue>(
 	this IList<TElement> list,
 	TValue value,
-	int from
+	int startIndex
 )
 where TElement : Object, IComparable<TValue>
 
@@ -24,7 +24,7 @@ where TElement : Object, IComparable<TValue>
 Public Shared Function LowerBound(Of TElement As {Object, IComparable(Of TValue)}, TValue) ( 
 	list As IList(Of TElement),
 	value As TValue,
-	from As Integer
+	startIndex As Integer
 ) As Integer
 ```
 
@@ -34,13 +34,13 @@ Public Shared Function LowerBound(Of TElement As {Object, IComparable(Of TValue)
 static member LowerBound : 
         list : IList<'TElement> * 
         value : 'TValue * 
-        from : int -> int  when 'TElement : Object and IComparable<'TValue>
+        startIndex : int -> int  when 'TElement : Object and IComparable<'TValue>
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>list</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(*TElement*)<br />The sorted list</dd><dt>value</dt><dd>Type: *TValue*<br />The value to compare</dd><dt>from</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The minimum index</dd></dl>
+&nbsp;<dl><dt>list</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(*TElement*)<br />The sorted list</dd><dt>value</dt><dd>Type: *TValue*<br />The value to compare</dd><dt>startIndex</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The minimum index</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>TElement</dt><dd>The list element type 

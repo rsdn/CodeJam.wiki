@@ -39,7 +39,7 @@ new :
 
 
 #### Parameters
-&nbsp;<dl><dt>name</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="name"/> documentation for "M:CodeJam.Reflection.ParamInfo.#ctor(System.String,System.Object,System.Boolean)"\]</dd><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />\[Missing <param name="value"/> documentation for "M:CodeJam.Reflection.ParamInfo.#ctor(System.String,System.Object,System.Boolean)"\]</dd><dt>required (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="required"/> documentation for "M:CodeJam.Reflection.ParamInfo.#ctor(System.String,System.Object,System.Boolean)"\]</dd></dl>
+&nbsp;<dl><dt>name</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Name of the parameter.</dd><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />Value of the parameter.</dd><dt>required (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />`True` if parameter required.</dd></dl>
 
 ## See Also
 

@@ -7,7 +7,7 @@ The CodeJam.TableData namespace contains types for working with CSV and fixed wi
 ## Classes
 &nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_TableData_CsvFormat">CsvFormat</a></td><td>
 CSV format support.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_TableData_FixedWidthFormat">FixedWidthFormat</a></td><td>
-Fixed width format support.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_TableData_NamespaceDoc">NamespaceDoc</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_TableData_TableDataParser">TableDataParser</a></td><td>
+Fixed width format support.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_TableData_TableDataParser">TableDataParser</a></td><td>
 Contains methods for table data parsing.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_TableData_TableDataPrinter">TableDataPrinter</a></td><td>
 Prints table data.</td></tr></table>
 
@@ -20,5 +20,5 @@ Line of data.</td></tr></table>
 Formatter interface.</td></tr></table>
 
 ## Delegates
-&nbsp;<table><tr><th></th><th>Delegate</th><th>Description</th></tr><tr><td>![Public delegate](media/pubdelegate.gif "Public delegate")</td><td><a href="T_CodeJam_TableData_TableDataParser_Parser">TableDataParser.Parser</a></td><td>
+&nbsp;<table><tr><th></th><th>Delegate</th><th>Description</th></tr><tr><td>![Public delegate](media/pubdelegate.gif "Public delegate")</td><td><a href="T_CodeJam_TableData_Parser">Parser</a></td><td>
 Reads single line from table data and parses it.</td></tr></table>&nbsp;

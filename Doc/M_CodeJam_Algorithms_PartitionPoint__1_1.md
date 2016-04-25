@@ -1,7 +1,7 @@
 # Algorithms.PartitionPoint(*T*) Method (IList(*T*), Int32, Predicate(*T*))
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-Returns the index i in the range [from, list.Count - 1] such that predicate(list[j]) = true for j < i and predicate(list[k]) = false for k >= i or list.Count if no such i exists 
+Returns the index i in the range [startIndex, list.Count - 1] such that predicate(list[j]) = true for j < i and predicate(list[k]) = false for k >= i or list.Count if no such i exists 
 
 ## Remarks
 The list should be partitioned according to the predicate
@@ -14,7 +14,7 @@ The list should be partitioned according to the predicate
 ``` C#
 public static int PartitionPoint<T>(
 	this IList<T> list,
-	int from,
+	int startIndex,
 	Predicate<T> predicate
 )
 
@@ -25,7 +25,7 @@ public static int PartitionPoint<T>(
 <ExtensionAttribute>
 Public Shared Function PartitionPoint(Of T) ( 
 	list As IList(Of T),
-	from As Integer,
+	startIndex As Integer,
 	predicate As Predicate(Of T)
 ) As Integer
 ```
@@ -35,14 +35,14 @@ Public Shared Function PartitionPoint(Of T) (
 [<ExtensionAttribute>]
 static member PartitionPoint : 
         list : IList<'T> * 
-        from : int * 
+        startIndex : int * 
         predicate : Predicate<'T> -> int 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>list</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(*T*)<br />The sorted list</dd><dt>from</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The minimum index</dd><dt>predicate</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bfcke1bz" target="_blank">System.Predicate</a>(*T*)<br />The predicate</dd></dl>
+&nbsp;<dl><dt>list</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(*T*)<br />The sorted list</dd><dt>startIndex</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The minimum index</dd><dt>predicate</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bfcke1bz" target="_blank">System.Predicate</a>(*T*)<br />The predicate</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd>The list element type</dd></dl>

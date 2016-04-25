@@ -19,7 +19,7 @@ The <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">
 Helper methods for <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">Func(TResult)</a> delegate.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Fn_1">Fn(T)</a></td><td>
 Helper methods for <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">Func(TResult)</a></td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_HashCode">HashCode</a></td><td>
 Hash code helper methods.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Memory">Memory</a></td><td>
-The utility class for working with arrays of primitive types.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_NamespaceDoc">NamespaceDoc</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Option">Option</a></td><td>
+The utility class for working with arrays of primitive types.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Option">Option</a></td><td>
 Methods to work with <a href="T_CodeJam_Option_1">Option(T)</a></td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_ValueTuple">ValueTuple</a></td><td>
 Provides static methods for creating tuple structs.</td></tr></table>
 

@@ -9,7 +9,7 @@ Creates RFC4180 compliant CSV parser.
 
 **C#**<br />
 ``` C#
-public static TableDataParser.Parser CreateParser(
+public static Parser CreateParser(
 	bool allowEscaping = true,
 	char columnSeparator = ','
 )
@@ -20,7 +20,7 @@ public static TableDataParser.Parser CreateParser(
 Public Shared Function CreateParser ( 
 	Optional allowEscaping As Boolean = true,
 	Optional columnSeparator As Char = ","C
-) As TableDataParser.Parser
+) As Parser
 ```
 
 **F#**<br />
@@ -32,7 +32,7 @@ static member CreateParser :
         let _allowEscaping = defaultArg allowEscaping true
         let _columnSeparator = defaultArg columnSeparator ','
 *)
--> TableDataParser.Parser 
+-> Parser 
 
 ```
 
@@ -41,7 +41,7 @@ static member CreateParser :
 &nbsp;<dl><dt>allowEscaping (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />If true, allows values escaping.</dd><dt>columnSeparator (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/k493b04s" target="_blank">System.Char</a><br />Char to use as column separator</dd></dl>
 
 #### Return Value
-Type: <a href="T_CodeJam_TableData_TableDataParser_Parser">TableDataParser.Parser</a><br />Parser to use with <a href="M_CodeJam_TableData_TableDataParser_Parse_1">Parse(TableDataParser.Parser, String)</a>
+Type: <a href="T_CodeJam_TableData_Parser">Parser</a><br />Parser to use with <a href="M_CodeJam_TableData_TableDataParser_Parse_1">Parse(Parser, String)</a>
 
 ## See Also
 

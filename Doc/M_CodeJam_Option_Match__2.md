@@ -39,13 +39,13 @@ static member Match :
 
 
 #### Parameters
-&nbsp;<dl><dt>option</dt><dd>Type: <a href="T_CodeJam_Option_1">CodeJam.Option</a>(*T*)<br />\[Missing <param name="option"/> documentation for "M:CodeJam.Option.Match``2(CodeJam.Option{``0},System.Func{CodeJam.Option{``0},``1},System.Func{``1})"\]</dd><dt>someFunc</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(<a href="T_CodeJam_Option_1">Option</a>(*T*), *TResult*)<br />\[Missing <param name="someFunc"/> documentation for "M:CodeJam.Option.Match``2(CodeJam.Option{``0},System.Func{CodeJam.Option{``0},``1},System.Func{``1})"\]</dd><dt>noneFunc</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">System.Func</a>(*TResult*)<br />\[Missing <param name="noneFunc"/> documentation for "M:CodeJam.Option.Match``2(CodeJam.Option{``0},System.Func{CodeJam.Option{``0},``1},System.Func{``1})"\]</dd></dl>
+&nbsp;<dl><dt>option</dt><dd>Type: <a href="T_CodeJam_Option_1">CodeJam.Option</a>(*T*)<br /><a href="T_CodeJam_Option_1">Option(T)</a> instance to match.</dd><dt>someFunc</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(<a href="T_CodeJam_Option_1">Option</a>(*T*), *TResult*)<br />Function if value exists.</dd><dt>noneFunc</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">System.Func</a>(*TResult*)<br />Function if no value.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /><dt>TResult</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>Type of value</dd><dt>TResult</dt><dd>Type of result</dd></dl>
 
 #### Return Value
-Type: *TResult*<br />\[Missing <returns> documentation for "M:CodeJam.Option.Match``2(CodeJam.Option{``0},System.Func{CodeJam.Option{``0},``1},System.Func{``1})"\]
+Type: *TResult*<br />Result of matched function
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="T_CodeJam_Option_1">Option</a>(*T*). When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.

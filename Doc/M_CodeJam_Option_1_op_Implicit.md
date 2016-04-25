@@ -28,10 +28,10 @@ Public Shared Widening Operator CType (
 
 
 #### Parameters
-&nbsp;<dl><dt>value</dt><dd>Type: <a href="T_CodeJam_Option_1">*T*</a><br />\[Missing <param name="value"/> documentation for "M:CodeJam.Option`1.op_Implicit(`0)~CodeJam.Option{`0}"\]</dd></dl>
+&nbsp;<dl><dt>value</dt><dd>Type: <a href="T_CodeJam_Option_1">*T*</a><br />Value to convert.</dd></dl>
 
 #### Return Value
-Type: <a href="T_CodeJam_Option_1">Option</a>(<a href="T_CodeJam_Option_1">*T*</a>)<br />\[Missing <returns> documentation for "M:CodeJam.Option`1.op_Implicit(`0)~CodeJam.Option{`0}"\]
+Type: <a href="T_CodeJam_Option_1">Option</a>(<a href="T_CodeJam_Option_1">*T*</a>)<br />Instance of <a href="T_CodeJam_Option_1">Option(T)</a>.
 
 ## See Also
 
