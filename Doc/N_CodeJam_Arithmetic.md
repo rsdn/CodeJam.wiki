@@ -1,7 +1,7 @@
 # CodeJam.Arithmetic Namespace
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-\[Missing <summary> documentation for "N:CodeJam.Arithmetic"\]
+The CodeJam.Arithmetic namespace contains classes that allow to use arithmetic operations with generic arguments.
 
 
 ## Classes

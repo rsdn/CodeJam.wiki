@@ -33,13 +33,13 @@ static member Any :
 
 
 #### Parameters
-&nbsp;<dl><dt>array</dt><dd>Type: *T*[]<br />\[Missing <param name="array"/> documentation for "M:CodeJam.Collections.ArrayExtensions.Any``1(``0[])"\]</dd></dl>
+&nbsp;<dl><dt>array</dt><dd>Type: *T*[]<br />Array to check.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>Type of array item.</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:CodeJam.Collections.ArrayExtensions.Any``1(``0[])"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`True`, if array is not empty.
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type . When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.

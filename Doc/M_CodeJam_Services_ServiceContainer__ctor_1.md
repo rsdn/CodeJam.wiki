@@ -36,7 +36,7 @@ new :
 
 
 #### Parameters
-&nbsp;<dl><dt>parentProvider</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/zbywf1tw" target="_blank">System.IServiceProvider</a><br />\[Missing <param name="parentProvider"/> documentation for "M:CodeJam.Services.ServiceContainer.#ctor(System.IServiceProvider,System.Boolean)"\]</dd><dt>publishSelf (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="publishSelf"/> documentation for "M:CodeJam.Services.ServiceContainer.#ctor(System.IServiceProvider,System.Boolean)"\]</dd></dl>
+&nbsp;<dl><dt>parentProvider</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/zbywf1tw" target="_blank">System.IServiceProvider</a><br />The parent provider.</dd><dt>publishSelf (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />if set to `true` container publish itself as <a href="T_CodeJam_Services_IServicePublisher">IServicePublisher</a> service.</dd></dl>
 
 ## See Also
 

@@ -1,7 +1,7 @@
 # CodeJam.Xml Namespace
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-\[Missing <summary> documentation for "N:CodeJam.Xml"\]
+The CodeJam.Xml namespace provides helpers for processing XML.
 
 
 ## Classes

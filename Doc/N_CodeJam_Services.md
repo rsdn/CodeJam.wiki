@@ -1,7 +1,7 @@
 # CodeJam.Services Namespace
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-\[Missing <summary> documentation for "N:CodeJam.Services"\]
+The CodeJam.Services namespace contains helper methods to work with <a href="http://msdn2.microsoft.com/en-us/library/zbywf1tw" target="_blank">IServiceProvider</a>. Namespace also provide some service locator and IoC patterns related functionality.
 
 
 ## Classes

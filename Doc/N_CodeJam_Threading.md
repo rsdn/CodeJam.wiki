@@ -1,7 +1,7 @@
 # CodeJam.Threading Namespace
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-\[Missing <summary> documentation for "N:CodeJam.Threading"\]
+The CodeJam.Threading namespace contains classes related to multithreaded code.
 
 
 ## Classes

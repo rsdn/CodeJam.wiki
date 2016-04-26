@@ -34,13 +34,13 @@ static member ToInvariantString :
 
 
 #### Parameters
-&nbsp;<dl><dt>s</dt><dd>Type: *T*<br />\[Missing <param name="s"/> documentation for "M:CodeJam.Strings.StringExtensions.ToInvariantString``1(``0)"\]</dd></dl>
+&nbsp;<dl><dt>s</dt><dd>Type: *T*<br />Object to convert.</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd /></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />\[Missing <returns> documentation for "M:CodeJam.Strings.StringExtensions.ToInvariantString``1(``0)"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />String representation of *s* according to rules of invariant culture.
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type . When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.

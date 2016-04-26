@@ -1,0 +1,60 @@
+# DictionaryExtensions.GetValueOrDefault(*TKey*, *TValue*, *TResult*) Method (IDictionary(*TKey*, *TValue*), *TKey*, Func(*TKey*, *TValue*, *TResult*), *TResult*)
+ _**\[This is preliminary documentation and is subject to change.\]**_
+
+Returns value associated with *key*, or *defaultValue* if key does not exists in *dictionary*
+
+**Namespace:**&nbsp;<a href="N_CodeJam_Collections">CodeJam.Collections</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static TResult GetValueOrDefault<TKey, TValue, TResult>(
+	this IDictionary<TKey, TValue> dictionary,
+	TKey key,
+	Func<TKey, TValue, TResult> resultSelector,
+	TResult defaultValue
+)
+
+```
+
+**VB**<br />
+``` VB
+<ExtensionAttribute>
+Public Shared Function GetValueOrDefault(Of TKey, TValue, TResult) ( 
+	dictionary As IDictionary(Of TKey, TValue),
+	key As TKey,
+	resultSelector As Func(Of TKey, TValue, TResult),
+	defaultValue As TResult
+) As TResult
+```
+
+**F#**<br />
+``` F#
+[<ExtensionAttribute>]
+static member GetValueOrDefault : 
+        dictionary : IDictionary<'TKey, 'TValue> * 
+        key : 'TKey * 
+        resultSelector : Func<'TKey, 'TValue, 'TResult> * 
+        defaultValue : 'TResult -> 'TResult 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>dictionary</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">System.Collections.Generic.IDictionary</a>(*TKey*, *TValue*)<br />The dictionary.</dd><dt>key</dt><dd>Type: *TKey*<br />The key.</dd><dt>resultSelector</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534647" target="_blank">System.Func</a>(*TKey*, *TValue*, *TResult*)<br />Function to select result.</dd><dt>defaultValue</dt><dd>Type: *TResult*<br />Default value.</dd></dl>
+
+#### Type Parameters
+&nbsp;<dl><dt>TKey</dt><dd>The type of the key.</dd><dt>TValue</dt><dd>The type of the value.</dd><dt>TResult</dt><dd>Result type.</dd></dl>
+
+#### Return Value
+Type: *TResult*<br />Value, associated with the *key*, or *defaultValue* if *key* does not exists in *dictionary*
+
+#### Usage Note
+In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">IDictionary</a>(*TKey*, *TValue*). When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_Collections_DictionaryExtensions">DictionaryExtensions Class</a><br /><a href="Overload_CodeJam_Collections_DictionaryExtensions_GetValueOrDefault">GetValueOrDefault Overload</a><br /><a href="N_CodeJam_Collections">CodeJam.Collections Namespace</a><br />

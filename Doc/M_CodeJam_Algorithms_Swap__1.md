@@ -34,10 +34,10 @@ static member Swap :
 
 
 #### Parameters
-&nbsp;<dl><dt>value1</dt><dd>Type: *T*<br />\[Missing <param name="value1"/> documentation for "M:CodeJam.Algorithms.Swap``1(``0@,``0@)"\]</dd><dt>value2</dt><dd>Type: *T*<br />\[Missing <param name="value2"/> documentation for "M:CodeJam.Algorithms.Swap``1(``0@,``0@)"\]</dd></dl>
+&nbsp;<dl><dt>value1</dt><dd>Type: *T*<br />First value to swap.</dd><dt>value2</dt><dd>Type: *T*<br />Second value to swap.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>Type of values</dd></dl>
 
 ## See Also
 

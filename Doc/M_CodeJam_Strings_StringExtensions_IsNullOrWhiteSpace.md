@@ -32,7 +32,7 @@ static member IsNullOrWhiteSpace :
 
 
 #### Parameters
-&nbsp;<dl><dt>str</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="str"/> documentation for "M:CodeJam.Strings.StringExtensions.IsNullOrWhiteSpace(System.String)"\]</dd></dl>
+&nbsp;<dl><dt>str</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The string.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`true` if *str* is null, empty or contains only whitespaces; otherwise `false`.

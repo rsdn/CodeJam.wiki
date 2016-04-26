@@ -1,7 +1,7 @@
 # CodeJam.IO Namespace
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-\[Missing <summary> documentation for "N:CodeJam.IO"\]
+The CodeJam.IO namespace contains I/O related functionality.
 
 
 ## Classes
