@@ -1,5 +1,5 @@
 # ArrayExtensions.ConvertAll(*TInput*, *TOutput*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Converts an array of one type to an array of another type.
 

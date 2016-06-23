@@ -1,5 +1,5 @@
 # LazyDictionary.Create(*TKey*, *TValue*) Method (Func(*TKey*, *TValue*), Boolean)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates implementation of <a href="T_CodeJam_Collections_ILazyDictionary_2">ILazyDictionary(TKey, TValue)</a>.
 

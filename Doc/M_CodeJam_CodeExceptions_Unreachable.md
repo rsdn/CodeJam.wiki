@@ -1,5 +1,5 @@
 # CodeExceptions.Unreachable Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Used to be thrown in places expected to be unreachable.
 

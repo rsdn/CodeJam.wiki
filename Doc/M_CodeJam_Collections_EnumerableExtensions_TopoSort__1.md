@@ -1,5 +1,5 @@
 # EnumerableExtensions.TopoSort(*T*) Method (ICollection(*T*), Func(*T*, IEnumerable(*T*)))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Performs topological sort on *source*.
 

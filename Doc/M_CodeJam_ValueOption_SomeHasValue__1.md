@@ -1,5 +1,5 @@
 # ValueOption.SomeHasValue(*T*) Method (Nullable(*T*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates instance of <a href="T_CodeJam_ValueOption">ValueOption</a> with specified value, if *value* has value.
 

@@ -1,5 +1,5 @@
 # NaturalOrderStringComparer Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 String comparisons using a "natural order" algorithm.
 

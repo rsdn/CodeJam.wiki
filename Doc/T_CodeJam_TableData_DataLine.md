@@ -1,5 +1,5 @@
 # DataLine Structure
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Line of data.
 

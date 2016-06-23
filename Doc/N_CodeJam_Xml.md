@@ -1,5 +1,5 @@
 # CodeJam.Xml Namespace
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The CodeJam.Xml namespace provides helpers for processing XML.
 

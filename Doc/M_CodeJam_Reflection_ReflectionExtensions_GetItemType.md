@@ -1,5 +1,5 @@
 # ReflectionExtensions.GetItemType Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets a value indicating whether the current <i>Type</i> encompasses or refers to another type; that is, whether the provided Type is an array, a pointer, or is passed by reference.
 

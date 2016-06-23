@@ -1,5 +1,5 @@
 # TempData.TempBase.Dispose Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Delete the temp file|directory
 

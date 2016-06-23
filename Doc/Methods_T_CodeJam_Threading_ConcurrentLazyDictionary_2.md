@@ -1,5 +1,5 @@
 # ConcurrentLazyDictionary(*TKey*, *TValue*) Methods
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_Threading_ConcurrentLazyDictionary_2">ConcurrentLazyDictionary(TKey, TValue)</a> generic type exposes the following members.
 

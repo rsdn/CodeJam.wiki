@@ -1,5 +1,5 @@
 # ReflectionExtensions.ToNullableUnderlying Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the underlying type argument of the specified nullable type.
 

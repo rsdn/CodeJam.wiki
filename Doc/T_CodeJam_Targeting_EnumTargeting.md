@@ -1,5 +1,5 @@
 # EnumTargeting Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Targeting methods for <a href="http://msdn2.microsoft.com/en-us/library/1zt1ybx4" target="_blank">Enum</a> class.
 

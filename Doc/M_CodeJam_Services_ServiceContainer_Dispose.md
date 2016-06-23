@@ -1,5 +1,5 @@
 # ServiceContainer.Dispose Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Calls <a href="http://msdn2.microsoft.com/en-us/library/es4s3w1d" target="_blank">Dispose()</a> methods in all created service instances, that implements <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a>.
 

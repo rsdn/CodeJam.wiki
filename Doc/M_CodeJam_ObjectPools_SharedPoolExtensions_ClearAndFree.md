@@ -1,5 +1,5 @@
 # SharedPoolExtensions.ClearAndFree Method (ObjectPool(StringBuilder), StringBuilder)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Clears and returns objects to the pool.
 

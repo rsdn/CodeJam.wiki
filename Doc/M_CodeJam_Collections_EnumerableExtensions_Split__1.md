@@ -1,5 +1,5 @@
 # EnumerableExtensions.Split(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Splits the input sequence into a sequence of chunks of the specified size.
 

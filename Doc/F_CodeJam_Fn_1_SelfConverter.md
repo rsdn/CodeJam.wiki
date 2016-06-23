@@ -1,5 +1,5 @@
 # Fn(*T*).SelfConverter Field
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The function that returns the same object which was passed as parameter.
 

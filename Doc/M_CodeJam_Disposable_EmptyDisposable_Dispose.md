@@ -1,5 +1,5 @@
 # Disposable.EmptyDisposable.Dispose Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
 

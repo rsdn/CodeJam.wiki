@@ -1,5 +1,5 @@
 # QueryableExtensions Methods
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_Collections_QueryableExtensions">QueryableExtensions</a> type exposes the following members.
 

@@ -1,5 +1,5 @@
 # StringExtensions.TrimPrefix Method (String, String)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Trims *str* prefix if it equals to *prefix*.
 

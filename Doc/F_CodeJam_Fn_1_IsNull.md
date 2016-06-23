@@ -1,5 +1,5 @@
 # Fn(*T*).IsNull Field
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The function that returns true if an object is null.
 

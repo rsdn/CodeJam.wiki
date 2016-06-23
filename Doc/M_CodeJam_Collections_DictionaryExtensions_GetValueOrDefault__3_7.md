@@ -1,5 +1,5 @@
 # DictionaryExtensions.GetValueOrDefault(*TKey*, *TValue*, *TResult*) Method (IDictionary(*TKey*, *TValue*), *TKey*, Func(*TKey*, *TValue*, *TResult*), Func(*TKey*, *TResult*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns value associated with *key*, or value returned by *defaultValueFactory* if key does not exists in *dictionary*
 

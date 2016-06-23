@@ -1,5 +1,5 @@
 # SharedPoolExtensions.GetPooledObject(*TItem*) Method (ObjectPool(Stack(*TItem*)))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets an <a href="T_CodeJam_ObjectPools_PooledObject_1">PooledObject(T)</a> from the specified pool that can be released automatically.
 

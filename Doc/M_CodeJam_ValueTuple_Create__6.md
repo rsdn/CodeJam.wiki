@@ -1,5 +1,5 @@
 # ValueTuple.Create(*T1*, *T2*, *T3*, *T4*, *T5*, *T6*) Method (*T1*, *T2*, *T3*, *T4*, *T5*, *T6*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates a new 6-tuple.
 

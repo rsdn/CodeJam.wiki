@@ -1,5 +1,5 @@
 # CodeJam.Arithmetic Namespace
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The CodeJam.Arithmetic namespace contains classes that allow to use arithmetic operations with generic arguments.
 

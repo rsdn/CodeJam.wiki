@@ -1,5 +1,5 @@
 # ValueTuple(*T1*, *T2*, *T3*).Equals Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Determines whether the specified object is equal to the current object.
 

@@ -1,5 +1,5 @@
 # ArrayExtensions.IndexOf(*T*) Method (*T*[], *T*, Int32, Int32)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Searches for the specified object and returns the index of the first occurrence within the range of elements in the <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> that starts at the specified index and contains the specified number of elements.
 

@@ -1,5 +1,5 @@
 # EnumHelper.Parse(*TEnum*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Parse the enum value.
 

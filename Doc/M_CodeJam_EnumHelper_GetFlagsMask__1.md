@@ -1,5 +1,5 @@
 # EnumHelper.GetFlagsMask(*TEnum*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns a combination of all flags declared in the enum.
 

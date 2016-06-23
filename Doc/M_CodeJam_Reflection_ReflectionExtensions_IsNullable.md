@@ -1,5 +1,5 @@
 # ReflectionExtensions.IsNullable Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets a value indicating whether the *type* is Nullable<> type.
 

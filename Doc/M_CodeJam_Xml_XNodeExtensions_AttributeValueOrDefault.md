@@ -1,5 +1,5 @@
 # XNodeExtensions.AttributeValueOrDefault Method (XElement, XName, String)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns string value of optional attribute.
 

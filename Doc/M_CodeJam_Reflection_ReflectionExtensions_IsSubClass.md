@@ -1,5 +1,5 @@
 # ReflectionExtensions.IsSubClass Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Determines whether the *type* derives from the specified *check*.
 

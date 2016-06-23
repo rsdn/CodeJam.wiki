@@ -1,5 +1,5 @@
 # Algorithms.EqualRange Method (IList(Double), Double)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the tuple of [i, j] where i is the smallest index in the range [0, list.Count - 1] such that list[i] >= value or list.Count if no such i exists j is the smallest index in the range [0, list.Count - 1] such that list[i] > value or list.Count if no such j exists
 

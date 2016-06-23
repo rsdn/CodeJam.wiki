@@ -1,5 +1,5 @@
 # ConvertTo(*TTo*) Methods
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_Mapping_ConvertTo_1">ConvertTo(TTo)</a> generic type exposes the following members.
 

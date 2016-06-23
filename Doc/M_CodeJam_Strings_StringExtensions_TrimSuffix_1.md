@@ -1,5 +1,5 @@
 # StringExtensions.TrimSuffix Method (String, String, IEqualityComparer(String))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Trims *str* suffix if it equals to *suffix*.
 

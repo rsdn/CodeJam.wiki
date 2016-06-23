@@ -1,5 +1,5 @@
 # ValueOption(*T*).Equality Operator 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Equality operator.
 

@@ -1,5 +1,5 @@
 # IValueTuple.Item Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns value by it index.
 

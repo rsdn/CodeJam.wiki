@@ -1,5 +1,5 @@
 # ValueTuple(*T1*, *T2*, *T3*, *T4*, *T5*, *T6*, *T7*) Structure
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Represents a 7-tuple.
 

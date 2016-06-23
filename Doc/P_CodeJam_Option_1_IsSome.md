@@ -1,5 +1,5 @@
 # Option(*T*).IsSome Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets a value indicating whether the current object has a value.
 

@@ -1,5 +1,5 @@
 # ILazyDictionary(*TKey*, *TValue*) Methods
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_Collections_ILazyDictionary_2">ILazyDictionary(TKey, TValue)</a> generic type exposes the following members.
 

@@ -1,5 +1,5 @@
 # MapperBuilder(*TFrom*, *TTo*) Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Builds a mapper that maps an object of <i>TFrom</i> type to an object of <i>TTo</i> type.
 

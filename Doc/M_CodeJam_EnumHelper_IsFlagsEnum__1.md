@@ -1,5 +1,5 @@
 # EnumHelper.IsFlagsEnum(*TEnum*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Determines whether the enum has flags modifier.
 

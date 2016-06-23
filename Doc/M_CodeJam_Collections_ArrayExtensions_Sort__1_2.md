@@ -1,5 +1,5 @@
 # ArrayExtensions.Sort(*T*) Method (*T*[], Comparison(*T*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Sorts the elements in an <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> using the specified <a href="http://msdn2.microsoft.com/en-us/library/tfakywbh" target="_blank">Comparison(T)</a>.
 

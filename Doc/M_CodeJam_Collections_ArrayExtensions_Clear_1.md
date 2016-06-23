@@ -1,5 +1,5 @@
 # ArrayExtensions.Clear Method (Array, Int32, Int32)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Sets a range of elements in the <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> to zero, to false, or to null, depending on the element type.
 

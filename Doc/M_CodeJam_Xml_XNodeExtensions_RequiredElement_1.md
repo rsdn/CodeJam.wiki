@@ -1,5 +1,5 @@
 # XNodeExtensions.RequiredElement Method (XElement, XName[])
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns child element with one of names in *names*, or throws an exception if element does not exists.
 

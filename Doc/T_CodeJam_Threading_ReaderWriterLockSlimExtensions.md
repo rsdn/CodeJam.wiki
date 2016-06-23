@@ -1,5 +1,5 @@
 # ReaderWriterLockSlimExtensions Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Represents the extension methods for <a href="http://msdn2.microsoft.com/en-us/library/bb300132" target="_blank">ReaderWriterLockSlim</a>.
 

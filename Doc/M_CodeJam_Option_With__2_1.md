@@ -1,5 +1,5 @@
 # Option.With(*T*, *TResult*) Method (Option(*T*), Func(*T*, *TResult*), Func(*TResult*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Converts *option* value to another option with *selectFunc*.
 

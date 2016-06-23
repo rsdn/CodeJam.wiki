@@ -1,5 +1,5 @@
 # MapperBuilder(*TFrom*, *TTo*).Mapping Method (Type, String, String)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Defines member name mapping for source and destination types.
 

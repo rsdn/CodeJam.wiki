@@ -1,5 +1,5 @@
 # InfoOf.Property(*TValue*) Method (Expression(Func(*TValue*)))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the property.
 

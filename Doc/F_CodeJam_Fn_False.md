@@ -1,5 +1,5 @@
 # Fn.False Field
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the function that always returns false.
 

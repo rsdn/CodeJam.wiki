@@ -1,5 +1,5 @@
 # ValueTuple Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Provides static methods for creating tuple structs.
 

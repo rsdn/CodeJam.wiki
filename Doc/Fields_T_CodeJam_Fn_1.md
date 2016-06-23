@@ -1,5 +1,5 @@
 # Fn(*T*) Fields
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_Fn_1">Fn(T)</a> generic type exposes the following members.
 

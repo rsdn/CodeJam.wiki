@@ -1,5 +1,5 @@
 # CharExtensions.ToLower Method (Char, CultureInfo)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Converts the value of a Unicode character to its lowercase equivalent.
 

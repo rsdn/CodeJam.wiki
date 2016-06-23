@@ -1,5 +1,5 @@
 # OperatorsFactory.IsFlagMatchOperator(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Emits code for (flag == 0) || ((value & flag) != 0) check.
 

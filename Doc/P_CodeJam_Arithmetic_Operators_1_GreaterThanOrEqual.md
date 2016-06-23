@@ -1,5 +1,5 @@
 # Operators(*T*).GreaterThanOrEqual Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 GreaterThanOrEqual operator.
 

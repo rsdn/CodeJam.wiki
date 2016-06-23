@@ -1,5 +1,5 @@
 # Option(*T*).None Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Represents an Option without value.
 

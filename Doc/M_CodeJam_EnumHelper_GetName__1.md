@@ -1,5 +1,5 @@
 # EnumHelper.GetName(*TEnum*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the name of the enum value.
 

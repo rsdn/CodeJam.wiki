@@ -1,5 +1,5 @@
 # ArrayExtensions.ForEach(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Performs the specified action on each element of the specified array.
 

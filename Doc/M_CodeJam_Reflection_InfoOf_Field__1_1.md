@@ -1,5 +1,5 @@
 # InfoOf.Field(*T*) Method (Expression(Func(*T*, Object)))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the field.
 

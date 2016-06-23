@@ -1,5 +1,5 @@
 # ConvertTo(*TTo*) Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 A helper class to convert a value of <i>TTo</i> type.
 

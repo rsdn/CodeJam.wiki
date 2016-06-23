@@ -1,5 +1,5 @@
 # SharedPoolExtensions.ClearAndFree(*T*) Method (ObjectPool(Stack(*T*)), Stack(*T*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Clears and returns objects to the pool.
 

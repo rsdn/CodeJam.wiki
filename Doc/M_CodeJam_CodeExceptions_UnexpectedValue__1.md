@@ -1,5 +1,5 @@
 # CodeExceptions.UnexpectedValue(*T*) Method (*T*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates . Used to be thrown from the default: switch clause
 

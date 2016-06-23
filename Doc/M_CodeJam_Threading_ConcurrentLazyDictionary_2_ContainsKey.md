@@ -1,5 +1,5 @@
 # ConcurrentLazyDictionary(*TKey*, *TValue*).ContainsKey Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Determines whether the read-only dictionary contains an element that has the specified key.
 

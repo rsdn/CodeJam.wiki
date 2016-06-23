@@ -1,5 +1,5 @@
 # EnumHelper.IsFlagNotSet(*TEnum*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Determines whether the specified flag is not set.
 

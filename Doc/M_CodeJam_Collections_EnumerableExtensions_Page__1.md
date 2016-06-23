@@ -1,5 +1,5 @@
 # EnumerableExtensions.Page(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Extracts *pageSize* elements from a sequence at a particular one-based page number.
 

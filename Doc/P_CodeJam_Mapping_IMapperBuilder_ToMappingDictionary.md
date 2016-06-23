@@ -1,5 +1,5 @@
 # IMapperBuilder.ToMappingDictionary Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Defines member name mapping for destination types.
 

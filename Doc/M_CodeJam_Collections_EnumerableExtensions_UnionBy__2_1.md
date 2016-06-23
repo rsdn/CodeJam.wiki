@@ -1,5 +1,5 @@
 # EnumerableExtensions.UnionBy(*TSource*, *TKey*) Method (IEnumerable(*TSource*), IEnumerable(*TSource*), Func(*TSource*, *TKey*), IEqualityComparer(*TKey*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Produces the set union of two sequences by using the specified key and <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">IEqualityComparer(T)</a> to compare values.
 

@@ -1,5 +1,5 @@
 # TableDataParser Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Contains methods for table data parsing.
 

@@ -1,5 +1,5 @@
 # KeyEqualityComparer(*T*, *TKey*).Comparer Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the equality comparer to use to compare the keys.
 

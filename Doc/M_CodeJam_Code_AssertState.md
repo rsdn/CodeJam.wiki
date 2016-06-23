@@ -1,5 +1,5 @@
 # Code.AssertState Method (Boolean, String)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 State assertion
 

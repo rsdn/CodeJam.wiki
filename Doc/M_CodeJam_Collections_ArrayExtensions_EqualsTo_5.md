@@ -1,5 +1,5 @@
 # ArrayExtensions.EqualsTo Method (Int16[], Int16[])
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns true, if length and content of *a* equals *b*.
 

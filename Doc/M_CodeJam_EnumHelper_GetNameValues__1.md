@@ -1,5 +1,5 @@
 # EnumHelper.GetNameValues(*TEnum*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns a dictionary containing the enum names and their values.
 

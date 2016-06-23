@@ -1,5 +1,5 @@
 # EnumerableExtensions.FirstOrDefault(*T*) Method (IEnumerable(*T*), *T*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns first element, or specified *defaultValue*, if sequence is empty.
 

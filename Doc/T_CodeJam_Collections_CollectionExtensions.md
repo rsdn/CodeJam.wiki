@@ -1,5 +1,5 @@
 # CollectionExtensions Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Various collections extensions.
 

@@ -1,5 +1,5 @@
 # ArrayExtensions.AsReadOnly(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns a read-only wrapper for the specified array.
 

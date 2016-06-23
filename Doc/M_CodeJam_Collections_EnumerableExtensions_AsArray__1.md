@@ -1,5 +1,5 @@
 # EnumerableExtensions.AsArray(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Casts the specified sequence to array if possible, or creates an array from.
 

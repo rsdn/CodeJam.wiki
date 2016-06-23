@@ -1,5 +1,5 @@
 # MappingSchema.EnumToValue Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Converts enum to its map value.
 

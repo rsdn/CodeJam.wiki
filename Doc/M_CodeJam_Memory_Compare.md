@@ -1,5 +1,5 @@
 # Memory.Compare Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Determines whether the first count of bytes of the *p1* is equal to the *p2*.
 

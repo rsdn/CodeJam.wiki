@@ -1,5 +1,5 @@
 # IndexedItem(*T*) Structure
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Represents an element associated with its index in a sequence.
 

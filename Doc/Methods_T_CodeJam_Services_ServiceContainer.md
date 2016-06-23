@@ -1,5 +1,5 @@
 # ServiceContainer Methods
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_Services_ServiceContainer">ServiceContainer</a> type exposes the following members.
 

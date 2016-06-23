@@ -1,5 +1,5 @@
 # LazyDictionary(*TKey*, *TValue*).Values Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets an enumerable collection that contains the values in the read-only dictionary.
 

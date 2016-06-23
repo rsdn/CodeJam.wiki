@@ -1,5 +1,5 @@
 # ExpressionExtensions.Transform(*T*) Method (*T*, Func(Expression, Expression))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Tranforms original expression.
 

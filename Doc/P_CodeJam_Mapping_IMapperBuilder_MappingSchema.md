@@ -1,5 +1,5 @@
 # IMapperBuilder.MappingSchema Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Mapping schema.
 

@@ -1,5 +1,5 @@
 # IMapperBuilder.ToType Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Type to map to.
 

@@ -1,5 +1,5 @@
 # Convert(*TFrom*, *TTo*).From Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns a function that converts a value of <i>TFrom</i> type to <i>TTo</i> type.
 

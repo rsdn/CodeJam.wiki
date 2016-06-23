@@ -1,5 +1,5 @@
 # Code.ValidIndexAndCount Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Assertion for startIndex-count pair
 

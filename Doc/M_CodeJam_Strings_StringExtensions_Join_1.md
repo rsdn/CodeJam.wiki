@@ -1,5 +1,5 @@
 # StringExtensions.Join Method (String[], String)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Concatenates all the elements of a string array, using the specified separator between each element.
 

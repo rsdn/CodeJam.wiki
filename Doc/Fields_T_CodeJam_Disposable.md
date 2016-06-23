@@ -1,5 +1,5 @@
 # Disposable Fields
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_Disposable">Disposable</a> type exposes the following members.
 

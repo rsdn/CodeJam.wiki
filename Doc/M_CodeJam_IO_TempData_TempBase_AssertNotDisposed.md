@@ -1,5 +1,5 @@
 # TempData.TempBase.AssertNotDisposed Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Assertion on object dispose
 

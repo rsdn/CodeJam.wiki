@@ -1,5 +1,5 @@
 # IMapperBuilder.DeepCopy Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 If true, performs deep copy. if default (null), the <a href="M_CodeJam_Mapping_IMapperBuilder_GetMapperLambdaExpressionEx">GetMapperLambdaExpressionEx()</a> method does not do deep copy, however the <a href="M_CodeJam_Mapping_IMapperBuilder_GetMapperLambdaExpression">GetMapperLambdaExpression()</a> method does.
 

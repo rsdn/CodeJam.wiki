@@ -1,5 +1,5 @@
 # CodeJamMappingException Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Defines the base class for the namespace exceptions.
 

@@ -1,5 +1,5 @@
 # Mapper(*TFrom*, *TTo*) Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Maps an object of <i>TFrom</i> type to an object of <i>TTo</i> type.
 

@@ -1,5 +1,5 @@
 # EnumHelper.GetValues(*TEnum*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Retrieves an array of the values of the constants in a specified enumeration.
 

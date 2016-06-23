@@ -1,5 +1,5 @@
 # MappingSchema.SetConverter(*TFrom*, *TTo*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Adds a function expression that converts a value of type <i>fromType</i> to <i>toType</i>.
 

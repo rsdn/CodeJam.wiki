@@ -1,5 +1,5 @@
 # CodeJam.TableData Namespace
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The CodeJam.TableData namespace contains types for working with CSV and fixed with text data formats.
 

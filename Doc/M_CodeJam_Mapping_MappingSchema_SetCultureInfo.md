@@ -1,5 +1,5 @@
 # MappingSchema.SetCultureInfo Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initializes culture specific converters.
 

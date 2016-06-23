@@ -1,5 +1,5 @@
 # ReflectionEnumHelper.GetField(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Searches for the public field with the specified enumeration value.
 

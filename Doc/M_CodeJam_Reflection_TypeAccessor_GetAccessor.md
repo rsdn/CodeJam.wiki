@@ -1,5 +1,5 @@
 # TypeAccessor.GetAccessor Method (Type)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates an instance of <a href="T_CodeJam_Reflection_TypeAccessor">TypeAccessor</a>.
 

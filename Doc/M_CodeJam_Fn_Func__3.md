@@ -1,5 +1,5 @@
 # Fn.Func(*T1*, *T2*, *TResult*) Method (Func(*T1*, *T2*, *TResult*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Helper for type inference from the lambda callback.
 

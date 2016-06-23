@@ -1,5 +1,5 @@
 # ExpressionExtensions.Visit Method (Expression, Func(Expression, Boolean))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Visits expression tree.
 

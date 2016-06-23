@@ -1,5 +1,5 @@
 # Fn(*T*).True Field
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The function that always returns true.
 

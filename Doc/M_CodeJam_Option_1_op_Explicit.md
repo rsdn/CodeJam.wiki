@@ -1,5 +1,5 @@
 # Option(*T*)&nbsp;Explicit Conversion (Option(*T*) to *T*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Extracts value from *option*
 

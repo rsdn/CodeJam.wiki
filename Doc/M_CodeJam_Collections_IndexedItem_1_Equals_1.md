@@ -1,5 +1,5 @@
 # IndexedItem(*T*).Equals Method (Object)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Indicates whether this instance and a specified object are equal.
 

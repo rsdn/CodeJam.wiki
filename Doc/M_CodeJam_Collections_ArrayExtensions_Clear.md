@@ -1,5 +1,5 @@
 # ArrayExtensions.Clear Method (Array)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Sets all elements in an <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> to the default value of each element type.
 

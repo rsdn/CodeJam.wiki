@@ -1,5 +1,5 @@
 # TableDataParser.Parse Method (Parser, TextReader)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Parses table data.
 

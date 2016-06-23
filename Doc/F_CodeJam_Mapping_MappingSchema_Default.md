@@ -1,5 +1,5 @@
 # MappingSchema.Default Field
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Default mapping schema.
 

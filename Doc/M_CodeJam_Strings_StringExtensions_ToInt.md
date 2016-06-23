@@ -1,5 +1,5 @@
 # StringExtensions.ToInt Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Converts the string representation of a number in a specified style and culture-specific format to its 32-bit signed integer equivalent. A return value indicates whether the conversion succeeded.
 

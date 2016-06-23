@@ -1,5 +1,5 @@
 # MapperBuilder(*TFrom*, *TTo*).SetProcessCrossReferences Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 If true, processes object cross references.
 

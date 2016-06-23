@@ -1,5 +1,5 @@
 # ReaderWriterLockSlimExtensions.GetReadLock Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Tries to enter the lock in read mode.
 

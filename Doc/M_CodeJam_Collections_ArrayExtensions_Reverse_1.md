@@ -1,5 +1,5 @@
 # ArrayExtensions.Reverse Method (Array, Int32, Int32)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Reverses the sequence of the elements in a range of elements in the one-dimensional <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a>.
 

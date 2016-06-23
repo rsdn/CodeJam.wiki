@@ -1,5 +1,5 @@
 # Operators(*T*).AreEqual Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 AreEqual operator.
 

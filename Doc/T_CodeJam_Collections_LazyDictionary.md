@@ -1,5 +1,5 @@
 # LazyDictionary Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Provides static methods for <a href="T_CodeJam_Collections_ILazyDictionary_2">ILazyDictionary(TKey, TValue)</a>.
 

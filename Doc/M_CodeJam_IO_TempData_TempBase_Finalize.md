@@ -1,5 +1,5 @@
 # TempData.TempBase.Finalize Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Finalize instance
 

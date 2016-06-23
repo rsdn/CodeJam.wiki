@@ -1,5 +1,5 @@
 # PooledObject(*T*) Structure
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The RAII object to automatically release pooled object when its owning pool.
 

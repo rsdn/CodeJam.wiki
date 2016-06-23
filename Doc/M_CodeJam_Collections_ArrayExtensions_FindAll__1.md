@@ -1,5 +1,5 @@
 # ArrayExtensions.FindAll(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Retrieves all the elements that match the conditions defined by the specified predicate.
 

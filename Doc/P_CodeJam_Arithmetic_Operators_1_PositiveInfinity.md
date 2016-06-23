@@ -1,5 +1,5 @@
 # Operators(*T*).PositiveInfinity Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Positive infinity value
 

@@ -1,5 +1,5 @@
 # LazyDictionary(*TKey*, *TValue*) Constructor (Func(*TKey*, *TValue*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initialize instance.
 

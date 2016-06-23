@@ -1,5 +1,5 @@
 # ValueTuple(*T1*, *T2*, *T3*, *T4*, *T5*, *T6*).Item6 Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The value of the component 6 of the tuple.
 

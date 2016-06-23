@@ -1,5 +1,5 @@
 # StringExtensions.FromBase64 Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Converts the specified string, which encodes binary data as base-64 digits, to an equivalent byte array.
 

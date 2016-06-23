@@ -1,5 +1,5 @@
 # KeyEqualityComparer(*T*, *TKey*).KeySelector Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the function to extract the key for each element.
 

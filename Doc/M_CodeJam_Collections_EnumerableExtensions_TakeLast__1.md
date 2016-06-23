@@ -1,5 +1,5 @@
 # EnumerableExtensions.TakeLast(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns a specified number of contiguous elements from the end of a sequence.
 

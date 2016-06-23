@@ -1,5 +1,5 @@
 # CodeJam.Reflection Namespace
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The CodeJam.Reflection namespace contains types that helps working with <a href="http://msdn2.microsoft.com/en-us/library/136wx94f" target="_blank">System.Reflection</a> functionality.
 

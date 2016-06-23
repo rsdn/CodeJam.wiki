@@ -1,5 +1,5 @@
 # TypeAccessor.AddMember Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Adds <a href="T_CodeJam_Reflection_MemberAccessor">MemberAccessor</a>.
 

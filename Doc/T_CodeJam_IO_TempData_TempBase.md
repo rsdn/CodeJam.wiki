@@ -1,5 +1,5 @@
 # TempData.TempBase Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Base class for temp file|directory objects. Contains logic to proof the removal will be performed even on resource leak.
 

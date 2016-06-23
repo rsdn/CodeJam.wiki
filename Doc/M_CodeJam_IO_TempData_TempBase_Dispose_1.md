@@ -1,5 +1,5 @@
 # TempData.TempBase.Dispose Method (Boolean)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Dispose pattern implementation - overridable part
 

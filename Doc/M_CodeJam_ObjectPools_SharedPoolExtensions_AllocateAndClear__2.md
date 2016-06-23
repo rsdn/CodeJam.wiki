@@ -1,5 +1,5 @@
 # SharedPoolExtensions.AllocateAndClear(*TKey*, *TValue*) Method (ObjectPool(Dictionary(*TKey*, *TValue*)))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Allocates a <a href="http://msdn2.microsoft.com/en-us/library/xfhwa508" target="_blank">Dictionary(TKey, TValue)</a> and clears a wrapped <a href="http://msdn2.microsoft.com/en-us/library/xfhwa508" target="_blank">Dictionary(TKey, TValue)</a> instance.
 

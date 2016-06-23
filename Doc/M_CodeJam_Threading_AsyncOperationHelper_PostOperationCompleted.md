@@ -1,5 +1,5 @@
 # AsyncOperationHelper.PostOperationCompleted Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Ends the lifetime of an asynchronous operation.
 

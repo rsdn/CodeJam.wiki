@@ -1,5 +1,5 @@
 # MemberAccessor.GetterExpression Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Getter expression of the member.
 

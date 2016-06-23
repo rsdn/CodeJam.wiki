@@ -1,5 +1,5 @@
 # InterlockedOperations.Initialize Method (Int64, Int64)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initialize the value referenced by *target* in a thread-safe manner. The value is changed to *value* only if the current value is default(long).
 

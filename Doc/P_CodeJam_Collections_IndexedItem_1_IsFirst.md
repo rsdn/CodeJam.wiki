@@ -1,5 +1,5 @@
 # IndexedItem(*T*).IsFirst Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Determines if the value is first in a sequence.
 

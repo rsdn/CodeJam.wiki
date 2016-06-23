@@ -1,5 +1,5 @@
 # ServiceProviderHelper.GetService(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the service object of the specified type.
 

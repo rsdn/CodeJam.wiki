@@ -1,5 +1,5 @@
 # OperatorsFactory.GetPositiveInfinity(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the positive infinity value.
 

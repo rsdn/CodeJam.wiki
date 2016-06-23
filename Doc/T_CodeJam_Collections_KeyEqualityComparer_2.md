@@ -1,5 +1,5 @@
 # KeyEqualityComparer(*T*, *TKey*) Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 An implementation of the <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">IEqualityComparer(T)</a> interface for compare values by comparing their extracted key values.
 

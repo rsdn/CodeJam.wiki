@@ -1,5 +1,5 @@
 # ArrayExtensions.Any(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Checks if any element in array exists.
 

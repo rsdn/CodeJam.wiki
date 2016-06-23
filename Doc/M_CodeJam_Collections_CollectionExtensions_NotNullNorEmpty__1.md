@@ -1,5 +1,5 @@
 # CollectionExtensions.NotNullNorEmpty(*T*) Method (ICollection(*T*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Indicates whether the specified collection is not null nor empty.
 

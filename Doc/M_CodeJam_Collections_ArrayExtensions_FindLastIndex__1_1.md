@@ -1,5 +1,5 @@
 # ArrayExtensions.FindLastIndex(*T*) Method (*T*[], Int32, Predicate(*T*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Searches for an element that matches the conditions defined by the specified predicate, and returns the zero-based index of the last occurrence within the range of elements in the <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> that extends from the first element to the specified index.
 

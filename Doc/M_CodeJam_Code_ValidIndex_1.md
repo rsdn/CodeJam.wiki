@@ -1,5 +1,5 @@
 # Code.ValidIndex Method (Int32, String, Int32)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Assertion for index in range
 

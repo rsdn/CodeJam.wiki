@@ -1,5 +1,5 @@
 # Option(*T*) Operators and Type Conversions
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_Option_1">Option(T)</a> generic type exposes the following members.
 

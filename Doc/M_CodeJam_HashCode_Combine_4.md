@@ -1,5 +1,5 @@
 # HashCode.Combine Method (Int32, Int32, Int32, Int32, Int32, Int32)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Combines hash codes.
 

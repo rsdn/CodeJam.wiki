@@ -1,5 +1,5 @@
 # Disposable.EmptyDisposable Structure
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a> implementation with no action on <a href="M_CodeJam_Disposable_EmptyDisposable_Dispose">Dispose()</a>
 

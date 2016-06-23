@@ -1,5 +1,5 @@
 # QueryableExtensions.ThenBy(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Performs a subsequent ordering of the elements in a sequence in ascending order according to a key.
 

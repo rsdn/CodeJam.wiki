@@ -1,5 +1,5 @@
 # ArrayExtensions.BinarySearch(*T*) Method (*T*[], Int32, Int32, *T*, IComparer(*T*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Searches a range of elements in a one-dimensional sorted <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> for a value, using the specified <a href="http://msdn2.microsoft.com/en-us/library/8ehhxeaf" target="_blank">IComparer(T)</a> generic interface.
 

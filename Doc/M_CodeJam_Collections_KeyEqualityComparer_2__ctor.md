@@ -1,5 +1,5 @@
 # KeyEqualityComparer(*T*, *TKey*) Constructor (Func(*T*, *TKey*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initializes a new instance of the <a href="T_CodeJam_Collections_KeyEqualityComparer_2">KeyEqualityComparer(T, TKey)</a>.
 

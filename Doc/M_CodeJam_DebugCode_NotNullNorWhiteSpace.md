@@ -1,5 +1,5 @@
 # DebugCode.NotNullNorWhiteSpace Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Ensures that *arg* is not null nor white space
 

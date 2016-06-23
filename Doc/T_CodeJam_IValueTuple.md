@@ -1,5 +1,5 @@
 # IValueTuple Interface
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Common interface for all tuples.
 

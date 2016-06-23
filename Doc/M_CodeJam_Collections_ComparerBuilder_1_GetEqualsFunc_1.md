@@ -1,5 +1,5 @@
 # ComparerBuilder(*T*).GetEqualsFunc Method (IEnumerable(MemberAccessor))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns GetEqualsFunc function for provided members for type T to compare.
 

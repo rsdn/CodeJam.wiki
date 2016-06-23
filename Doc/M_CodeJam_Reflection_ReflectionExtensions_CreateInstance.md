@@ -1,5 +1,5 @@
 # ReflectionExtensions.CreateInstance Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates instance of *type* with specified *parameters*.
 

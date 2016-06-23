@@ -1,5 +1,5 @@
 # CollectionExtensions.AddRange(*T*) Method (ICollection(*T*), *T*[])
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Adds the elements to the end of the <a href="http://msdn2.microsoft.com/en-us/library/92t2ye13" target="_blank">ICollection(T)</a>.
 

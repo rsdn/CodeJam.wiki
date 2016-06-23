@@ -1,5 +1,5 @@
 # CodeExceptions.ObjectDisposed Method (Type, String, Object[])
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Throw this if the object is disposed.
 

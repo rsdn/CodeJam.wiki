@@ -1,5 +1,5 @@
 # Expr.Action(*T1*, *T2*, *T3*, *T4*, *T5*) Method (Expression(Action(*T1*, *T2*, *T3*, *T4*, *T5*)))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Helper for type inference from the lambda expression.
 

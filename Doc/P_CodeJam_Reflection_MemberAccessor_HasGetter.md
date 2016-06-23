@@ -1,5 +1,5 @@
 # MemberAccessor.HasGetter Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 True, if the member has getter.
 

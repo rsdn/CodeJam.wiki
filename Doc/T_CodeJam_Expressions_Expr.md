@@ -1,5 +1,5 @@
 # Expr Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Provides helper methods for Action and Func delegates.
 

@@ -1,5 +1,5 @@
 # QueryableExtensions Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Extensions for <a href="http://msdn2.microsoft.com/en-us/library/bb351562" target="_blank">IQueryable(T)</a>
 

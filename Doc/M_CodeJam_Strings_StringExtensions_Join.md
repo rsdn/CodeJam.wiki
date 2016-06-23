@@ -1,5 +1,5 @@
 # StringExtensions.Join Method (IEnumerable(String), String)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Concatenates the members of a constructed <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable(T)</a> collection of type <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>, using the specified separator between each member.
 

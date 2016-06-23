@@ -1,5 +1,5 @@
 # Code.DisposedIfNull(*TResource*, *TDisposable*) Method (*TResource*, *TDisposable*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Assertion for object disposal
 

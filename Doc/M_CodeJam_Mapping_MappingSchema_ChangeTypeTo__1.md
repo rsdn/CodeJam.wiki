@@ -1,5 +1,5 @@
 # MappingSchema.ChangeTypeTo(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns an object of a specified type whose value is equivalent to a specified object.
 

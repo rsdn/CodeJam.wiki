@@ -1,7 +1,4 @@
-# ExpressionExtensions Class
- _**\[This is preliminary documentation and is subject to change.\]**_
-
-<a href="http://msdn2.microsoft.com/en-us/library/bb356138" target="_blank">Expression</a> Extensions.
+# ExpressionExtensions Class<a href="http://msdn2.microsoft.com/en-us/library/bb356138" target="_blank">Expression</a> Extensions.
 
 
 ## Inheritance Hierarchy

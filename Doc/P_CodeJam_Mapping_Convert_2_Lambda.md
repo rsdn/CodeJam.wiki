@@ -1,5 +1,5 @@
 # Convert(*TFrom*, *TTo*).Lambda Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Represents a function that converts a value of <i>TFrom</i> type to <i>TTo</i> type.
 

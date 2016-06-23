@@ -1,5 +1,5 @@
 # TypeAccessor.CreateInstance Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates an instance of the accessed type.
 

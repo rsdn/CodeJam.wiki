@@ -1,5 +1,5 @@
 # ArrayExtensions.BinarySearch(*T*) Method (*T*[], *T*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Searches an entire one-dimensional sorted <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> for a specific element, using the <a href="http://msdn2.microsoft.com/en-us/library/4d7sx9hd" target="_blank">IComparable(T)</a> generic interface implemented by each element of the <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> and by the specified object.
 

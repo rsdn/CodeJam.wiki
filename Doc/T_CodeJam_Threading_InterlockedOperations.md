@@ -1,5 +1,5 @@
 # InterlockedOperations Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Provides a helper class for initializing a values in a thread-safe manner.
 

@@ -1,5 +1,5 @@
 # StringExtensions.SplitWithTrim Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Splits *source* and returns whitespace trimmed parts.
 

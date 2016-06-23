@@ -1,5 +1,5 @@
 # ExpressionExtensions.GetMemberInfo Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the <a href="http://msdn2.microsoft.com/en-us/library/8fek28hz" target="_blank">MemberInfo</a>.
 

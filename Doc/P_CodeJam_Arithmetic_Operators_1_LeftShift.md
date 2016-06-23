@@ -1,5 +1,5 @@
 # Operators(*T*).LeftShift Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 LeftShift operator.
 

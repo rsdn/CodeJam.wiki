@@ -1,5 +1,5 @@
 # AsyncOperationHelper Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Extension and utility methods for <a href="http://msdn2.microsoft.com/en-us/library/w30yxzdy" target="_blank">AsyncOperationManager</a> and <a href="http://msdn2.microsoft.com/en-us/library/a0c2kc7s" target="_blank">AsyncOperation</a>
 

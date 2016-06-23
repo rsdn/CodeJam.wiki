@@ -1,5 +1,5 @@
 # AsyncOperationHelper.Send Method (AsyncOperation, Action)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Invokes a *runner* on the thread or context appropriate for the application model and waits for it completion.
 

@@ -1,5 +1,5 @@
 # KeyEqualityComparer Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Provides static methods for creating <a href="T_CodeJam_Collections_KeyEqualityComparer_2">KeyEqualityComparer(T, TKey)</a>.
 

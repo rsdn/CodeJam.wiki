@@ -1,5 +1,5 @@
 # ValueOption.None(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates instance of <a href="T_CodeJam_ValueOption">ValueOption</a> without value.
 

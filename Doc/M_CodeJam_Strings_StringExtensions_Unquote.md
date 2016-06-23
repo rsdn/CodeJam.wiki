@@ -1,5 +1,5 @@
 # StringExtensions.Unquote Method (String)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Remove one set of leading and trailing double quote characters, if both are present.
 

@@ -1,5 +1,5 @@
 # Operators(*T*).UnaryMinus Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 UnaryMinus operator.
 

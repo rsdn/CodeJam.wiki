@@ -1,5 +1,5 @@
 # EnumerableExtensions.AggregateOrDefault(*TSource*, *TAccumulate*) Method (IEnumerable(*TSource*), *TAccumulate*, Func(*TAccumulate*, *TSource*, *TAccumulate*), *TAccumulate*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Applies an accumulator function over a sequence.
 

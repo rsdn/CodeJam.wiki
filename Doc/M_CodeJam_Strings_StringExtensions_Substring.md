@@ -1,5 +1,5 @@
 # StringExtensions.Substring Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Retrieves a substring from *str*.
 

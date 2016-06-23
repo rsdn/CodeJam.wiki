@@ -1,5 +1,5 @@
 # Option.GetValueOrDefault(*T*) Method (IOption(*T*), *T*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns value of *option*, or *defaultValue* if *option* hasn't it.
 

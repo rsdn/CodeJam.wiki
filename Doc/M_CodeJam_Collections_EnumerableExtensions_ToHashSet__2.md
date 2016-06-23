@@ -1,5 +1,5 @@
 # EnumerableExtensions.ToHashSet(*T*, *TKey*) Method (IEnumerable(*T*), Func(*T*, *TKey*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates a <a href="http://msdn2.microsoft.com/en-us/library/bb359438" target="_blank">HashSet(T)</a> from an <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable(T)</a>.
 

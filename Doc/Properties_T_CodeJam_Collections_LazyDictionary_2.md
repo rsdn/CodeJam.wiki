@@ -1,5 +1,5 @@
 # LazyDictionary(*TKey*, *TValue*) Properties
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_Collections_LazyDictionary_2">LazyDictionary(TKey, TValue)</a> generic type exposes the following members.
 

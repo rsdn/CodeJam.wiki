@@ -1,5 +1,5 @@
 # TempData.TempDirectory Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Wraps reference on a temp directory meant to be deleted on dispose
 

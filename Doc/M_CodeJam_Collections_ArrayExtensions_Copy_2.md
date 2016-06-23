@@ -1,5 +1,5 @@
 # ArrayExtensions.Copy Method (Array, Int32, Array, Int32, Int32)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Copies a range of elements from an <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> starting at the specified source index and pastes them to another <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> starting at the specified destination index. The length and the indexes are specified as 64-bit integers.
 

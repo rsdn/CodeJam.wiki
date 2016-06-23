@@ -1,5 +1,5 @@
 # CsvFormat Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 CSV format support.
 

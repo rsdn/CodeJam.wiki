@@ -1,5 +1,5 @@
 # Converter.SetConverter(*TFrom*, *TTo*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Adds a custom converter from <i>TFrom</i> to <i>TTo</i> types.
 

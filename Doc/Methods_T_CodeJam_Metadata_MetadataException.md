@@ -1,5 +1,5 @@
 # MetadataException Methods
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_Metadata_MetadataException">MetadataException</a> type exposes the following members.
 

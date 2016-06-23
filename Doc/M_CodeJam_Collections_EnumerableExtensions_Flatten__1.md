@@ -1,5 +1,5 @@
 # EnumerableExtensions.Flatten(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns a flattened sequence from a graph or hierarchy of elements by using the specified children selector.
 

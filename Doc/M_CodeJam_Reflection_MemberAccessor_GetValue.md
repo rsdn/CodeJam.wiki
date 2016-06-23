@@ -1,5 +1,5 @@
 # MemberAccessor.GetValue Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets member value for provided object.
 

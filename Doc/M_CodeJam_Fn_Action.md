@@ -1,5 +1,5 @@
 # Fn.Action Method (Action)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Helper for type inference from the lambda callback.
 

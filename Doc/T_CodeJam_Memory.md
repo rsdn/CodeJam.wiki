@@ -1,5 +1,5 @@
 # Memory Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The utility class for working with arrays of primitive types.
 

@@ -1,5 +1,5 @@
 # MapperBuilder(*TFrom*, *TTo*).MapMember(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Adds member mapper.
 

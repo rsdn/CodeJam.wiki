@@ -1,5 +1,5 @@
 # TempData Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Methods to work with temporary data.
 

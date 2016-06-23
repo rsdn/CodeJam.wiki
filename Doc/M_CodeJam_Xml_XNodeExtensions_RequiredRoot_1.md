@@ -1,5 +1,5 @@
 # XNodeExtensions.RequiredRoot Method (XDocument, XName)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns *document* root, or throws an exception, if root is null or has another name.
 

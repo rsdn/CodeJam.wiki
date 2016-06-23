@@ -1,5 +1,5 @@
 # EnumerableExtensions.TopoSort(*T*, *TKey*) Method (IEnumerable(*T*), Func(*T*, IEnumerable(*T*)), Func(*T*, *TKey*), IEqualityComparer(*TKey*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Performs topological sort on *source*.
 

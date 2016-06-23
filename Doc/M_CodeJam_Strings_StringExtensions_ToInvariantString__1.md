@@ -1,5 +1,5 @@
 # StringExtensions.ToInvariantString(*T*) Method (*T*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Culture invariant version of <a href="http://msdn2.microsoft.com/en-us/library/bhf180ey" target="_blank">ToString(String, IFormatProvider)</a>
 

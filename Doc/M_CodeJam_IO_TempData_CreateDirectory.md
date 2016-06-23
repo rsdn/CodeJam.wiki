@@ -1,5 +1,5 @@
 # TempData.CreateDirectory Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates temp directory and returns <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a> to free it.
 

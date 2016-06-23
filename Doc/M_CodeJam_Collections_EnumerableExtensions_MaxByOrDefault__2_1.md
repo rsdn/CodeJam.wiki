@@ -1,5 +1,5 @@
 # EnumerableExtensions.MaxByOrDefault(*TSource*, *TValue*) Method (IEnumerable(*TSource*), Func(*TSource*, *TValue*), *TSource*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Invokes a *selector* on each element of a *source* and returns the item with maximum value.
 

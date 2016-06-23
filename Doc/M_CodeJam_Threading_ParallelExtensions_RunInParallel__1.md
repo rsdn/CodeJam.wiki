@@ -1,5 +1,5 @@
 # ParallelExtensions.RunInParallel(*T*) Method (IEnumerable(*T*), Action(*T*), String)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Runs in parallel actions for provided data source.
 

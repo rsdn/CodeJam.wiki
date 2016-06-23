@@ -1,5 +1,5 @@
 # StringExtensions.IsNullOrEmpty Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Infix form of <a href="http://msdn2.microsoft.com/en-us/library/490acw3e" target="_blank">IsNullOrEmpty(String)</a>.
 

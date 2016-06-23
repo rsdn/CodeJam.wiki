@@ -1,9 +1,7 @@
-# CodeJam Namespaces
- _**\[This is preliminary documentation and is subject to change.\]**_
-
+# Namespaces
+ 
 
 CodeJam library
-
 
 
 ## Namespaces

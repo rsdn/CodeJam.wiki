@@ -1,5 +1,5 @@
 # SharedPoolExtensions.AllocateAndClear(*T*) Method (ObjectPool(HashSet(*T*)))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Allocates a <a href="http://msdn2.microsoft.com/en-us/library/bb359438" target="_blank">HashSet(T)</a> and clears a wrapped <a href="http://msdn2.microsoft.com/en-us/library/bb359438" target="_blank">HashSet(T)</a> instance.
 

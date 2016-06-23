@@ -1,5 +1,5 @@
 # ArrayExtensions Methods
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_Collections_ArrayExtensions">ArrayExtensions</a> type exposes the following members.
 

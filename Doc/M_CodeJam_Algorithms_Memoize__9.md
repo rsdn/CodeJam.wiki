@@ -1,5 +1,5 @@
 # Algorithms.Memoize(*TArg1*, *TArg2*, *TArg3*, *TArg4*, *TArg5*, *TArg6*, *TArg7*, *TArg8*, *TResult*) Method (Func(*TArg1*, *TArg2*, *TArg3*, *TArg4*, *TArg5*, *TArg6*, *TArg7*, *TArg8*, *TResult*), Boolean)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Caches function value for specific arguments.
 

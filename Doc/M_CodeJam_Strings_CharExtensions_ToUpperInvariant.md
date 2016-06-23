@@ -1,5 +1,5 @@
 # CharExtensions.ToUpperInvariant Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Converts the value of a Unicode character to its uppercase equivalent using the casing rules of the invariant culture.
 

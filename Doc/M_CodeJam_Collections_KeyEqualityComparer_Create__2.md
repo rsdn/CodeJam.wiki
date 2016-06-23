@@ -1,5 +1,5 @@
 # KeyEqualityComparer.Create(*T*, *TKey*) Method (Func(*T*, *TKey*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates a .
 

@@ -1,5 +1,5 @@
 # InterlockedOperations.Update Method (Single, Func(Single, Single))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Implements lock-free update pattern implementation based on compare-and-swap loop
 

@@ -1,5 +1,5 @@
 # ExpressionExtensions.GetPropertyName Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns a name of the property.
 

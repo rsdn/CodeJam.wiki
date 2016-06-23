@@ -1,5 +1,5 @@
 # ArrayExtensions.EqualsTo Method (Nullable(Int16)[], Nullable(Int16)[])
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Compares length and content of *a* and *b*.
 

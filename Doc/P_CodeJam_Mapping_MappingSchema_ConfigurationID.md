@@ -1,5 +1,5 @@
 # MappingSchema.ConfigurationID Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets configuration ID.
 

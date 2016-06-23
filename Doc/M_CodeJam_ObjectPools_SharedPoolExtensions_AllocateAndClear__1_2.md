@@ -1,5 +1,5 @@
 # SharedPoolExtensions.AllocateAndClear(*T*) Method (ObjectPool(Queue(*T*)))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Allocates a <a href="http://msdn2.microsoft.com/en-us/library/7977ey2c" target="_blank">Queue(T)</a> and clears a wrapped <a href="http://msdn2.microsoft.com/en-us/library/7977ey2c" target="_blank">Queue(T)</a> instance.
 

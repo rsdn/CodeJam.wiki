@@ -1,5 +1,5 @@
 # DefaultValue.SetValue(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Sets default value for provided <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">Type</a>.
 

@@ -1,5 +1,5 @@
 # Fn(*T*) Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Helper methods for <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">Func(TResult)</a>
 

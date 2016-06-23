@@ -1,5 +1,5 @@
 # CharExtensions.IsPunctuation Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Indicates whether a Unicode character is categorized as a punctuation.
 

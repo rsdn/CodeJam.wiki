@@ -1,5 +1,5 @@
 # ILazyDictionary(*TKey*, *TValue*) Interface
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Dictionary with lazy values initialization.
 

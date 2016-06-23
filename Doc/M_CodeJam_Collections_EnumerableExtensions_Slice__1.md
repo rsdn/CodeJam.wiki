@@ -1,5 +1,5 @@
 # EnumerableExtensions.Slice(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Extracts *count* elements from a sequence at a particular zero-based starting index.
 

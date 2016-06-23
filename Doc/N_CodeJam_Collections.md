@@ -1,5 +1,5 @@
 # CodeJam.Collections Namespace
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The CodeJam.Collections namespace contains <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable(T)</a>, array, or other collections related functionality.
 

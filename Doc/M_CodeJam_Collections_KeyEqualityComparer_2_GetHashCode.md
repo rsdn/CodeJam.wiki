@@ -1,5 +1,5 @@
 # KeyEqualityComparer(*T*, *TKey*).GetHashCode Method (*T*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns a hash code for the specified object.
 

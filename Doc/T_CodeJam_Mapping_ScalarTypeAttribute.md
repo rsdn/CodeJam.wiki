@@ -1,5 +1,5 @@
 # ScalarTypeAttribute Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Defines target type as scalar type.
 

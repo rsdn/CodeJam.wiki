@@ -1,5 +1,5 @@
 # AssemblyExtensions.GetRequiredResourceStream Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Loads the specified manifest resource from this assembly, and checks if it exists.
 

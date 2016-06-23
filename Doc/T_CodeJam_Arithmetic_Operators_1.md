@@ -1,5 +1,5 @@
 # Operators(*T*) Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Callbacks for common arithmetic actions. Look at OperatorsPerformanceTest to see why.
 

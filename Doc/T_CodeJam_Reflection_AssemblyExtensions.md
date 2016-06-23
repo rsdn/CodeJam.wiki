@@ -1,5 +1,5 @@
 # AssemblyExtensions Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="http://msdn2.microsoft.com/en-us/library/xbe1wdx9" target="_blank">Assembly</a> extensions.
 

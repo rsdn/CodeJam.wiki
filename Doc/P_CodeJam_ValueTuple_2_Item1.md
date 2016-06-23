@@ -1,5 +1,5 @@
 # ValueTuple(*T1*, *T2*).Item1 Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The value of the component 1 of the tuple.
 

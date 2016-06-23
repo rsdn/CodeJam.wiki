@@ -1,5 +1,5 @@
 # ServiceContainer Constructor (Boolean)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initializes a new instance of the <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a> class.
 

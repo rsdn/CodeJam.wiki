@@ -1,5 +1,5 @@
 # MapperBuilder(*TFrom*, *TTo*).SetMappingSchema Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Sets mapping schema.
 

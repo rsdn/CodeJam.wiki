@@ -1,7 +1,4 @@
-# MappingSchema.IsStructIsScalarType Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
-
-<i>true</i> if value type is considered as scalar type.
+# MappingSchema.IsStructIsScalarType Property <i>true</i> if value type is considered as scalar type.
 
 **Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 

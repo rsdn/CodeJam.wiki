@@ -1,5 +1,5 @@
 # NaturalOrderStringComparer.IgnoreCaseComparer Field
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets a <a href="T_CodeJam_Strings_NaturalOrderStringComparer">NaturalOrderStringComparer</a> object that performs a case-insensitive string comparison using a "natural order" algorithm.
 

@@ -1,5 +1,5 @@
 # MappingSchema.GetConverter(*TFrom*, *TTo*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns converter from a value of type <i>TFrom</i> to <i>TTo</i>.
 

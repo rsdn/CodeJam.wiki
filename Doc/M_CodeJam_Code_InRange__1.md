@@ -1,5 +1,5 @@
 # Code.InRange(*T*) Method (*T*, String, *T*, *T*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Assertion for the argument in range
 

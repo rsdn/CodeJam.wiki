@@ -1,5 +1,5 @@
 # ObjectPool(*T*).Factory Delegate
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 \[Missing <summary> documentation for "T:CodeJam.ObjectPools.ObjectPool`1.Factory"\]
 

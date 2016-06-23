@@ -1,5 +1,5 @@
 # ExceptionExtensions Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="http://msdn2.microsoft.com/en-us/library/c18k6c59" target="_blank">Exception</a> class extensions.
 

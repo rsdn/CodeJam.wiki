@@ -1,5 +1,5 @@
 # ExpressionExtensions.GetFullPropertyName Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns a composited name of the property.
 

@@ -1,5 +1,5 @@
 # OperatorsFactory Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Helper class to emit operators logic
 

@@ -1,5 +1,5 @@
 # Option(*T*).Equals Method (Option(*T*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Indicates whether the current object is equal to another object of the same type.
 

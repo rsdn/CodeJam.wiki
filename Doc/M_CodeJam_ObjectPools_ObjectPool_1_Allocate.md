@@ -1,5 +1,5 @@
 # ObjectPool(*T*).Allocate Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Produces an instance.
 

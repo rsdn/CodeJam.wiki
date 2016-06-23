@@ -1,5 +1,5 @@
 # Code.DisposedIf(*TDisposable*) Method (Boolean, *TDisposable*, String, Object[])
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Assertion for object disposal
 

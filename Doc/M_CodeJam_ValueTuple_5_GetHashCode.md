@@ -1,5 +1,5 @@
 # ValueTuple(*T1*, *T2*, *T3*, *T4*, *T5*).GetHashCode Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the hash code for this instance.
 

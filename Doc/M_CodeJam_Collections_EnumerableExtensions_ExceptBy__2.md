@@ -1,5 +1,5 @@
 # EnumerableExtensions.ExceptBy(*TSource*, *TKey*) Method (IEnumerable(*TSource*), IEnumerable(*TSource*), Func(*TSource*, *TKey*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Produces the set difference of two sequences by using the specified key to compare values.
 

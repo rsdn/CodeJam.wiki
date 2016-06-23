@@ -1,7 +1,4 @@
-# ArrayExtensions Class
- _**\[This is preliminary documentation and is subject to change.\]**_
-
-<a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> class extensions.
+# ArrayExtensions Class<a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> class extensions.
 
 
 ## Inheritance Hierarchy

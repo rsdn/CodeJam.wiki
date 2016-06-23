@@ -1,5 +1,5 @@
 # DisposableExtensions Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a> extensions.
 

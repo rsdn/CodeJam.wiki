@@ -1,5 +1,5 @@
 # MemberAccessor.SetterExpression Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Setter expression of the member.
 

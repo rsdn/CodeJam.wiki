@@ -1,5 +1,5 @@
 # ObjectPool(*T*) Constructor (ObjectPool(*T*).Factory, Int32)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initializes a new instance of the <a href="T_CodeJam_ObjectPools_ObjectPool_1">ObjectPool(T)</a> class with the specified pool size.
 

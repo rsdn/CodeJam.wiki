@@ -1,5 +1,5 @@
 # PooledObject(*T*) Constructor (ObjectPool(*T*), Func(ObjectPool(*T*), *T*), Action(ObjectPool(*T*), *T*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initializes a new instance of the <a href="T_CodeJam_ObjectPools_PooledObject_1">PooledObject(T)</a> class.
 

@@ -1,5 +1,5 @@
 # EnumerableExtensions.DistinctBy(*TSource*, *TKey*) Method (IEnumerable(*TSource*), Func(*TSource*, *TKey*), IEqualityComparer(*TKey*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns a sequence with distinct elements from the input sequence based on the specified key and key comparer.
 

@@ -1,5 +1,5 @@
 # MapperBuilder(*TFrom*, *TTo*).MemberFilter Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Filters target members to map.
 

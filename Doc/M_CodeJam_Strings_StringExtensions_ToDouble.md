@@ -1,5 +1,5 @@
 # StringExtensions.ToDouble Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Converts the string representation of a number in a specified style and culture-specific format to its <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">Double</a> equivalent. A return value indicates whether the conversion succeeded.
 

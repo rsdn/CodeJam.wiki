@@ -1,5 +1,5 @@
 # Mapper(*TFrom*, *TTo*).Map Method (*TFrom*, *TTo*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns a mapper to map an object of <i>TFrom</i> type to an object of <i>TTo</i> type.
 

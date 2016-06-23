@@ -1,5 +1,5 @@
 # TypeAccessor.Item Property (String)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns <a href="T_CodeJam_Reflection_MemberAccessor">MemberAccessor</a> by its name.
 

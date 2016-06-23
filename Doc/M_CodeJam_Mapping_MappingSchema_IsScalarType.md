@@ -1,5 +1,5 @@
 # MappingSchema.IsScalarType Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns <i>true</i> if provided type is considered as a scalar type.
 

@@ -1,5 +1,5 @@
 # Disposable.Create Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a> instance that calls *disposeAction* on disposing.
 

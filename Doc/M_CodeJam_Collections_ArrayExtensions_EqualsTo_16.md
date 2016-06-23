@@ -1,5 +1,5 @@
 # ArrayExtensions.EqualsTo Method (Nullable(SByte)[], Nullable(SByte)[])
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Compares length and content of *a* and *b*.
 

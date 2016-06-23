@@ -1,5 +1,5 @@
 # InterlockedOperations.Initialize Method (Double, Double, Double)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initialize the value referenced by *target* in a thread-safe manner. The value is changed to *initializedValue* only if the current value is *uninitializedValue*.
 

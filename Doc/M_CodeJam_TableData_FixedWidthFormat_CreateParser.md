@@ -1,5 +1,5 @@
 # FixedWidthFormat.CreateParser Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates fixed width format parser.
 

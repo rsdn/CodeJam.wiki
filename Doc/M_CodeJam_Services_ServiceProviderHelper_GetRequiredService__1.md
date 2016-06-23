@@ -1,5 +1,5 @@
 # ServiceProviderHelper.GetRequiredService(*T*) Method (IServiceProvider)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the service object of the specified type, or throws an exception if service not registered.
 

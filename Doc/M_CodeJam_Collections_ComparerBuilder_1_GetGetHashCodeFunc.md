@@ -1,5 +1,5 @@
 # ComparerBuilder(*T*).GetGetHashCodeFunc Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns GetHashCode function for type T to compare.
 

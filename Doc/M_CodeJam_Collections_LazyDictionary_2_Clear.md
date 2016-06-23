@@ -1,5 +1,5 @@
 # LazyDictionary(*TKey*, *TValue*).Clear Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Clears all created values
 

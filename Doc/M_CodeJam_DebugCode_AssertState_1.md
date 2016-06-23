@@ -1,5 +1,5 @@
 # DebugCode.AssertState Method (Boolean, String, Object[])
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 State assertion
 

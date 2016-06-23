@@ -1,5 +1,5 @@
 # PooledObject(*T*).Object Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the object instance.
 

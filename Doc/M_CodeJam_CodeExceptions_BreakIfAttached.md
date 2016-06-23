@@ -1,5 +1,5 @@
 # CodeExceptions.BreakIfAttached Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 BreaksExecution if debugger attached
 

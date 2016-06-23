@@ -1,5 +1,5 @@
 # Lazy.Create(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initializes a new instance of the <a href="http://msdn2.microsoft.com/en-us/library/dd642331" target="_blank">Lazy(T)</a> class. When lazy initialization occurs, the default constructor of the target type is used.
 

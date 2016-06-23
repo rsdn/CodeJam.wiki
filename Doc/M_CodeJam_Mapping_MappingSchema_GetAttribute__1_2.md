@@ -1,5 +1,5 @@
 # MappingSchema.GetAttribute(*T*) Method (Type, Boolean)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns custom attribute applied to provided type.
 

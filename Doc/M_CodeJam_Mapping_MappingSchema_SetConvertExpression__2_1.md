@@ -1,5 +1,5 @@
 # MappingSchema.SetConvertExpression(*TFrom*, *TTo*) Method (Expression(Func(*TFrom*, *TTo*)), Expression(Func(*TFrom*, *TTo*)))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Adds an expression that converts a value of type <i>fromType</i> to <i>toType</i>.
 

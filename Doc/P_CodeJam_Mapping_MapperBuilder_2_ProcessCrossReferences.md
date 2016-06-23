@@ -1,5 +1,5 @@
 # MapperBuilder(*TFrom*, *TTo*).ProcessCrossReferences Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 If true, processes object cross references. if default (null), the <a href="M_CodeJam_Mapping_MapperBuilder_2_GetMapperExpressionEx">GetMapperExpressionEx()</a> method does not process cross references, however the <a href="M_CodeJam_Mapping_MapperBuilder_2_GetMapperExpression">GetMapperExpression()</a> method does.
 

@@ -1,5 +1,5 @@
 # StringExtensions.Join(*T*) Method (IEnumerable(*T*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Concatenates the members of a collection.
 

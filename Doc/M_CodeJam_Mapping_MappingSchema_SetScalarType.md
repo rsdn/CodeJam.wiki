@@ -1,5 +1,5 @@
 # MappingSchema.SetScalarType Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Sets an scalar type indicator scalar for provided type.
 

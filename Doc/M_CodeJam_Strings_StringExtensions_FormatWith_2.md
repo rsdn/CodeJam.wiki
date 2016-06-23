@@ -1,5 +1,5 @@
 # StringExtensions.FormatWith Method (String, Object, Object, Object)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Replaces the format items in a specified string with the string representation of three specified objects.
 

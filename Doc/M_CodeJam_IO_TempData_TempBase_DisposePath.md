@@ -1,5 +1,5 @@
 # TempData.TempBase.DisposePath Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Temp path disposal
 

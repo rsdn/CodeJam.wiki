@@ -1,5 +1,5 @@
 # ExpressionExtensions.GetConstructor Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the constructor.
 

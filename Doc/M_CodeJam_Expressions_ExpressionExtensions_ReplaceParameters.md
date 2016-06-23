@@ -1,5 +1,5 @@
 # ExpressionExtensions.ReplaceParameters Method (LambdaExpression, Expression)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Replaces lambda body parameter and returns modified body.
 

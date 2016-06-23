@@ -1,5 +1,5 @@
 # CodeJamMappingException Properties
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_Mapping_CodeJamMappingException">CodeJamMappingException</a> type exposes the following members.
 

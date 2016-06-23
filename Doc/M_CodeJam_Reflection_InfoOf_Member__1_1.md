@@ -1,5 +1,5 @@
 # InfoOf.Member(*T*) Method (Expression(Func(*T*, Object)))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the <a href="http://msdn2.microsoft.com/en-us/library/8fek28hz" target="_blank">MemberInfo</a>.
 

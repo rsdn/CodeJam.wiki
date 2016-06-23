@@ -1,5 +1,5 @@
 # EnumerableExtensions.AsList(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Casts the specified sequence to <a href="http://msdn2.microsoft.com/en-us/library/6sh2ey19" target="_blank">List(T)</a> if possible, or creates a <a href="http://msdn2.microsoft.com/en-us/library/6sh2ey19" target="_blank">List(T)</a> from.
 

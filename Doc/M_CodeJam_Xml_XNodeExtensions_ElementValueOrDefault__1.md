@@ -1,5 +1,5 @@
 # XNodeExtensions.ElementValueOrDefault(*T*) Method (XElement, XName, Func(String, *T*), *T*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns value of optional element.
 

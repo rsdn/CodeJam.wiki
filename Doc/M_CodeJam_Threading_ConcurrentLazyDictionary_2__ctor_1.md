@@ -1,5 +1,5 @@
 # ConcurrentLazyDictionary(*TKey*, *TValue*) Constructor (Func(*TKey*, *TValue*), IEqualityComparer(*TKey*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initialize instance.
 

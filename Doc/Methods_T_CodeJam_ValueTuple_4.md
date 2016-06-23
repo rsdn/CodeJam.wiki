@@ -1,5 +1,5 @@
 # ValueTuple(*T1*, *T2*, *T3*, *T4*) Methods
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_ValueTuple_4">ValueTuple(T1, T2, T3, T4)</a> generic type exposes the following members.
 

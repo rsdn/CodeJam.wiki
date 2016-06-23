@@ -1,5 +1,5 @@
 # ParallelExtensions.RunInParallel Method (IEnumerable(Action), Int32, String)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Runs in parallel provided source of actions.
 

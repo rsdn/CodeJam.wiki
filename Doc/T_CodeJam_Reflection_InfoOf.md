@@ -1,5 +1,5 @@
 # InfoOf Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Provides a helper class to get the property, field, ctor or method from an expression.
 

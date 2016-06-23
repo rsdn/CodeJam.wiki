@@ -1,5 +1,5 @@
 # StringExtensions.ToByteSizeString Method (Int64)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns size in bytes string representation.
 

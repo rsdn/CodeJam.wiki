@@ -1,5 +1,5 @@
 # ReflectionExtensions.GetMemberType Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the type of this member.
 

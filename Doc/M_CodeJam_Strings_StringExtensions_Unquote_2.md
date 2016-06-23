@@ -1,5 +1,5 @@
 # StringExtensions.Unquote Method (String, Char, Boolean)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Remove one set of leading and trailing d*quotationChar*, if both are present.
 

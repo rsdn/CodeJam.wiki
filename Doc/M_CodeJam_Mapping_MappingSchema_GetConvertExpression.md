@@ -1,5 +1,5 @@
 # MappingSchema.GetConvertExpression Method (Type, Type, Boolean, Boolean)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns an expression that converts a value of type <i>from</i> to <i>to</i>.
 

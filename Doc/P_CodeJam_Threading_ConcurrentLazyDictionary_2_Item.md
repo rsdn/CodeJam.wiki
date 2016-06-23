@@ -1,5 +1,5 @@
 # ConcurrentLazyDictionary(*TKey*, *TValue*).Item Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the element that has the specified key in the read-only dictionary.
 

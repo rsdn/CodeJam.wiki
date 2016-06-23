@@ -1,5 +1,5 @@
 # ReflectionEnumHelper Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Reflection helper methods for enumeration.
 

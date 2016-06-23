@@ -1,5 +1,5 @@
 # ValueOption(*T*)&nbsp;Implicit Conversion (*T* to ValueOption(*T*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates a new object initialized to a specified value.
 

@@ -1,5 +1,5 @@
 # QueryableExtensions.OrderBy(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Sorts the elements of a sequence in ascending order according to a key.
 

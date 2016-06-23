@@ -1,5 +1,5 @@
 # StringExtensions.FormatWith Method (String, Object[])
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Replaces the format items in a specified string with the string representations of corresponding objects in a specified array.
 

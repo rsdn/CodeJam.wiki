@@ -1,5 +1,5 @@
 # Option.GetValueOrDefault(*T*, *TResult*) Method (IOption(*T*), Func(IOption(*T*), *TResult*), Func(*TResult*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Calls *someSelector* if *option* has value, and *noneSelector* otherwise.
 

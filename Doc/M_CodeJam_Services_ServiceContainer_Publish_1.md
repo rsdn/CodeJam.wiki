@@ -1,5 +1,5 @@
 # ServiceContainer.Publish Method (Type, Object)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Publish service.
 

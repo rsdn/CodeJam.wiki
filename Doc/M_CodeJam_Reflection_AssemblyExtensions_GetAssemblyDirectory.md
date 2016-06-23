@@ -1,5 +1,5 @@
 # AssemblyExtensions.GetAssemblyDirectory Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns directory part of path to assembly *assembly* file.
 

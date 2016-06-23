@@ -1,5 +1,5 @@
 # OperatorsFactory.HasPositiveInfinity(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Determines whether the type has positive infinity value.
 

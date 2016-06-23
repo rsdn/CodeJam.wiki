@@ -1,5 +1,5 @@
 # ArrayExtensions.Sort(*T*) Method (*T*[], Int32, Int32, IComparer(*T*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Sorts the elements in a range of elements in an <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> using the specified <a href="http://msdn2.microsoft.com/en-us/library/8ehhxeaf" target="_blank">IComparer(T)</a> generic interface.
 

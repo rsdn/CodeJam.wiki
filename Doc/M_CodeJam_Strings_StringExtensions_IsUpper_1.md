@@ -1,5 +1,5 @@
 # StringExtensions.IsUpper Method (String, Int32)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Indicates whether the character at the specified position in a specified string is categorized as a upper.
 

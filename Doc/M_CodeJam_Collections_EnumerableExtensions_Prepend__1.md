@@ -1,5 +1,5 @@
 # EnumerableExtensions.Prepend(*T*) Method (IEnumerable(*T*), *T*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Prepends specified *element* to the collection start.
 

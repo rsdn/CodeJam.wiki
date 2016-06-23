@@ -1,5 +1,5 @@
 # Disposable.Merge Method (IEnumerable(IDisposable))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Combine multiple <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a> instances into single one.
 

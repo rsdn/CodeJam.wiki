@@ -1,5 +1,5 @@
 # ValueTuple(*T1*, *T2*) Structure
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Represents a 2-tuple.
 

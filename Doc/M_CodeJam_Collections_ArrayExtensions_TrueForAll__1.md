@@ -1,5 +1,5 @@
 # ArrayExtensions.TrueForAll(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Determines whether every element in the array matches the conditions defined by the specified predicate.
 

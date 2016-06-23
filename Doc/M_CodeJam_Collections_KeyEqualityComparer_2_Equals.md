@@ -1,5 +1,5 @@
 # KeyEqualityComparer(*T*, *TKey*).Equals Method (*T*, *T*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Determines whether the specified objects are equal.
 

@@ -1,5 +1,5 @@
 # EnumerableExtensions.FirstOrDefault(*T*) Method (IEnumerable(*T*), *T*, Func(*T*, Boolean))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the first element of the sequence that satisfies a condition or a specified *defaultValue* if no such element is found.
 

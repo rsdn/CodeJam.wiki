@@ -1,5 +1,5 @@
 # EnumerableExtensions.MinBy(*TSource*) Method (IEnumerable(*TSource*), Func(*TSource*, Int64))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Invokes a *selector* on each element of a *source* and returns the item with minimum value.
 

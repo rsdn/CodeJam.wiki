@@ -1,5 +1,5 @@
 # CodeJam.Threading Namespace
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The CodeJam.Threading namespace contains classes related to multithreaded code.
 

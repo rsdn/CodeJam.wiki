@@ -1,5 +1,5 @@
 # InfoOf(*T*).Method(*TResult*) Method (Expression(Func(*T*, *TResult*)))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the method.
 

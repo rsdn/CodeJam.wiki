@@ -1,5 +1,5 @@
 # Option.Do(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Calls *someAction* if *option* has value, and *noneAction* otherwise.
 

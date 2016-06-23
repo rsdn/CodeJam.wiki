@@ -1,7 +1,4 @@
-# ServiceProviderHelper Class
- _**\[This is preliminary documentation and is subject to change.\]**_
-
-<a href="http://msdn2.microsoft.com/en-us/library/zbywf1tw" target="_blank">IServiceProvider</a> and <a href="T_CodeJam_Services_IServicePublisher">IServicePublisher</a> helper methods.
+# ServiceProviderHelper Class<a href="http://msdn2.microsoft.com/en-us/library/zbywf1tw" target="_blank">IServiceProvider</a> and <a href="T_CodeJam_Services_IServicePublisher">IServicePublisher</a> helper methods.
 
 
 ## Inheritance Hierarchy

@@ -1,7 +1,4 @@
-# StringExtensions Class
- _**\[This is preliminary documentation and is subject to change.\]**_
-
-<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a> class extensions.
+# StringExtensions Class<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a> class extensions.
 
 
 ## Inheritance Hierarchy

@@ -1,5 +1,5 @@
 # ValueOption(*T*) Constructor 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initializes a new instance to the specified value.
 

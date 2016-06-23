@@ -1,5 +1,5 @@
 # ComparerBuilder(*T*) Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Builds comparer functions and comparers.
 

@@ -1,5 +1,5 @@
 # MappingSchema Constructor (MappingSchema[])
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Create an instance of .
 

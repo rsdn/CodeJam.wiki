@@ -1,5 +1,5 @@
 # ReflectionExtensions.GetDefaultConstructor Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns default constructor.
 

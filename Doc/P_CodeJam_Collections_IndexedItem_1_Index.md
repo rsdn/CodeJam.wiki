@@ -1,5 +1,5 @@
 # IndexedItem(*T*).Index Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets the index of the element in a sequence.
 

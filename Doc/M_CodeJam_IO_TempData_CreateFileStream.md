@@ -1,5 +1,5 @@
 # TempData.CreateFileStream Method (FileAccess)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates stream and returns disposable handler.
 

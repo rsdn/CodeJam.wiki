@@ -1,5 +1,5 @@
 # MappingSchema.AddScalarType Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Adds scalar type and its default value.
 

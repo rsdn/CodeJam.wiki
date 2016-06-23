@@ -1,7 +1,4 @@
-# CharExtensions Class
- _**\[This is preliminary documentation and is subject to change.\]**_
-
-<a href="http://msdn2.microsoft.com/en-us/library/k493b04s" target="_blank">Char</a> structure extensions.
+# CharExtensions Class<a href="http://msdn2.microsoft.com/en-us/library/k493b04s" target="_blank">Char</a> structure extensions.
 
 
 ## Inheritance Hierarchy

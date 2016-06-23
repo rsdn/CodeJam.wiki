@@ -1,5 +1,5 @@
 # Fn(*T*).FalsePredicate Field
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The function that always returns false.
 

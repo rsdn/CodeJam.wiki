@@ -1,5 +1,5 @@
 # DisposableExtensions.DisposeAll Method (IEnumerable(IDisposable))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Invokes the dispose for each item in the *disposables*.
 

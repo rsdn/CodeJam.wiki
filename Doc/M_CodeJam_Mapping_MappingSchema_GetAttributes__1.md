@@ -1,5 +1,5 @@
 # MappingSchema.GetAttributes(*T*) Method (MemberInfo, Boolean)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns custom attributes applied to provided type member.
 

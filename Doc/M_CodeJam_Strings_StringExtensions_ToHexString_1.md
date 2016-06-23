@@ -1,5 +1,5 @@
 # StringExtensions.ToHexString Method (Byte[], String)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates hex representation of byte array.
 

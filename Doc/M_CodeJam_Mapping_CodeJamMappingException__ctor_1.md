@@ -1,5 +1,5 @@
 # CodeJamMappingException Constructor (Exception)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initializes a new instance of the <a href="T_CodeJam_Mapping_CodeJamMappingException">CodeJamMappingException</a> class with the specified InnerException property.
 

@@ -1,5 +1,5 @@
 # OperatorsFactory.SetFlagOperator(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Emits code for (value | flag) operator.
 

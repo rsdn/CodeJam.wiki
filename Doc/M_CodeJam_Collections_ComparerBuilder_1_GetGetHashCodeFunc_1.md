@@ -1,5 +1,5 @@
 # ComparerBuilder(*T*).GetGetHashCodeFunc Method (IEnumerable(MemberAccessor))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns GetHashCode function for provided members for type T to compare.
 

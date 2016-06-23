@@ -1,5 +1,5 @@
 # StringExtensions.ToBase64 Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Converts an array of bytes to its equivalent string representation that is encoded with base-64 digits. A parameter specifies whether to insert line breaks in the return value.
 

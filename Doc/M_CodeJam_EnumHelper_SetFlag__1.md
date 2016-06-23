@@ -1,5 +1,5 @@
 # EnumHelper.SetFlag(*TEnum*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Sets the flag.
 

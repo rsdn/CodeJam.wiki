@@ -1,5 +1,5 @@
 # MapValue Constructor 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates <a href="T_CodeJam_Mapping_MapValue">MapValue</a> instance.
 

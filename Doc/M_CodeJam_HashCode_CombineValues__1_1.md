@@ -1,5 +1,5 @@
 # HashCode.CombineValues(*T*) Method (*T*[])
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Combines hash codes.
 

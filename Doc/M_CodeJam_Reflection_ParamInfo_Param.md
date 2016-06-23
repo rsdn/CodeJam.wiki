@@ -1,5 +1,5 @@
 # ParamInfo.Param Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Initializes a new instance of the <a href="T_CodeJam_Reflection_ParamInfo">ParamInfo</a> class.
 

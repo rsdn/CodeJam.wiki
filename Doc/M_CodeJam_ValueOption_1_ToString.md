@@ -1,5 +1,5 @@
 # ValueOption(*T*).ToString Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the fully qualified type name of this instance.
 

@@ -1,5 +1,5 @@
 # Converter Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Provides data convertion functionality.
 

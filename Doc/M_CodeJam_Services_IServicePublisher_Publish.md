@@ -1,5 +1,5 @@
 # IServicePublisher.Publish Method (Type, Func(IServicePublisher, Object))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Publish service.
 

@@ -1,7 +1,4 @@
-# Array(*T*) Class
- _**\[This is preliminary documentation and is subject to change.\]**_
-
-<a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> type extensions.
+# Array(*T*) Class<a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> type extensions.
 
 
 ## Inheritance Hierarchy

@@ -1,5 +1,5 @@
 # EnumHelper.AreFlagsDefined(*TEnum*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Determines whether all bits of the flags combination are defined
 

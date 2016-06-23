@@ -1,5 +1,5 @@
 # EnumHelper.IsFlagMatch(*TEnum*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Determines whether any bit from specified flag is set.
 

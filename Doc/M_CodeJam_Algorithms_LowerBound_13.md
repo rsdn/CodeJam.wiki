@@ -1,5 +1,5 @@
 # Algorithms.LowerBound Method (IList(TimeSpan), TimeSpan, Int32)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the minimum index i in the range [startIndex, list.Count - 1] such that list[i] >= value or list.Count if no such i exists
 

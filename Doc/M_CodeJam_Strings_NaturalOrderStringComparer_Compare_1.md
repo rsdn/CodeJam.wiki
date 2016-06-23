@@ -1,5 +1,5 @@
 # NaturalOrderStringComparer.Compare Method (String, String, Boolean)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Compares two objects and returns a value indicating whether one is less than, equal to, or greater than the other.
 

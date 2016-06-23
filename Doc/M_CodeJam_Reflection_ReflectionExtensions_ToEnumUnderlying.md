@@ -1,5 +1,5 @@
 # ReflectionExtensions.ToEnumUnderlying Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the underlying type argument of the specified enum type.
 

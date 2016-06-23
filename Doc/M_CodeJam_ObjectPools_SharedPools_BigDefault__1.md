@@ -1,5 +1,5 @@
 # SharedPools.BigDefault(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The pool that uses default constructor with 100 elements pooled
 

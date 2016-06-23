@@ -1,5 +1,5 @@
 # SharedPoolExtensions.AllocateAndClear Method (ObjectPool(StringBuilder))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Allocates a <a href="http://msdn2.microsoft.com/en-us/library/y9sxk6fy" target="_blank">StringBuilder</a> and clears a wrapped <a href="http://msdn2.microsoft.com/en-us/library/y9sxk6fy" target="_blank">StringBuilder</a> instance.
 

@@ -1,5 +1,5 @@
 # StringExtensions.FormatWith Method (String, Object)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Replaces one or more format items in a specified string with the string representation of a specified object.
 

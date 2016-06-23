@@ -1,5 +1,5 @@
 # Algorithms.UpperBound Method (IList(DateTime), DateTime, Int32, Int32)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the minimum index i in the range [startIndex, endIndex - 1] such that list[i] > value or endIndex if no such i exists
 

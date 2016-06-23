@@ -1,5 +1,5 @@
 # StringExtensions.ToBytes Method (String)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Encodes all the characters in the specified string into a sequence of bytes using UTF-8 encoding.
 

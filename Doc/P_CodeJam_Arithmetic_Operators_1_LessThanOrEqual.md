@@ -1,5 +1,5 @@
 # Operators(*T*).LessThanOrEqual Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 LessThanOrEqual operator.
 

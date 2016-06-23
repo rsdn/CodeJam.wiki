@@ -1,5 +1,5 @@
 # ArrayExtensions.Sort(*T*) Method (*T*[])
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Sorts the elements in an entire <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> using the <a href="http://msdn2.microsoft.com/en-us/library/4d7sx9hd" target="_blank">IComparable(T)</a> generic interface implementation of each element of the <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a>.
 

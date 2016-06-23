@@ -1,5 +1,5 @@
 # ValueTuple.Create(*T1*, *T2*) Method (*T1*, *T2*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates a new 2-tuple.
 

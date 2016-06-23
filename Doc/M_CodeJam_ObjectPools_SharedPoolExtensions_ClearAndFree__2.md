@@ -1,5 +1,5 @@
 # SharedPoolExtensions.ClearAndFree(*TKey*, *TValue*) Method (ObjectPool(Dictionary(*TKey*, *TValue*)), Dictionary(*TKey*, *TValue*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Clears and returns objects to the pool.
 

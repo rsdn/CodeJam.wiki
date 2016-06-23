@@ -1,5 +1,5 @@
 # ParallelExtensions.RunInParallel(*TSource*, *TTarget*) Method (IEnumerable(*TSource*), Int32, Func(*TSource*, *TTarget*), Action(*TTarget*), String)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Implements Provider-Consumer pattern.
 

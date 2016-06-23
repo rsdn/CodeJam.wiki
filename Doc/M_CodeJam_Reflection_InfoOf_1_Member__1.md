@@ -1,5 +1,5 @@
 # InfoOf(*T*).Member(*TValue*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the property or field.
 

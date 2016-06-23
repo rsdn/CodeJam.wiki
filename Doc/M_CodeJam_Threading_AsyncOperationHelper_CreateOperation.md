@@ -1,5 +1,5 @@
 # AsyncOperationHelper.CreateOperation Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns an <a href="http://msdn2.microsoft.com/en-us/library/a0c2kc7s" target="_blank">AsyncOperation</a> for tracking the duration of a particular asynchronous operation.
 

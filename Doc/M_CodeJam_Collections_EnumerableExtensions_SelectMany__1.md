@@ -1,5 +1,5 @@
 # EnumerableExtensions.SelectMany(*TSource*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Projects each element of a sequence to an <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable(T)</a> and flattens the resulting sequences into one sequence.
 

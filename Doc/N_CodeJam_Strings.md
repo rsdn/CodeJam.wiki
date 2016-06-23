@@ -1,5 +1,5 @@
 # CodeJam.Strings Namespace
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The CodeJam.Strings namespace contains types for <a href="http://msdn2.microsoft.com/en-us/library/k493b04s" target="_blank">Char</a> and <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a> manipulation.
 

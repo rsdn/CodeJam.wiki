@@ -1,5 +1,5 @@
 # MapperBuilder(*TFrom*, *TTo*).SetDeepCopy Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 If true, performs deep copy.
 

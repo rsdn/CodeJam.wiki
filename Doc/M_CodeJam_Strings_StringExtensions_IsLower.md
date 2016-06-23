@@ -1,5 +1,5 @@
 # StringExtensions.IsLower Method (String)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Indicates whether all characters in a specified string is categorized as a lower.
 

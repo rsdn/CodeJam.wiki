@@ -1,5 +1,5 @@
 # ReflectionExtensions.IsNullableEnum Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Checks if *type* is nullable enum type.
 

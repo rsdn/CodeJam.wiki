@@ -1,5 +1,5 @@
 # Code.ValidIndexPair Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Assertion for from-to index pair
 

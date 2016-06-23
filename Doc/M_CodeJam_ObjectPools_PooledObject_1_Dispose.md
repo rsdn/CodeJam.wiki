@@ -1,5 +1,5 @@
 # PooledObject(*T*).Dispose Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns object to the pool.
 

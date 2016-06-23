@@ -1,5 +1,5 @@
 # IOption(*T*) Properties
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_IOption_1">IOption(T)</a> generic type exposes the following members.
 

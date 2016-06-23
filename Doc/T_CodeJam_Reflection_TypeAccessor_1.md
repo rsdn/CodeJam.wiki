@@ -1,5 +1,5 @@
 # TypeAccessor(*T*) Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Provides fast access to type and its members.
 

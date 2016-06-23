@@ -1,5 +1,5 @@
 # ArrayExtensions.FindLast(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Searches for an element that matches the conditions defined by the specified predicate, and returns the last occurrence within the entire <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a>.
 

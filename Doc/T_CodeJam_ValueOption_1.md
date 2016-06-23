@@ -1,5 +1,5 @@
 # ValueOption(*T*) Structure
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Represents a value type that can be assigned null.
 

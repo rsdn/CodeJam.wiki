@@ -1,5 +1,5 @@
 # Operators(*T*).Xor Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Xor operator.
 

@@ -1,5 +1,5 @@
 # ObjectPool(*T*).ForgetTrackedObject Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Removes an object from leak tracking. This is called when an object is returned to the pool. It may also be explicitly called if an object allocated from the pool is intentionally not being returned to the pool. This can be of use with pooled arrays if the consumer wants to return a larger array to the pool than was originally allocated.
 

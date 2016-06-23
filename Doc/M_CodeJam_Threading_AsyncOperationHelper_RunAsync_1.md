@@ -1,5 +1,5 @@
 # AsyncOperationHelper.RunAsync Method (Action(AsyncOperation), Action)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Gets thread from pool and run *runner* inside it.
 

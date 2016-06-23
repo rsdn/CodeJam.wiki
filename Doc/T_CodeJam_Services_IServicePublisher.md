@@ -1,5 +1,5 @@
 # IServicePublisher Interface
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Service publisher interface.
 

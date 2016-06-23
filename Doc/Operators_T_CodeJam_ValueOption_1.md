@@ -1,5 +1,5 @@
 # ValueOption(*T*) Operators and Type Conversions
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_ValueOption_1">ValueOption(T)</a> generic type exposes the following members.
 

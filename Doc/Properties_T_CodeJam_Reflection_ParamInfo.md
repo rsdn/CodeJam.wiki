@@ -1,5 +1,5 @@
 # ParamInfo Properties
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_Reflection_ParamInfo">ParamInfo</a> type exposes the following members.
 

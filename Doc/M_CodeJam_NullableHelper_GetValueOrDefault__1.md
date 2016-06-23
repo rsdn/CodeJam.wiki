@@ -1,5 +1,5 @@
 # NullableHelper.GetValueOrDefault(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Retrieves the value of the current <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">Nullable(T)</a> object, or value returned by factory.
 

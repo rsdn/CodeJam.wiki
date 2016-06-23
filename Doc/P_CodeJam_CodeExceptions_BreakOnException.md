@@ -1,5 +1,5 @@
 # CodeExceptions.BreakOnException Property 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 If true, breaks execution if debugger is attached and assertion is failed. Enabled by default.
 

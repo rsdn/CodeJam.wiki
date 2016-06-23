@@ -1,5 +1,5 @@
 # Fn Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Helper methods for <a href="M_CodeJam_Fn_Func__1">Func(TResult)(Func(TResult))</a> and  delegates.
 

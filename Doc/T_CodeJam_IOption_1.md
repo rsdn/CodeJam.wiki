@@ -1,7 +1,4 @@
-# IOption(*T*) Interface
- _**\[This is preliminary documentation and is subject to change.\]**_
-
-<a href="T_CodeJam_Option_1">Option(T)</a> and <a href="T_CodeJam_ValueOption_1">ValueOption(T)</a> common interface.
+# IOption(*T*) Interface<a href="T_CodeJam_Option_1">Option(T)</a> and <a href="T_CodeJam_ValueOption_1">ValueOption(T)</a> common interface.
 
 **Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 

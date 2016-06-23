@@ -1,5 +1,5 @@
 # StringExtensions.NotNullNorWhiteSpace Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns true if argument is not null nor whitespace.
 

@@ -1,5 +1,5 @@
 # Lazy Class
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Helper methods for <a href="http://msdn2.microsoft.com/en-us/library/dd642331" target="_blank">Lazy(T)</a> class.
 

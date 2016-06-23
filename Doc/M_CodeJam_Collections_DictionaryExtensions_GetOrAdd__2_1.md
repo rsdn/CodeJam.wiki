@@ -1,5 +1,5 @@
 # DictionaryExtensions.GetOrAdd(*TKey*, *TValue*) Method (IDictionary(*TKey*, *TValue*), *TKey*, Func(*TKey*, *TValue*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Adds a key/value pair to the <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">IDictionary(TKey, TValue)</a> if the key does not already exist.
 

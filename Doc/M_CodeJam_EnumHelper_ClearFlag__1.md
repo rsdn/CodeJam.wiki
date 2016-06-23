@@ -1,5 +1,5 @@
 # EnumHelper.ClearFlag(*TEnum*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Clears the flag.
 

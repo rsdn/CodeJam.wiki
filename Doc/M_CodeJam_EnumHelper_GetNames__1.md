@@ -1,5 +1,5 @@
 # EnumHelper.GetNames(*TEnum*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Retrieves an array of the names of the constants in a specified enumeration.
 

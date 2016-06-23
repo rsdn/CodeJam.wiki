@@ -1,5 +1,5 @@
 # ValueTuple(*T1*, *T2*) Properties
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_ValueTuple_2">ValueTuple(T1, T2)</a> generic type exposes the following members.
 

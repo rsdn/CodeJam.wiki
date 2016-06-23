@@ -1,5 +1,5 @@
 # Expr.Func(*T1*, *T2*, *T3*, *TResult*) Method (Expression(Func(*T1*, *T2*, *T3*, *TResult*)))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Helper for type inference from the lambda expression.
 

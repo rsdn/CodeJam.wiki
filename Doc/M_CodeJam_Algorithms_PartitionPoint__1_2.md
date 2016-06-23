@@ -1,5 +1,5 @@
 # Algorithms.PartitionPoint(*T*) Method (IList(*T*), Predicate(*T*))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns the index i in the range [0, list.Count - 1] such that predicate(list[j]) = true for j < i and predicate(list[k]) = false for k >= i or list.Count if no such i exists 
 

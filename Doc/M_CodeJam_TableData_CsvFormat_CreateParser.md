@@ -1,5 +1,5 @@
 # CsvFormat.CreateParser Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Creates RFC4180 compliant CSV parser.
 

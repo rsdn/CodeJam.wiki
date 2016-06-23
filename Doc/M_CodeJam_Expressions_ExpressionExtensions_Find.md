@@ -1,5 +1,5 @@
 # ExpressionExtensions.Find Method (Expression, Func(Expression, Boolean))
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Finds and expression in expression tree.
 

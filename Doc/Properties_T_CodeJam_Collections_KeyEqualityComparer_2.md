@@ -1,5 +1,5 @@
 # KeyEqualityComparer(*T*, *TKey*) Properties
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 The <a href="T_CodeJam_Collections_KeyEqualityComparer_2">KeyEqualityComparer(T, TKey)</a> generic type exposes the following members.
 

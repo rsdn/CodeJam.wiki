@@ -1,5 +1,5 @@
 # ComparerBuilder(*T*).GetEqualityComparer Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Returns implementations of the <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">IEqualityComparer(T)</a> generic interface based on object public members equality.
 

@@ -1,5 +1,5 @@
 # EnumerableExtensions.WithIndex(*T*) Method 
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Associates an index to each element of the source sequence.
 

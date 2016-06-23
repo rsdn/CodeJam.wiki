@@ -1,5 +1,5 @@
 # EnumHelper.TryParse(*TEnum*) Method (String, *TEnum*)
- _**\[This is preliminary documentation and is subject to change.\]**_
+ 
 
 Try to parse the enum value.
 
