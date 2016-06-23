@@ -1,0 +1,60 @@
+# EnumerableExtensions.TopoSort(*T*, *TKey*) Method (IEnumerable(*T*), Func(*T*, IEnumerable(*T*)), Func(*T*, *TKey*), IEqualityComparer(*TKey*))
+ _**\[This is preliminary documentation and is subject to change.\]**_
+
+Performs topological sort on *source*.
+
+**Namespace:**&nbsp;<a href="N_CodeJam_Collections">CodeJam.Collections</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static IEnumerable<T> TopoSort<T, TKey>(
+	this IEnumerable<T> source,
+	Func<T, IEnumerable<T>> dependsOnGetter,
+	Func<T, TKey> keySelector,
+	IEqualityComparer<TKey> keyComparer
+)
+
+```
+
+**VB**<br />
+``` VB
+<ExtensionAttribute>
+Public Shared Function TopoSort(Of T, TKey) ( 
+	source As IEnumerable(Of T),
+	dependsOnGetter As Func(Of T, IEnumerable(Of T)),
+	keySelector As Func(Of T, TKey),
+	keyComparer As IEqualityComparer(Of TKey)
+) As IEnumerable(Of T)
+```
+
+**F#**<br />
+``` F#
+[<ExtensionAttribute>]
+static member TopoSort : 
+        source : IEnumerable<'T> * 
+        dependsOnGetter : Func<'T, IEnumerable<'T>> * 
+        keySelector : Func<'T, 'TKey> * 
+        keyComparer : IEqualityComparer<'TKey> -> IEnumerable<'T> 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>source</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">System.Collections.Generic.IEnumerable</a>(*T*)<br />Collection to sort.</dd><dt>dependsOnGetter</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(*T*, <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a>(*T*))<br />Function that returns items dependent on specified item.</dd><dt>keySelector</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(*T*, *TKey*)<br />Function that returns an item key, wich is used to compare.</dd><dt>keyComparer</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">System.Collections.Generic.IEqualityComparer</a>(*TKey*)<br />Equality comparer for item comparison</dd></dl>
+
+#### Type Parameters
+&nbsp;<dl><dt>T</dt><dd /><dt>TKey</dt><dd /></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a>(*T*)<br />Topologically sorted list of items in *source*.
+
+#### Usage Note
+In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a>(*T*). When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_Collections_EnumerableExtensions">EnumerableExtensions Class</a><br /><a href="Overload_CodeJam_Collections_EnumerableExtensions_TopoSort">TopoSort Overload</a><br /><a href="N_CodeJam_Collections">CodeJam.Collections Namespace</a><br />

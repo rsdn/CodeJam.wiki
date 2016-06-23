@@ -20,16 +20,19 @@ Public ReadOnly Property Value As T
 
 **F#**<br />
 ``` F#
-member Value : 'T with get
-
+abstract Value : 'T with get
+override Value : 'T with get
 ```
 
 
 #### Property Value
 Type: <a href="T_CodeJam_Option_1">*T*</a>
 
+#### Implements
+<a href="P_CodeJam_IOption_1_Value">IOption(T).Value</a><br />
+
 ## See Also
 
 
 #### Reference
-<a href="T_CodeJam_Option_1">Option(T) Structure</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />
+<a href="T_CodeJam_Option_1">Option(T) Class</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

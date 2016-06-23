@@ -1,0 +1,61 @@
+# EnumHelper Class
+ _**\[This is preliminary documentation and is subject to change.\]**_
+
+Extension methods for Enum types
+
+
+## Inheritance Hierarchy
+<a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;CodeJam.EnumHelper<br />
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static class EnumHelper
+```
+
+**VB**<br />
+``` VB
+<ExtensionAttribute>
+Public NotInheritable Class EnumHelper
+```
+
+**F#**<br />
+``` F#
+[<AbstractClassAttribute>]
+[<SealedAttribute>]
+[<ExtensionAttribute>]
+type EnumHelper =  class end
+```
+
+The EnumHelper type exposes the following members.
+
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_AreFlagsDefined__1">AreFlagsDefined(TEnum)</a></td><td>
+Determines whether all bits of the flags combination are defined</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_ClearFlag__1">ClearFlag(TEnum)</a></td><td>
+Clears the flag.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_GetFlagsMask__1">GetFlagsMask(TEnum)</a></td><td>
+Returns a combination of all flags declared in the enum.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_GetName__1">GetName(TEnum)</a></td><td>
+Returns the name of the enum value.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_GetNames__1">GetNames(TEnum)</a></td><td>
+Retrieves an array of the names of the constants in a specified enumeration.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_GetNameValues__1">GetNameValues(TEnum)</a></td><td>
+Returns a dictionary containing the enum names and their values.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_GetValues__1">GetValues(TEnum)</a></td><td>
+Retrieves an array of the values of the constants in a specified enumeration.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_IsDefined__1">IsDefined(TEnum)</a></td><td>
+Determines whether the specified value is defined</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_IsFlagMatch__1">IsFlagMatch(TEnum)</a></td><td>
+Determines whether any bit from specified flag is set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_IsFlagNotMatch__1">IsFlagNotMatch(TEnum)</a></td><td>
+Determines whether any bit from specified flag is not set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_IsFlagNotSet__1">IsFlagNotSet(TEnum)</a></td><td>
+Determines whether the specified flag is not set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_IsFlagsEnum__1">IsFlagsEnum(TEnum)</a></td><td>
+Determines whether the enum has flags modifier.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_IsFlagSet__1">IsFlagSet(TEnum)</a></td><td>
+Determines whether the specified flag is set.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_Parse__1">Parse(TEnum)</a></td><td>
+Parse the enum value.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_SetFlag__1">SetFlag(TEnum)</a></td><td>
+Sets the flag.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_TryParse__1">TryParse(TEnum)(String, Boolean)</a></td><td>
+Try to parse the enum value.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_TryParse__1_2">TryParse(TEnum)(String, TEnum)</a></td><td>
+Try to parse the enum value.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_EnumHelper_TryParse__1_1">TryParse(TEnum)(String, Boolean, TEnum)</a></td><td>
+Try to parse the enum value.</td></tr></table>&nbsp;
+<a href="#enumhelper-class">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="N_CodeJam">CodeJam Namespace</a><br />

@@ -1,7 +1,7 @@
 # Option(*T*) Constructor 
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-Initializes a new instance to the specified value.
+Initializes a new instance of the <a href="T_CodeJam_Option_1">Option(T)</a> class
 
 **Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 
@@ -9,30 +9,22 @@ Initializes a new instance to the specified value.
 
 **C#**<br />
 ``` C#
-public Option(
-	T value
-)
+protected Option()
 ```
 
 **VB**<br />
 ``` VB
-Public Sub New ( 
-	value As T
-)
+Protected Sub New
 ```
 
 **F#**<br />
 ``` F#
-new : 
-        value : 'T -> Option
+new : unit -> Option
 ```
 
-
-#### Parameters
-&nbsp;<dl><dt>value</dt><dd>Type: <a href="T_CodeJam_Option_1">*T*</a><br />The value.</dd></dl>
 
 ## See Also
 
 
 #### Reference
-<a href="T_CodeJam_Option_1">Option(T) Structure</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />
+<a href="T_CodeJam_Option_1">Option(T) Class</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

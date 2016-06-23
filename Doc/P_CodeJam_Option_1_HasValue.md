@@ -20,16 +20,19 @@ Public ReadOnly Property HasValue As Boolean
 
 **F#**<br />
 ``` F#
-member HasValue : bool with get
-
+abstract HasValue : bool with get
+override HasValue : bool with get
 ```
 
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a>
 
+#### Implements
+<a href="P_CodeJam_IOption_1_HasValue">IOption(T).HasValue</a><br />
+
 ## See Also
 
 
 #### Reference
-<a href="T_CodeJam_Option_1">Option(T) Structure</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />
+<a href="T_CodeJam_Option_1">Option(T) Class</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

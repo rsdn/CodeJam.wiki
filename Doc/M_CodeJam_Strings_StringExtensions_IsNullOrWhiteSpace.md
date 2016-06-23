@@ -1,7 +1,7 @@
 # StringExtensions.IsNullOrWhiteSpace Method 
  _**\[This is preliminary documentation and is subject to change.\]**_
 
-Infix form of <a href="http://msdn2.microsoft.com/en-us/library/dd992422" target="_blank">IsNullOrWhiteSpace(String)</a>.
+Infix form of string.IsNullOrWhiteSpace.
 
 **Namespace:**&nbsp;<a href="N_CodeJam_Strings">CodeJam.Strings</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
 

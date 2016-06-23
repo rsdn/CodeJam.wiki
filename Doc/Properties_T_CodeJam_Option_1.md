@@ -6,6 +6,8 @@ The <a href="T_CodeJam_Option_1">Option(T)</a> generic type exposes the followin
 
 ## Properties
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_Option_1_HasValue">HasValue</a></td><td>
+Gets a value indicating whether the current object has a value.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_Option_1_IsNone">IsNone</a></td><td>
+Gets a value indicating whether the current object does not have a value.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_Option_1_IsSome">IsSome</a></td><td>
 Gets a value indicating whether the current object has a value.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_Option_1_Value">Value</a></td><td>
 Gets the value of the current object.</td></tr></table>&nbsp;
 <a href="#option(*t*)-properties">Back to Top</a>
@@ -14,4 +16,4 @@ Gets the value of the current object.</td></tr></table>&nbsp;
 
 
 #### Reference
-<a href="T_CodeJam_Option_1">Option(T) Structure</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />
+<a href="T_CodeJam_Option_1">Option(T) Class</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

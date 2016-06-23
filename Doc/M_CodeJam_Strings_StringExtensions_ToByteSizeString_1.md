@@ -1,4 +1,4 @@
-# StringExtensions.ToByteSizeString Method (Int64, IFormatProvider)
+# StringExtensions.ToByteSizeString Method (Int32, IFormatProvider)
  _**\[This is preliminary documentation and is subject to change.\]**_
 
 Returns size in bytes string representation.
@@ -10,7 +10,7 @@ Returns size in bytes string representation.
 **C#**<br />
 ``` C#
 public static string ToByteSizeString(
-	this long value,
+	this int value,
 	IFormatProvider provider
 )
 ```
@@ -19,7 +19,7 @@ public static string ToByteSizeString(
 ``` VB
 <ExtensionAttribute>
 Public Shared Function ToByteSizeString ( 
-	value As Long,
+	value As Integer,
 	provider As IFormatProvider
 ) As String
 ```
@@ -28,20 +28,20 @@ Public Shared Function ToByteSizeString (
 ``` F#
 [<ExtensionAttribute>]
 static member ToByteSizeString : 
-        value : int64 * 
+        value : int * 
         provider : IFormatProvider -> string 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/6yy583ek" target="_blank">System.Int64</a><br />Value to represent.</dd><dt>provider</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/efh2ww9y" target="_blank">System.IFormatProvider</a><br />Format provider for number part of value</dd></dl>
+&nbsp;<dl><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />Value to represent.</dd><dt>provider</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/efh2ww9y" target="_blank">System.IFormatProvider</a><br />Format provider for number part of value</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />Value as size in bytes
 
 #### Usage Note
-In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/6yy583ek" target="_blank">Int64</a>. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
+In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
 
 ## See Also
 

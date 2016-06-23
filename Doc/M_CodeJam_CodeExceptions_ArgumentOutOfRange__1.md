@@ -40,7 +40,7 @@ static member ArgumentOutOfRange :
 
 
 #### Parameters
-&nbsp;<dl><dt>argumentName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Name of the argument.</dd><dt>value</dt><dd>Type: *T*<br />The value.</dd><dt>fromValue</dt><dd>Type: *T*<br />From value.</dd><dt>toValue</dt><dd>Type: *T*<br />To value.</dd></dl>
+&nbsp;<dl><dt>argumentName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Name of the argument.</dd><dt>value</dt><dd>Type: *T*<br />The value.</dd><dt>fromValue</dt><dd>Type: *T*<br />From value (inclusive).</dd><dt>toValue</dt><dd>Type: *T*<br />To value (inclusive).</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd /></dl>
