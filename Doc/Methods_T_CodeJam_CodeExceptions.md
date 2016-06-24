@@ -6,7 +6,8 @@ The <a href="T_CodeJam_CodeExceptions">CodeExceptions</a> type exposes the follo
 
 ## Methods
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_Argument">Argument</a></td><td>
-Creates</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_ArgumentNull">ArgumentNull</a></td><td>
+Creates</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_ArgumentItemNull">ArgumentItemNull</a></td><td>
+Creates .</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_ArgumentNull">ArgumentNull</a></td><td>
 Creates .</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_ArgumentNullOrEmpty">ArgumentNullOrEmpty</a></td><td>
 Creates  for empty string</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_ArgumentNullOrWhiteSpace">ArgumentNullOrWhiteSpace</a></td><td>
 Creates  for empty (or whitespace) string</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_CodeExceptions_ArgumentOutOfRange">ArgumentOutOfRange(String, Int32, Int32, Int32)</a></td><td>
