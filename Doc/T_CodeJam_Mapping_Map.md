@@ -36,7 +36,8 @@ Returns a mapper to map an object of <i>TFrom</i> type to an object of <i>TTo</i
 
 ## Examples
 This example shows how to map one object to another. 
-```
+**C#**<br />
+``` C#
 using System;
 
 using CodeJam.Expressions;
