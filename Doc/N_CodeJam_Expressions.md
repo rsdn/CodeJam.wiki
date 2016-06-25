@@ -1,7 +1,7 @@
 # CodeJam.Expressions Namespace
  
 
-\[Missing <summary> documentation for "N:CodeJam.Expressions"\]
+The CodeJam.Expressions namespace contains <a href="http://msdn2.microsoft.com/en-us/library/bb356138" target="_blank">Expression</a> related functionality.
 
 
 ## Classes

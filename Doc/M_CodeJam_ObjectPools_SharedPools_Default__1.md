@@ -30,7 +30,7 @@ static member Default : unit -> ObjectPool<'T>  when 'T : not struct, new()
 &nbsp;<dl><dt>T</dt><dd /></dl>
 
 #### Return Value
-Type: <a href="T_CodeJam_ObjectPools_ObjectPool_1">ObjectPool</a>(*T*)<br />\[Missing <returns> documentation for "M:CodeJam.ObjectPools.SharedPools.Default``1"\]
+Type: <a href="T_CodeJam_ObjectPools_ObjectPool_1">ObjectPool</a>(*T*)<br /><a href="T_CodeJam_ObjectPools_ObjectPool_1">ObjectPool(T)</a> instance.
 
 ## See Also
 

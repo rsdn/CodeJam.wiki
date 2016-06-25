@@ -30,7 +30,7 @@ member Free :
 
 
 #### Parameters
-&nbsp;<dl><dt>obj</dt><dd>Type: <a href="T_CodeJam_ObjectPools_ObjectPool_1">*T*</a><br />\[Missing <param name="obj"/> documentation for "M:CodeJam.ObjectPools.ObjectPool`1.Free(`0)"\]</dd></dl>
+&nbsp;<dl><dt>obj</dt><dd>Type: <a href="T_CodeJam_ObjectPools_ObjectPool_1">*T*</a><br />The object</dd></dl>
 
 ## Remarks
 Search strategy is a simple linear probing which is chosen for it cache-friendliness. Note that Free will try to store recycled objects close to the start thus statistically reducing how far we will typically search in Allocate.

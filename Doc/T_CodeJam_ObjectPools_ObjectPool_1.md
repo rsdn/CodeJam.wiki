@@ -34,8 +34,8 @@ The ObjectPool(T) type exposes the following members.
 
 
 ## Constructors
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_ObjectPools_ObjectPool_1__ctor">ObjectPool(T)(ObjectPool(T).Factory)</a></td><td>
-Initializes a new instance of the ObjectPool(T) class.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_ObjectPools_ObjectPool_1__ctor_1">ObjectPool(T)(ObjectPool(T).Factory, Int32)</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_ObjectPools_ObjectPool_1__ctor">ObjectPool(T)(Func(T))</a></td><td>
+Initializes a new instance of the ObjectPool(T) class.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_ObjectPools_ObjectPool_1__ctor_1">ObjectPool(T)(Func(T), Int32)</a></td><td>
 Initializes a new instance of the ObjectPool(T) class with the specified pool size.</td></tr></table>&nbsp;
 <a href="#objectpool(*t*)-class">Back to Top</a>
 
@@ -45,8 +45,7 @@ Produces an instance.</td></tr><tr><td>![Public method](media/pubmethod.gif "Pub
 Determines whether the specified object is equal to the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/4k87zsw7" target="_blank">Finalize</a></td><td>
 Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.
- (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_ObjectPools_ObjectPool_1_ForgetTrackedObject">ForgetTrackedObject</a></td><td>
-Removes an object from leak tracking. This is called when an object is returned to the pool. It may also be explicitly called if an object allocated from the pool is intentionally not being returned to the pool. This can be of use with pooled arrays if the consumer wants to return a larger array to the pool than was originally allocated.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_ObjectPools_ObjectPool_1_Free">Free</a></td><td>
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_ObjectPools_ObjectPool_1_Free">Free</a></td><td>
 Returns objects to the pool.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/zdee4b3y" target="_blank">GetHashCode</a></td><td>
 Serves as the default hash function.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/dfwy45w9" target="_blank">GetType</a></td><td>

@@ -1,4 +1,4 @@
-# ObjectPool(*T*) Constructor (ObjectPool(*T*).Factory, Int32)
+# ObjectPool(*T*) Constructor (Func(*T*), Int32)
  
 
 Initializes a new instance of the <a href="T_CodeJam_ObjectPools_ObjectPool_1">ObjectPool(T)</a> class with the specified pool size.
@@ -10,7 +10,7 @@ Initializes a new instance of the <a href="T_CodeJam_ObjectPools_ObjectPool_1">O
 **C#**<br />
 ``` C#
 public ObjectPool(
-	ObjectPool(T).Factory factory,
+	Func<T> factory,
 	int size
 )
 ```
@@ -18,7 +18,7 @@ public ObjectPool(
 **VB**<br />
 ``` VB
 Public Sub New ( 
-	factory As ObjectPool(T).Factory,
+	factory As Func(Of T),
 	size As Integer
 )
 ```
@@ -26,13 +26,13 @@ Public Sub New (
 **F#**<br />
 ``` F#
 new : 
-        factory : ObjectPool(T).Factory * 
+        factory : Func<'T> * 
         size : int -> ObjectPool
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>factory</dt><dd>Type: <a href="T_CodeJam_ObjectPools_ObjectPool_1_Factory">CodeJam.ObjectPools.ObjectPool(T).Factory</a><br />The instance factory.</dd><dt>size</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The pool size.</dd></dl>
+&nbsp;<dl><dt>factory</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">System.Func</a>(<a href="T_CodeJam_ObjectPools_ObjectPool_1">*T*</a>)<br />The instance factory.</dd><dt>size</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The pool size.</dd></dl>
 
 ## See Also
 

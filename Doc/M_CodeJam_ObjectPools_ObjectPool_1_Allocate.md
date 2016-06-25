@@ -25,7 +25,7 @@ member Allocate : unit -> 'T
 
 
 #### Return Value
-Type: <a href="T_CodeJam_ObjectPools_ObjectPool_1">*T*</a><br />\[Missing <returns> documentation for "M:CodeJam.ObjectPools.ObjectPool`1.Allocate"\]
+Type: <a href="T_CodeJam_ObjectPools_ObjectPool_1">*T*</a><br />Allocated instance.
 
 ## Remarks
 Search strategy is a simple linear probing which is chosen for it cache-friendliness. Note that Free will try to store recycled objects close to the start thus statistically reducing how far we will typically search.

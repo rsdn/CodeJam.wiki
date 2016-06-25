@@ -1,7 +1,11 @@
 # CodeJam Namespace
  
 
-\[Missing <summary> documentation for "N:CodeJam"\]
+
+The CodeJam namespace contains classes that contains commonly-used functionality.
+
+Classes also provide some useful algorithms, common assertion methods, helpers for <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a>, useful <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">Func(TResult)</a> instances.
+
 
 
 ## Classes

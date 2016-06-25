@@ -1,4 +1,4 @@
-# ObjectPool(*T*) Constructor (ObjectPool(*T*).Factory)
+# ObjectPool(*T*) Constructor (Func(*T*))
  
 
 Initializes a new instance of the <a href="T_CodeJam_ObjectPools_ObjectPool_1">ObjectPool(T)</a> class.
@@ -10,26 +10,26 @@ Initializes a new instance of the <a href="T_CodeJam_ObjectPools_ObjectPool_1">O
 **C#**<br />
 ``` C#
 public ObjectPool(
-	ObjectPool(T).Factory factory
+	Func<T> factory
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Sub New ( 
-	factory As ObjectPool(T).Factory
+	factory As Func(Of T)
 )
 ```
 
 **F#**<br />
 ``` F#
 new : 
-        factory : ObjectPool(T).Factory -> ObjectPool
+        factory : Func<'T> -> ObjectPool
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>factory</dt><dd>Type: <a href="T_CodeJam_ObjectPools_ObjectPool_1_Factory">CodeJam.ObjectPools.ObjectPool(T).Factory</a><br />The instance factory.</dd></dl>
+&nbsp;<dl><dt>factory</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">System.Func</a>(<a href="T_CodeJam_ObjectPools_ObjectPool_1">*T*</a>)<br />The instance factory.</dd></dl>
 
 ## See Also
 

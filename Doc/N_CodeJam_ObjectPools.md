@@ -1,7 +1,7 @@
 # CodeJam.ObjectPools Namespace
  
 
-\[Missing <summary> documentation for "N:CodeJam.ObjectPools"\]
+The <a href="N_CodeJam_IO">CodeJam.IO</a> namespace object pool implementation classes.
 
 
 ## Classes
@@ -12,7 +12,4 @@ Shared object pool for roslyn Use this shared pool if only concern is reducing o
 
 ## Structures
 &nbsp;<table><tr><th></th><th>Structure</th><th>Description</th></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_ObjectPools_PooledObject_1">PooledObject(T)</a></td><td>
-The RAII object to automatically release pooled object when its owning pool.</td></tr></table>
-
-## Delegates
-&nbsp;<table><tr><th></th><th>Delegate</th><th>Description</th></tr><tr><td>![Public delegate](media/pubdelegate.gif "Public delegate")</td><td><a href="T_CodeJam_ObjectPools_ObjectPool_1_Factory">ObjectPool(T).Factory</a></td><td /></tr></table>&nbsp;
+The RAII object to automatically release pooled object when its owning pool.</td></tr></table>&nbsp;
