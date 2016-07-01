@@ -3,7 +3,7 @@
 
 Tranforms original expression.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Expressions">CodeJam.Expressions</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Expressions">CodeJam.Expressions</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
 
 ## Syntax
 
@@ -43,7 +43,7 @@ static member Transform :
 &nbsp;<dl><dt>T</dt><dd /></dl>
 
 #### Return Value
-Type: *T*<br />\[Missing <returns> documentation for "M:CodeJam.Expressions.ExpressionExtensions.Transform``1(``0,System.Func{System.Linq.Expressions.Expression,System.Linq.Expressions.Expression})"\]
+Type: *T*<br />Modified expression.
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type . When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.

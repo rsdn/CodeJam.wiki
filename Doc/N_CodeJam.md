@@ -20,7 +20,9 @@ Extension methods for Enum types</td></tr><tr><td>![Public class](media/pubclass
 The <a href="http://msdn2.microsoft.com/en-us/library/c18k6c59" target="_blank">Exception</a> class extensions.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Fn">Fn</a></td><td>
 Helper methods for <a href="M_CodeJam_Fn_Func__1">Func(TResult)(Func(TResult))</a> and  delegates.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Fn_1">Fn(T)</a></td><td>
 Helper methods for <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">Func(TResult)</a></td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_HashCode">HashCode</a></td><td>
-Hash code helper methods.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Lazy">Lazy</a></td><td>
+Hash code helper methods.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_HGlobal">HGlobal</a></td><td>
+Wraps Mashal.AllocHGlobal and Marshal.FreeHGlobal.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_HGlobal_1">HGlobal(T)</a></td><td>
+Wraps Mashal.AllocHGlobal and Marshal.FreeHGlobal using generic.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Lazy">Lazy</a></td><td>
 Helper methods for <a href="http://msdn2.microsoft.com/en-us/library/dd642331" target="_blank">Lazy(T)</a> class.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Memory">Memory</a></td><td>
 The utility class for working with arrays of primitive types.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_NullableHelper">NullableHelper</a></td><td>
 Helper method for nullable types.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Option">Option</a></td><td>

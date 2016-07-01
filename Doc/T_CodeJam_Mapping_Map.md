@@ -6,7 +6,7 @@ Mapper helper class.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;CodeJam.Mapping.Map<br />
-**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
 
 ## Syntax
 
@@ -17,6 +17,7 @@ public static class Map
 
 **VB**<br />
 ``` VB
+<ExtensionAttribute>
 Public NotInheritable Class Map
 ```
 
@@ -24,12 +25,16 @@ Public NotInheritable Class Map
 ``` F#
 [<AbstractClassAttribute>]
 [<SealedAttribute>]
+[<ExtensionAttribute>]
 type Map =  class end
 ```
 
+The Map type exposes the following members.
+
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Mapping_Map_GetMapper__2">GetMapper(TFrom, TTo)()</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Mapping_Map_DeepCopy__1">DeepCopy(T)</a></td><td>
+Performs deep copy.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Mapping_Map_GetMapper__2">GetMapper(TFrom, TTo)()</a></td><td>
 Returns a mapper to map an object of <i>TFrom</i> type to an object of <i>TTo</i> type.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Mapping_Map_GetMapper__2_1">GetMapper(TFrom, TTo)(Func(MapperBuilder(TFrom, TTo), MapperBuilder(TFrom, TTo)))</a></td><td>
 Returns a mapper to map an object of <i>TFrom</i> type to an object of <i>TTo</i> type.</td></tr></table>&nbsp;
 <a href="#map-class">Back to Top</a>
@@ -43,13 +48,13 @@ public class MapTests
 {
   private class Class1
   {
-    public int Prop1 { get; set; }
+    public int    Prop1 { get; set; }
     public string Field1;
   }
 
   private class Class2
   {
-    public string Prop1 { get; set; }
+    public string    Prop1 { get; set; }
     public DateTime? Field1;
   }
 
@@ -64,7 +69,7 @@ public class MapTests
     var c2 = _class1ToClass2Mapper.Map(
       new Class1
       {
-        Prop1 = 41,
+        Prop1  = 41,
         Field1 = "2016-01-01"
       });
 
@@ -104,7 +109,7 @@ public class MapTests
     _class1ToClass2Mapper.Map(
       new Class1
       {
-        Prop1 = 41,
+        Prop1  = 41,
         Field1 = "2016-01-01"
       }, c2);
 
@@ -127,30 +132,34 @@ public class MapTests
             System.Collections.Generic.IDictionary`2[System.Object,System.Object] $dic1
           )
         {
-          (Class2)(.Call CodeJam.Mapping.ExpressionBuilderHelper.GetValue($dic1,$from)
-          ??
-          .Block(Class2 $obj2)
+          .Block(System.Collections.Generic.IDictionary`2[System.Object,System.Object] $ldic2)
           {
-            $obj2 = .If ($to == null) { .New Class2() } .Else { $to };
-
-            .Call CodeJam.Mapping.ExpressionBuilderHelper.Add($dic1, $from, $obj2);
-
-            $obj2.Prop1  = .Call ($from.Prop1).ToString();
-
-            $obj2.Field1 = .If ($from.Field1 != null)
+            $ldic2 = $dic1;
+            (Class2)(.Call CodeJam.Mapping.ExpressionBuilder.GetValue($ldic2,$from)
+            ??
+            .Block(Class2 $obj3)
             {
-              (System.Nullable`1[System.DateTime]).Call System.DateTime.Parse(
-                $from.Field1,
-                null,
-                .Constant<System.Globalization.DateTimeStyles>(NoCurrentDateDefault))
-            }
-            .Else
-            {
-              null
-            };
+              $obj3 = .If ($to == null) { .New Class2() } .Else { $to };
 
-            $obj2
-          })
+              .Call CodeJam.Mapping.ExpressionBuilder.Add($ldic2, $from, $obj3);
+
+              $obj3.Prop1  = .Call ($from.Prop1).ToString();
+
+              $obj3.Field1 = .If ($from.Field1 != null)
+              {
+                (System.Nullable`1[System.DateTime]).Call System.DateTime.Parse(
+                  $from.Field1,
+                  null,
+                  .Constant<System.Globalization.DateTimeStyles>(NoCurrentDateDefault))
+              }
+              .Else
+              {
+                null
+              };
+
+              $obj3
+            })
+          }
         }".Remove(" ", "\t", "\r", "\n")));
   }
 }

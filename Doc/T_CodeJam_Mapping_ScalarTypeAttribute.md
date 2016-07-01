@@ -6,29 +6,26 @@ Defines target type as scalar type.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="http://msdn2.microsoft.com/en-us/library/e8kc3626" target="_blank">System.Attribute</a><br />&nbsp;&nbsp;&nbsp;&nbsp;CodeJam.Mapping.ScalarTypeAttribute<br />
-**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
 
 ## Syntax
 
 **C#**<br />
 ``` C#
-[AttributeUsageAttribute(AttributeTargets.Class|AttributeTargets.Struct, AllowMultiple = true, 
-	Inherited = true)]
+[AttributeUsageAttribute(AttributeTargets.Class|AttributeTargets.Struct, AllowMultiple = true)]
 public class ScalarTypeAttribute : Attribute
 ```
 
 **VB**<br />
 ``` VB
-<AttributeUsageAttribute(AttributeTargets.Class Or AttributeTargets.Struct, AllowMultiple := true, 
-	Inherited := true)>
+<AttributeUsageAttribute(AttributeTargets.Class Or AttributeTargets.Struct, AllowMultiple := true)>
 Public Class ScalarTypeAttribute
 	Inherits Attribute
 ```
 
 **F#**<br />
 ``` F#
-[<AttributeUsageAttribute(AttributeTargets.Class|AttributeTargets.Struct, AllowMultiple = true, 
-	Inherited = true)>]
+[<AttributeUsageAttribute(AttributeTargets.Class|AttributeTargets.Struct, AllowMultiple = true)>]
 type ScalarTypeAttribute =  
     class
         inherit Attribute

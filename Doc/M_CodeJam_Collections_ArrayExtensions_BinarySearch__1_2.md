@@ -3,7 +3,7 @@
 
 Searches an entire one-dimensional sorted <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> for a specific element, using the <a href="http://msdn2.microsoft.com/en-us/library/4d7sx9hd" target="_blank">IComparable(T)</a> generic interface implemented by each element of the <a href="http://msdn2.microsoft.com/en-us/library/czz5hkty" target="_blank">Array</a> and by the specified object.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Collections">CodeJam.Collections</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Collections">CodeJam.Collections</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
 
 ## Syntax
 

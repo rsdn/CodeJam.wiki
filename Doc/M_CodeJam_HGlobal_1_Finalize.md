@@ -1,0 +1,34 @@
+# HGlobal(*T*).Finalize Method 
+ 
+
+Finalizer.
+
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+protected override void Finalize()
+```
+
+**VB**<br />
+``` VB
+Protected Overrides Sub Finalize
+```
+
+**F#**<br />
+``` F#
+abstract Finalize : unit -> unit 
+override Finalize : unit -> unit 
+```
+
+
+#### Implements
+<a href="http://msdn2.microsoft.com/en-us/library/4k87zsw7" target="_blank">Object.Finalize()</a><br />
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_HGlobal_1">HGlobal(T) Class</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

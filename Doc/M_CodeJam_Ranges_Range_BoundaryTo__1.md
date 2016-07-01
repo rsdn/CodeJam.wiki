@@ -1,0 +1,46 @@
+# Range.BoundaryTo(*T*) Method 
+ 
+
+Inclusive boundary To factory method.
+
+**Namespace:**&nbsp;<a href="N_CodeJam_Ranges">CodeJam.Ranges</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static RangeBoundaryTo<T> BoundaryTo<T>(
+	T toValue
+)
+
+```
+
+**VB**<br />
+``` VB
+Public Shared Function BoundaryTo(Of T) ( 
+	toValue As T
+) As RangeBoundaryTo(Of T)
+```
+
+**F#**<br />
+``` F#
+static member BoundaryTo : 
+        toValue : 'T -> RangeBoundaryTo<'T> 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>toValue</dt><dd>Type: *T*<br />To value.</dd></dl>
+
+#### Type Parameters
+&nbsp;<dl><dt>T</dt><dd>The type of the boundary value.</dd></dl>
+
+#### Return Value
+Type: <a href="T_CodeJam_Ranges_RangeBoundaryTo_1">RangeBoundaryTo</a>(*T*)<br />New inclusive boundary To, or the positive infinity boundary if the *toValue* is `null`.
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_Ranges_Range">Range Class</a><br /><a href="N_CodeJam_Ranges">CodeJam.Ranges Namespace</a><br />

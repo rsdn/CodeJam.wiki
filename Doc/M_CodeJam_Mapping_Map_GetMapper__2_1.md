@@ -3,7 +3,7 @@
 
 Returns a mapper to map an object of <i>TFrom</i> type to an object of <i>TTo</i> type.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
 
 ## Syntax
 
@@ -31,7 +31,7 @@ static member GetMapper :
 
 
 #### Parameters
-&nbsp;<dl><dt>setter</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(<a href="T_CodeJam_Mapping_MapperBuilder_2">MapperBuilder</a>(*TFrom*, *TTo*), <a href="T_CodeJam_Mapping_MapperBuilder_2">MapperBuilder</a>(*TFrom*, *TTo*))<br />\[Missing <param name="setter"/> documentation for "M:CodeJam.Mapping.Map.GetMapper``2(System.Func{CodeJam.Mapping.MapperBuilder{``0,``1},CodeJam.Mapping.MapperBuilder{``0,``1}})"\]</dd></dl>
+&nbsp;<dl><dt>setter</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(<a href="T_CodeJam_Mapping_MapperBuilder_2">MapperBuilder</a>(*TFrom*, *TTo*), <a href="T_CodeJam_Mapping_MapperBuilder_2">MapperBuilder</a>(*TFrom*, *TTo*))<br />MapperBuilder parameter setter.</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>TFrom</dt><dd>Type to map from.</dd><dt>TTo</dt><dd>Type to map to.</dd></dl>
