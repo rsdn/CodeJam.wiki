@@ -113,7 +113,9 @@ Extends the range from the left.
 Extends the range from the right.
  (Defined by <a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_ExtendTo__1">ExtendTo(T)(RangeBoundaryTo(T))</a></td><td>Overloaded.  
 Extends the range from the right.
- (Defined by <a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_HasIntersection__1">HasIntersection(T)(T, T)</a></td><td>Overloaded.  
+ (Defined by <a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_CompositeRangeExtensions_GetComplementation__1_1">GetComplementation(T)</a></td><td>
+Returns complementation composite range. Result range contains result of (infinityRange.Exclude(*range*).
+ (Defined by <a href="T_CodeJam_Ranges_CompositeRangeExtensions">CompositeRangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_HasIntersection__1">HasIntersection(T)(T, T)</a></td><td>Overloaded.  
 Determines whether the range has intersection with another range.
  (Defined by <a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_HasIntersection__2">HasIntersection(T, TRange)(TRange)</a></td><td>Overloaded.  
 Determines whether the range has intersection with another range.
@@ -131,7 +133,9 @@ Determines whether the range starts after the value specified.
 Determines whether the range starts after the boundary specified.
  (Defined by <a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_StartsAfter__1_1">StartsAfter(T)(RangeBoundaryTo(T))</a></td><td>Overloaded.  
 Determines whether the range starts after the boundary specified.
- (Defined by <a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_TrimFrom__1_1">TrimFrom(T)(T)</a></td><td>Overloaded.  
+ (Defined by <a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_CompositeRangeExtensions_ToCompositeRange__1">ToCompositeRange(T)</a></td><td>
+Converts range to the composite range.
+ (Defined by <a href="T_CodeJam_Ranges_CompositeRangeExtensions">CompositeRangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_TrimFrom__1_1">TrimFrom(T)(T)</a></td><td>Overloaded.  
 Trims the range from the left.
  (Defined by <a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_TrimFrom__1">TrimFrom(T)(RangeBoundaryFrom(T))</a></td><td>Overloaded.  
 Trims the range from the left.
