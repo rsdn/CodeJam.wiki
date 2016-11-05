@@ -33,11 +33,6 @@ type TempDirectory =
 The TempData.TempDirectory type exposes the following members.
 
 
-## Constructors
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_IO_TempData_TempDirectory__ctor">TempData.TempDirectory</a></td><td>
-Initializes a new instance of the TempData.TempDirectory class.</td></tr></table>&nbsp;
-<a href="#tempdata.tempdirectory-class">Back to Top</a>
-
 ## Properties
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_IO_TempData_TempDirectory_Info">Info</a></td><td>
 DirectoryInfo object</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_IO_TempData_TempBase_Path">Path</a></td><td>

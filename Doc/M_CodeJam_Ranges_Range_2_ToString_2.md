@@ -1,4 +1,4 @@
-# Range(*T*, *TKey*).ToString Method (String, IFormatProvider)
+# Range(*T*, *TKey*).ToString Method (String)
  
 
 Returns string representation of the range using the specified format string. If *T* does not implement  the format string is ignored.
@@ -10,38 +10,30 @@ Returns string representation of the range using the specified format string. If
 **C#**<br />
 ``` C#
 public string ToString(
-	string format,
-	IFormatProvider formatProvider
+	string format
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Function ToString ( 
-	format As String,
-	formatProvider As IFormatProvider
+	format As String
 ) As String
 ```
 
 **F#**<br />
 ``` F#
-abstract ToString : 
-        format : string * 
-        formatProvider : IFormatProvider -> string 
-override ToString : 
-        format : string * 
-        formatProvider : IFormatProvider -> string 
+member ToString : 
+        format : string -> string 
+
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>format</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The format string.</dd><dt>formatProvider</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/efh2ww9y" target="_blank">System.IFormatProvider</a><br />The format provider.</dd></dl>
+&nbsp;<dl><dt>format</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The format string.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />The string representation of the range.
-
-#### Implements
-<a href="http://msdn2.microsoft.com/en-us/library/bhf180ey" target="_blank">IFormattable.ToString(String, IFormatProvider)</a><br />
 
 ## See Also
 

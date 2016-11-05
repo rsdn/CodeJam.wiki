@@ -45,7 +45,7 @@ static member EqualRange :
 &nbsp;<dl><dt>TElement</dt><dd>The list element type</dd><dt>TValue</dt><dd>The type of the value</dd></dl>
 
 #### Return Value
-Type: <a href="T_CodeJam_ValueTuple_2">ValueTuple</a>(<a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>, <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>)<br />The tuple of lower bound and upper bound for the value
+Type: ValueTuple(<a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>, <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>)<br />The tuple of lower bound and upper bound for the value
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">IList</a>(*TElement*). When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.

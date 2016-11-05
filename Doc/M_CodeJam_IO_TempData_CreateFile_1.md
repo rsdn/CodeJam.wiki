@@ -1,4 +1,4 @@
-# TempData.CreateFile Method (String, String)
+# TempData.CreateFile Method (String)
  
 
 Creates temp file and return disposable handle.
@@ -10,40 +10,30 @@ Creates temp file and return disposable handle.
 **C#**<br />
 ``` C#
 public static TempData.TempFile CreateFile(
-	string dirPath,
-	string fileName = null
+	string dirPath
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Shared Function CreateFile ( 
-	dirPath As String,
-	Optional fileName As String = Nothing
+	dirPath As String
 ) As TempData.TempFile
 ```
 
 **F#**<br />
 ``` F#
 static member CreateFile : 
-        dirPath : string * 
-        ?fileName : string 
-(* Defaults:
-        let _fileName = defaultArg fileName null
-*)
--> TempData.TempFile 
+        dirPath : string -> TempData.TempFile 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>dirPath</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The dir path.</dd><dt>fileName (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Name of the temp file.</dd></dl>
+&nbsp;<dl><dt>dirPath</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The dir path.</dd></dl>
 
 #### Return Value
 Type: <a href="T_CodeJam_IO_TempData_TempFile">TempData.TempFile</a><br />Temp file to be freed on dispose.
-
-## Exceptions
-&nbsp;<table><tr><th>Exception</th><th>Condition</th></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/27426hcy" target="_blank">ArgumentNullException</a></td><td>*dirPath* is null.</td></tr></table>
 
 ## See Also
 

@@ -1,7 +1,7 @@
 # EnumHelper.AreFlagsDefined(*TEnum*) Method 
  
 
-Determines whether all bits of the flags combination are defined
+Determines whether all bits of the flags combination are defined.
 
 **Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
 

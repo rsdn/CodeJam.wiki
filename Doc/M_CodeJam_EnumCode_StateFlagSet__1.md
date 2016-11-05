@@ -1,0 +1,50 @@
+# EnumCode.StateFlagSet(*TEnum*) Method (*TEnum*, *TEnum*, String)
+ 
+
+Asserts that the specified state flag is set.
+
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static void StateFlagSet<TEnum>(
+	TEnum value,
+	TEnum flag,
+	string message
+)
+where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+
+```
+
+**VB**<br />
+``` VB
+Public Shared Sub StateFlagSet(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) ( 
+	value As TEnum,
+	flag As TEnum,
+	message As String
+)
+```
+
+**F#**<br />
+``` F#
+static member StateFlagSet : 
+        value : 'TEnum * 
+        flag : 'TEnum * 
+        message : string -> unit  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>value</dt><dd>Type: *TEnum*<br />The value.</dd><dt>flag</dt><dd>Type: *TEnum*<br />The flag.</dd><dt>message</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The message.</dd></dl>
+
+#### Type Parameters
+&nbsp;<dl><dt>TEnum</dt><dd>The type of the enum value.</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_EnumCode">EnumCode Class</a><br /><a href="Overload_CodeJam_EnumCode_StateFlagSet">StateFlagSet Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

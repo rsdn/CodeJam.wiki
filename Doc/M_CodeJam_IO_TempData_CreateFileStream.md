@@ -1,4 +1,4 @@
-# TempData.CreateFileStream Method (FileAccess)
+# TempData.CreateFileStream Method 
  
 
 Creates stream and returns disposable handler.
@@ -9,32 +9,20 @@ Creates stream and returns disposable handler.
 
 **C#**<br />
 ``` C#
-public static FileStream CreateFileStream(
-	FileAccess fileAccess = FileAccess.ReadWrite
-)
+public static FileStream CreateFileStream()
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Function CreateFileStream ( 
-	Optional fileAccess As FileAccess = FileAccess.ReadWrite
-) As FileStream
+Public Shared Function CreateFileStream As FileStream
 ```
 
 **F#**<br />
 ``` F#
-static member CreateFileStream : 
-        ?fileAccess : FileAccess 
-(* Defaults:
-        let _fileAccess = defaultArg fileAccess FileAccess.ReadWrite
-*)
--> FileStream 
+static member CreateFileStream : unit -> FileStream 
 
 ```
 
-
-#### Parameters
-&nbsp;<dl><dt>fileAccess (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/4z36sx0f" target="_blank">System.IO.FileAccess</a><br />The file access.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/y0bs3w9t" target="_blank">FileStream</a><br />Temp stream to be freed on dispose.

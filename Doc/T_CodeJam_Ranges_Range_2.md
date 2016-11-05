@@ -72,8 +72,9 @@ Returns a hash code for the current range.
 Gets the <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">Type</a> of the current instance.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_Range_2_ToString">ToString()</a></td><td>
 Returns string representation of the range.
- (Overrides <a href="http://msdn2.microsoft.com/en-us/library/wb77sz3h" target="_blank">ValueType.ToString()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_Range_2_ToString_1">ToString(String)</a></td><td>
-Returns string representation of the range using the specified format string. If *T* does not implement  the format string is ignored.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_Range_2_ToString_2">ToString(String, IFormatProvider)</a></td><td>
+ (Overrides <a href="http://msdn2.microsoft.com/en-us/library/wb77sz3h" target="_blank">ValueType.ToString()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_Range_2_ToString_1">ToString(IFormatProvider)</a></td><td>
+Returns string representation of the range using the specified format string. If *T* does not implement  the format string is ignored.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_Range_2_ToString_2">ToString(String)</a></td><td>
+Returns string representation of the range using the specified format string. If *T* does not implement  the format string is ignored.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_Range_2_ToString_3">ToString(String, IFormatProvider)</a></td><td>
 Returns string representation of the range using the specified format string. If *T* does not implement  the format string is ignored.</td></tr></table>&nbsp;
 <a href="#range(*t*,-*tkey*)-structure">Back to Top</a>
 
@@ -81,6 +82,12 @@ Returns string representation of the range using the specified format string. If
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Ranges_Range_2_op_Equality">Equality</a></td><td>
 Implements the operator ==.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Ranges_Range_2_op_Inequality">Inequality</a></td><td>
 Implements the operator !=.</td></tr></table>&nbsp;
+<a href="#range(*t*,-*tkey*)-structure">Back to Top</a>
+
+## Fields
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_CodeJam_Ranges_Range_2_Empty">Empty</a></td><td>
+Empty range, ∅</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_CodeJam_Ranges_Range_2_Infinite">Infinite</a></td><td>
+Infinite range, (-∞..+∞)</td></tr></table>&nbsp;
 <a href="#range(*t*,-*tkey*)-structure">Back to Top</a>
 
 ## See Also

@@ -27,7 +27,8 @@ Creates a new boundary with inclusive boundary kind if the current boundary has 
 Returns string representation of the boundary.
  (Overrides <a href="http://msdn2.microsoft.com/en-us/library/wb77sz3h" target="_blank">ValueType.ToString()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_RangeBoundaryTo_1_ToString_1">ToString(String)</a></td><td>
 Returns string representation of the boundary using the specified format string. If *T* does not implement  the format string is ignored</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_RangeBoundaryTo_1_ToString_2">ToString(String, IFormatProvider)</a></td><td>
-Returns string representation of the boundary using the specified format string. If *T* does not implement  the format string is ignored</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_RangeBoundaryTo_1_WithValue">WithValue</a></td><td>
+Returns string representation of the boundary using the specified format string. If *T* does not implement  the format string is ignored</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_RangeBoundaryTo_1_WithValue">WithValue(Func(T, T))</a></td><td>
+Creates a new boundary with updated value (if the current boundary has one). If the boundary has no value the method returns the boundary unchanged.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_RangeBoundaryTo_1_WithValue__1">WithValue(T2)(Func(T, T2))</a></td><td>
 Creates a new boundary with updated value (if the current boundary has one). If the boundary has no value the method returns the boundary unchanged.</td></tr></table>&nbsp;
 <a href="#rangeboundaryto(*t*)-methods">Back to Top</a>
 

@@ -1,4 +1,4 @@
-# Range(*T*, *TKey*).ToString Method (String)
+# Range(*T*, *TKey*).ToString Method (IFormatProvider)
  
 
 Returns string representation of the range using the specified format string. If *T* does not implement  the format string is ignored.
@@ -10,27 +10,27 @@ Returns string representation of the range using the specified format string. If
 **C#**<br />
 ``` C#
 public string ToString(
-	string format
+	IFormatProvider formatProvider
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Function ToString ( 
-	format As String
+	formatProvider As IFormatProvider
 ) As String
 ```
 
 **F#**<br />
 ``` F#
 member ToString : 
-        format : string -> string 
+        formatProvider : IFormatProvider -> string 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>format</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The format string.</dd></dl>
+&nbsp;<dl><dt>formatProvider</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/efh2ww9y" target="_blank">System.IFormatProvider</a><br />The format provider.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />The string representation of the range.

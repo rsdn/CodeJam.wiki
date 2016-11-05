@@ -27,7 +27,7 @@ override MemberMappers : List<ValueTuple<LambdaExpression, LambdaExpression>> wi
 
 
 #### Property Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/6sh2ey19" target="_blank">List</a>(<a href="T_CodeJam_ValueTuple_2">ValueTuple</a>(<a href="http://msdn2.microsoft.com/en-us/library/bb359520" target="_blank">LambdaExpression</a>, <a href="http://msdn2.microsoft.com/en-us/library/bb359520" target="_blank">LambdaExpression</a>))
+Type: <a href="http://msdn2.microsoft.com/en-us/library/6sh2ey19" target="_blank">List</a>(ValueTuple(<a href="http://msdn2.microsoft.com/en-us/library/bb359520" target="_blank">LambdaExpression</a>, <a href="http://msdn2.microsoft.com/en-us/library/bb359520" target="_blank">LambdaExpression</a>))
 
 #### Implements
 <a href="P_CodeJam_Mapping_IMapperBuilder_MemberMappers">IMapperBuilder.MemberMappers</a><br />

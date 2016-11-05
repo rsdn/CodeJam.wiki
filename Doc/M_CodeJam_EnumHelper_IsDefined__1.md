@@ -1,7 +1,7 @@
 # EnumHelper.IsDefined(*TEnum*) Method 
  
 
-Determines whether the specified value is defined
+Determines whether the specified value is defined.
 
 **Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
 

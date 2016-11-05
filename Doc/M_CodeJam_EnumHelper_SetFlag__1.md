@@ -1,4 +1,4 @@
-# EnumHelper.SetFlag(*TEnum*) Method 
+# EnumHelper.SetFlag(*TEnum*) Method (*TEnum*, *TEnum*)
  
 
 Sets the flag.
@@ -52,4 +52,4 @@ In Visual Basic and C#, you can call this method as an instance method on any ob
 
 
 #### Reference
-<a href="T_CodeJam_EnumHelper">EnumHelper Class</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />
+<a href="T_CodeJam_EnumHelper">EnumHelper Class</a><br /><a href="Overload_CodeJam_EnumHelper_SetFlag">SetFlag Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

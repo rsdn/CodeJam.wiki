@@ -70,8 +70,9 @@ Returns a hash code for the current range.
 Gets the <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">Type</a> of the current instance.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_Range_1_ToString">ToString()</a></td><td>
 Returns string representation of the range.
- (Overrides <a href="http://msdn2.microsoft.com/en-us/library/wb77sz3h" target="_blank">ValueType.ToString()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_Range_1_ToString_1">ToString(String)</a></td><td>
-Returns string representation of the range using the specified format string. If *T* does not implement  the format string is ignored.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_Range_1_ToString_2">ToString(String, IFormatProvider)</a></td><td>
+ (Overrides <a href="http://msdn2.microsoft.com/en-us/library/wb77sz3h" target="_blank">ValueType.ToString()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_Range_1_ToString_1">ToString(IFormatProvider)</a></td><td>
+Returns string representation of the range using the specified format string. If *T* does not implement  the format string is ignored.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_Range_1_ToString_2">ToString(String)</a></td><td>
+Returns string representation of the range using the specified format string. If *T* does not implement  the format string is ignored.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_Ranges_Range_1_ToString_3">ToString(String, IFormatProvider)</a></td><td>
 Returns string representation of the range using the specified format string. If *T* does not implement  the format string is ignored.</td></tr></table>&nbsp;
 <a href="#range(*t*)-structure">Back to Top</a>
 
@@ -144,9 +145,9 @@ Returns a union range containing both of the ranges.
 Returns a union range containing both of the ranges.
  (Defined by <a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_WithKey__2">WithKey(T, TKey2)</a></td><td>
 Creates a new range with the key specified.
- (Defined by <a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_WithValues__1">WithValues(T)(Func(T, T))</a></td><td>Overloaded.  
+ (Defined by <a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_WithValues__2">WithValues(T, T2)(Func(T, T2))</a></td><td>Overloaded.  
 Updates the values of the boundaries of the range.
- (Defined by <a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_WithValues__1_1">WithValues(T)(Func(T, T), Func(T, T))</a></td><td>Overloaded.  
+ (Defined by <a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_WithValues__2_1">WithValues(T, T2)(Func(T, T2), Func(T, T2))</a></td><td>Overloaded.  
 Updates the values of the boundaries of the range.
  (Defined by <a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a>.)</td></tr></table>&nbsp;
 <a href="#range(*t*)-structure">Back to Top</a>

@@ -1,7 +1,7 @@
 # AssemblyExtensions.GetAssemblyPath Method 
  
 
-Returns path to assembly *assembly* file.
+Returns path to the *assembly* file.
 
 **Namespace:**&nbsp;<a href="N_CodeJam_Reflection">CodeJam.Reflection</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
 

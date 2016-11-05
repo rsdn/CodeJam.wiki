@@ -1,4 +1,4 @@
-# RangeBoundaryTo(*T*).WithValue Method 
+# RangeBoundaryTo(*T*).WithValue Method (Func(*T*, *T*))
  
 
 Creates a new boundary with updated value (if the current boundary has one). If the boundary has no value the method returns the boundary unchanged.
@@ -39,4 +39,4 @@ Type: <a href="T_CodeJam_Ranges_RangeBoundaryTo_1">RangeBoundaryTo</a>(<a href="
 
 
 #### Reference
-<a href="T_CodeJam_Ranges_RangeBoundaryTo_1">RangeBoundaryTo(T) Structure</a><br /><a href="N_CodeJam_Ranges">CodeJam.Ranges Namespace</a><br />
+<a href="T_CodeJam_Ranges_RangeBoundaryTo_1">RangeBoundaryTo(T) Structure</a><br /><a href="Overload_CodeJam_Ranges_RangeBoundaryTo_1_WithValue">WithValue Overload</a><br /><a href="N_CodeJam_Ranges">CodeJam.Ranges Namespace</a><br />

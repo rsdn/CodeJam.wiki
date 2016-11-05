@@ -1,4 +1,4 @@
-# TempData.CreateFileStream Method (String, String, FileAccess)
+# TempData.CreateFileStream Method (FileAccess)
  
 
 Creates stream and returns disposable handler.
@@ -10,38 +10,27 @@ Creates stream and returns disposable handler.
 **C#**<br />
 ``` C#
 public static FileStream CreateFileStream(
-	string dirPath,
-	string fileName = null,
-	FileAccess fileAccess = FileAccess.ReadWrite
+	FileAccess fileAccess
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Shared Function CreateFileStream ( 
-	dirPath As String,
-	Optional fileName As String = Nothing,
-	Optional fileAccess As FileAccess = FileAccess.ReadWrite
+	fileAccess As FileAccess
 ) As FileStream
 ```
 
 **F#**<br />
 ``` F#
 static member CreateFileStream : 
-        dirPath : string * 
-        ?fileName : string * 
-        ?fileAccess : FileAccess 
-(* Defaults:
-        let _fileName = defaultArg fileName null
-        let _fileAccess = defaultArg fileAccess FileAccess.ReadWrite
-*)
--> FileStream 
+        fileAccess : FileAccess -> FileStream 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>dirPath</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The dir path.</dd><dt>fileName (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Name of the temp file.</dd><dt>fileAccess (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/4z36sx0f" target="_blank">System.IO.FileAccess</a><br />The file access.</dd></dl>
+&nbsp;<dl><dt>fileAccess</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/4z36sx0f" target="_blank">System.IO.FileAccess</a><br />The file access.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/y0bs3w9t" target="_blank">FileStream</a><br />Temp stream to be freed on dispose.

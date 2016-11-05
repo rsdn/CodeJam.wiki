@@ -33,11 +33,6 @@ type TempFile =
 The TempData.TempFile type exposes the following members.
 
 
-## Constructors
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CodeJam_IO_TempData_TempFile__ctor">TempData.TempFile</a></td><td>
-Initialize instance.</td></tr></table>&nbsp;
-<a href="#tempdata.tempfile-class">Back to Top</a>
-
 ## Properties
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_IO_TempData_TempFile_Info">Info</a></td><td>
 FileInfo object</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_IO_TempData_TempBase_Path">Path</a></td><td>

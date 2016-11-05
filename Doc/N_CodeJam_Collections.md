@@ -14,7 +14,8 @@ Provides static methods for creating <a href="T_CodeJam_Collections_KeyEqualityC
 An implementation of the <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">IEqualityComparer(T)</a> interface for compare values by comparing their extracted key values.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Collections_LazyDictionary">LazyDictionary</a></td><td>
 Provides static methods for <a href="T_CodeJam_Collections_ILazyDictionary_2">ILazyDictionary(TKey, TValue)</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Collections_LazyDictionary_2">LazyDictionary(TKey, TValue)</a></td><td>
 Dictionary with lazy values initialization.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Collections_QueryableExtensions">QueryableExtensions</a></td><td>
-Extensions for <a href="http://msdn2.microsoft.com/en-us/library/bb351562" target="_blank">IQueryable(T)</a></td></tr></table>
+Extensions for <a href="http://msdn2.microsoft.com/en-us/library/bb351562" target="_blank">IQueryable(T)</a></td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Collections_Sequence">Sequence</a></td><td>
+Contains methods for sequence creation.</td></tr></table>
 
 ## Structures
 &nbsp;<table><tr><th></th><th>Structure</th><th>Description</th></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_Collections_IndexedItem_1">IndexedItem(T)</a></td><td>
