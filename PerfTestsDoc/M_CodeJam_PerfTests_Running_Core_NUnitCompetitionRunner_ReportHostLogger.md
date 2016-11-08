@@ -1,4 +1,4 @@
-# NUnitCompetitionRunner.ReportHostLogger Method 
+# NUnitCompetitionRunner.ReportHostLogger Method (CompetitionRunnerBase.HostLogger, Summary)
  
 
 Reports content of the host logger to user.
@@ -9,7 +9,7 @@ Reports content of the host logger to user.
 
 **C#**<br />
 ``` C#
-protected override void ReportHostLogger(
+protected virtual void ReportHostLogger(
 	CompetitionRunnerBase.HostLogger logger,
 	Summary summary
 )
@@ -17,7 +17,7 @@ protected override void ReportHostLogger(
 
 **VB**<br />
 ``` VB
-Protected Overrides Sub ReportHostLogger ( 
+Protected Overridable Sub ReportHostLogger ( 
 	logger As CompetitionRunnerBase.HostLogger,
 	summary As Summary
 )
@@ -41,4 +41,4 @@ override ReportHostLogger :
 
 
 #### Reference
-<a href="T_CodeJam_PerfTests_Running_Core_NUnitCompetitionRunner">NUnitCompetitionRunner Class</a><br /><a href="N_CodeJam_PerfTests_Running_Core">CodeJam.PerfTests.Running.Core Namespace</a><br />
+<a href="T_CodeJam_PerfTests_Running_Core_NUnitCompetitionRunner">NUnitCompetitionRunner Class</a><br /><a href="Overload_CodeJam_PerfTests_Running_Core_NUnitCompetitionRunner_ReportHostLogger">ReportHostLogger Overload</a><br /><a href="N_CodeJam_PerfTests_Running_Core">CodeJam.PerfTests.Running.Core Namespace</a><br />
