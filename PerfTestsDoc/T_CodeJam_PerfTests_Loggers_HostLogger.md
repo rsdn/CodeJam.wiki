@@ -12,22 +12,17 @@ Basic logger implementation for unit test runners
 
 **C#**<br />
 ``` C#
-public class HostLogger : IFlushableLogger, ILogger
+public class HostLogger
 ```
 
 **VB**<br />
 ``` VB
 Public Class HostLogger
-	Implements IFlushableLogger, ILogger
 ```
 
 **F#**<br />
 ``` F#
-type HostLogger =  
-    class
-        interface IFlushableLogger
-        interface ILogger
-    end
+type HostLogger =  class end
 ```
 
 The HostLogger type exposes the following members.
@@ -74,16 +69,6 @@ The start prefix for important log area. Lines between start and end prefixes wi
 The prefix for important log lines. Lines with this prefix will be written even if <a href="T_CodeJam_PerfTests_Loggers_HostLogMode">HostLogMode</a> filter applied.</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_CodeJam_PerfTests_Loggers_HostLogger_LogInfoPrefix">LogInfoPrefix</a></td><td>
 The prefix for informational log lines. Lines with this prefix will be written even if <a href="T_CodeJam_PerfTests_Loggers_HostLogMode">HostLogMode</a> filter applied.</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_CodeJam_PerfTests_Loggers_HostLogger_LogVerbosePrefix">LogVerbosePrefix</a></td><td>
 The prefix for verbose log lines. Lines with this prefix will be written only if <a href="T_CodeJam_PerfTests_Loggers_HostLogMode">AllMessages</a> mode set.</td></tr></table>&nbsp;
-<a href="#hostlogger-class">Back to Top</a>
-
-## Extension Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_BenchmarkDotNet_Helpers_BenchmarkHelpers_WriteSeparatorLine">WriteSeparatorLine()</a></td><td>Overloaded.  
-Helper method that writes separator log line.
- (Defined by <a href="T_BenchmarkDotNet_Helpers_BenchmarkHelpers">BenchmarkHelpers</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_BenchmarkDotNet_Helpers_BenchmarkHelpers_WriteSeparatorLine_1">WriteSeparatorLine(String)</a></td><td>Overloaded.  
-Helper method that writes separator log line.
- (Defined by <a href="T_BenchmarkDotNet_Helpers_BenchmarkHelpers">BenchmarkHelpers</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_BenchmarkDotNet_Helpers_BenchmarkHelpers_WriteSeparatorLine_2">WriteSeparatorLine(String, Boolean)</a></td><td>Overloaded.  
-Helper method that writes separator log line.
- (Defined by <a href="T_BenchmarkDotNet_Helpers_BenchmarkHelpers">BenchmarkHelpers</a>.)</td></tr></table>&nbsp;
 <a href="#hostlogger-class">Back to Top</a>
 
 ## See Also

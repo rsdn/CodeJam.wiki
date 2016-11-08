@@ -24,9 +24,6 @@ override WriteLine : unit -> unit
 ```
 
 
-#### Implements
-ILogger.WriteLine()<br />
-
 ## See Also
 
 

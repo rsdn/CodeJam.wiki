@@ -27,16 +27,6 @@ Write empty line.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public 
 Write the line.</td></tr></table>&nbsp;
 <a href="#hostlogger-methods">Back to Top</a>
 
-## Extension Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_BenchmarkDotNet_Helpers_BenchmarkHelpers_WriteSeparatorLine">WriteSeparatorLine()</a></td><td>Overloaded.  
-Helper method that writes separator log line.
- (Defined by <a href="T_BenchmarkDotNet_Helpers_BenchmarkHelpers">BenchmarkHelpers</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_BenchmarkDotNet_Helpers_BenchmarkHelpers_WriteSeparatorLine_1">WriteSeparatorLine(String)</a></td><td>Overloaded.  
-Helper method that writes separator log line.
- (Defined by <a href="T_BenchmarkDotNet_Helpers_BenchmarkHelpers">BenchmarkHelpers</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_BenchmarkDotNet_Helpers_BenchmarkHelpers_WriteSeparatorLine_2">WriteSeparatorLine(String, Boolean)</a></td><td>Overloaded.  
-Helper method that writes separator log line.
- (Defined by <a href="T_BenchmarkDotNet_Helpers_BenchmarkHelpers">BenchmarkHelpers</a>.)</td></tr></table>&nbsp;
-<a href="#hostlogger-methods">Back to Top</a>
-
 ## See Also
 
 

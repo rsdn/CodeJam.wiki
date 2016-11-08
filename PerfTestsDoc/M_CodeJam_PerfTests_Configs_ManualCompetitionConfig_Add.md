@@ -1,4 +1,4 @@
-# ManualCompetitionConfig.Add Method (IConfig)
+# ManualCompetitionConfig.Add Method 
  
 
 Fills properties from the specified config.
@@ -36,4 +36,4 @@ member Add :
 
 
 #### Reference
-<a href="T_CodeJam_PerfTests_Configs_ManualCompetitionConfig">ManualCompetitionConfig Class</a><br /><a href="Overload_CodeJam_PerfTests_Configs_ManualCompetitionConfig_Add">Add Overload</a><br /><a href="N_CodeJam_PerfTests_Configs">CodeJam.PerfTests.Configs Namespace</a><br />
+<a href="T_CodeJam_PerfTests_Configs_ManualCompetitionConfig">ManualCompetitionConfig Class</a><br /><a href="N_CodeJam_PerfTests_Configs">CodeJam.PerfTests.Configs Namespace</a><br />
