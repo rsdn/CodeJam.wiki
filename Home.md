@@ -1,5 +1,5 @@
 Welcome to the CodeJam wiki!
 
-[[CodeJam.Main functionality|CodeJam.Main-functionality]]
+[[CodeJam class library documentation|DocHome]]
 
-[[Class library documentation|DocHome]]
+[[CodeJam.PerfTests class library documentation|PerfDocHome]]

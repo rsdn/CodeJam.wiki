@@ -1,0 +1,35 @@
+# CompetitionState.HighestMessageSeverityInRun Property 
+ 
+
+The highest message severity for the run.
+
+**Namespace:**&nbsp;<a href="N_CodeJam_PerfTests_Running_Core">CodeJam.PerfTests.Running.Core</a><br />**Assembly:**&nbsp;CodeJam.PerfTests (in CodeJam.PerfTests.dll) Version: 1.1.0.0 (1.1.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public MessageSeverity HighestMessageSeverityInRun { get; }
+```
+
+**VB**<br />
+``` VB
+Public ReadOnly Property HighestMessageSeverityInRun As MessageSeverity
+	Get
+```
+
+**F#**<br />
+``` F#
+member HighestMessageSeverityInRun : MessageSeverity with get
+
+```
+
+
+#### Property Value
+Type: <a href="T_CodeJam_PerfTests_Running_Messages_MessageSeverity">MessageSeverity</a><br />The highest message severity for the run.
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_PerfTests_Running_Core_CompetitionState">CompetitionState Class</a><br /><a href="N_CodeJam_PerfTests_Running_Core">CodeJam.PerfTests.Running.Core Namespace</a><br />

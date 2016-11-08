@@ -1,0 +1,49 @@
+# CompetitionRunnerBase.Run Method (Type[], ICompetitionConfig)
+ 
+
+Runs all benchmarks defined in the assembly.
+
+**Namespace:**&nbsp;<a href="N_CodeJam_PerfTests_Running_Core">CodeJam.PerfTests.Running.Core</a><br />**Assembly:**&nbsp;CodeJam.PerfTests (in CodeJam.PerfTests.dll) Version: 1.1.0.0 (1.1.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public IReadOnlyDictionary<Type, CompetitionState> Run(
+	Type[] benchmarkTypes,
+	ICompetitionConfig competitionConfig = null
+)
+```
+
+**VB**<br />
+``` VB
+Public Function Run ( 
+	benchmarkTypes As Type(),
+	Optional competitionConfig As ICompetitionConfig = Nothing
+) As IReadOnlyDictionary(Of Type, CompetitionState)
+```
+
+**F#**<br />
+``` F#
+member Run : 
+        benchmarkTypes : Type[] * 
+        ?competitionConfig : ICompetitionConfig 
+(* Defaults:
+        let _competitionConfig = defaultArg competitionConfig null
+*)
+-> IReadOnlyDictionary<Type, CompetitionState> 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>benchmarkTypes</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">System.Type</a>[]<br />Benchmark classes to run.</dd><dt>competitionConfig (Optional)</dt><dd>Type: <a href="T_CodeJam_PerfTests_Configs_ICompetitionConfig">CodeJam.PerfTests.Configs.ICompetitionConfig</a><br />The competition config. If`null` config from <a href="T_CodeJam_PerfTests_CompetitionConfigAttribute">CompetitionConfigAttribute</a> will be used.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/hh136548" target="_blank">IReadOnlyDictionary</a>(<a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">Type</a>, <a href="T_CodeJam_PerfTests_Running_Core_CompetitionState">CompetitionState</a>)<br />The state of the competition for each benchmark that was run.
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_PerfTests_Running_Core_CompetitionRunnerBase">CompetitionRunnerBase Class</a><br /><a href="Overload_CodeJam_PerfTests_Running_Core_CompetitionRunnerBase_Run">Run Overload</a><br /><a href="N_CodeJam_PerfTests_Running_Core">CodeJam.PerfTests.Running.Core Namespace</a><br />

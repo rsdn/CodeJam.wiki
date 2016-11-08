@@ -1,0 +1,51 @@
+# CompetitionRunnerBase.Run(*T*) Method (ICompetitionConfig)
+ 
+
+Runs the benchmark.
+
+**Namespace:**&nbsp;<a href="N_CodeJam_PerfTests_Running_Core">CodeJam.PerfTests.Running.Core</a><br />**Assembly:**&nbsp;CodeJam.PerfTests (in CodeJam.PerfTests.dll) Version: 1.1.0.0 (1.1.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public CompetitionState Run<T>(
+	ICompetitionConfig competitionConfig = null
+)
+where T : class
+
+```
+
+**VB**<br />
+``` VB
+Public Function Run(Of T As Class) ( 
+	Optional competitionConfig As ICompetitionConfig = Nothing
+) As CompetitionState
+```
+
+**F#**<br />
+``` F#
+member Run : 
+        ?competitionConfig : ICompetitionConfig 
+(* Defaults:
+        let _competitionConfig = defaultArg competitionConfig null
+*)
+-> CompetitionState  when 'T : not struct
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>competitionConfig (Optional)</dt><dd>Type: <a href="T_CodeJam_PerfTests_Configs_ICompetitionConfig">CodeJam.PerfTests.Configs.ICompetitionConfig</a><br />The competition config. If`null` config from <a href="T_CodeJam_PerfTests_CompetitionConfigAttribute">CompetitionConfigAttribute</a> will be used.</dd></dl>
+
+#### Type Parameters
+&nbsp;<dl><dt>T</dt><dd>Benchmark class to run.</dd></dl>
+
+#### Return Value
+Type: <a href="T_CodeJam_PerfTests_Running_Core_CompetitionState">CompetitionState</a><br />The state of the competition.
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_PerfTests_Running_Core_CompetitionRunnerBase">CompetitionRunnerBase Class</a><br /><a href="Overload_CodeJam_PerfTests_Running_Core_CompetitionRunnerBase_Run">Run Overload</a><br /><a href="N_CodeJam_PerfTests_Running_Core">CodeJam.PerfTests.Running.Core Namespace</a><br />
