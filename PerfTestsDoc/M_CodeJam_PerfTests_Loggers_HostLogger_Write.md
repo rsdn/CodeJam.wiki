@@ -33,6 +33,7 @@ override Write :
         text : string -> unit 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>logKind</dt><dd>Type: LogKind<br />Kind of text.</dd><dt>text</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The text to write.</dd></dl>

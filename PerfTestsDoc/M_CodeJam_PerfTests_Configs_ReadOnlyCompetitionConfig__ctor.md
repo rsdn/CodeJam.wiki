@@ -27,6 +27,7 @@ new :
         config : ICompetitionConfig -> ReadOnlyCompetitionConfig
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>config</dt><dd>Type: <a href="T_CodeJam_PerfTests_Configs_ICompetitionConfig">CodeJam.PerfTests.Configs.ICompetitionConfig</a><br />The config to wrap.</dd></dl>

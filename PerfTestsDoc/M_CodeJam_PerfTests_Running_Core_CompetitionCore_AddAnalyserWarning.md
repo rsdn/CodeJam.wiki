@@ -46,6 +46,7 @@ static member AddAnalyserWarning :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>competitionState</dt><dd>Type: <a href="T_CodeJam_PerfTests_Running_Core_CompetitionState">CodeJam.PerfTests.Running.Core.CompetitionState</a><br />State of the run.</dd><dt>warnings</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/6sh2ey19" target="_blank">System.Collections.Generic.List</a>(IWarning)<br />The list the warnings will be added to.</dd><dt>severity</dt><dd>Type: <a href="T_CodeJam_PerfTests_Running_Messages_MessageSeverity">CodeJam.PerfTests.Running.Messages.MessageSeverity</a><br />Severity of the message.</dd><dt>message</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The message.</dd><dt>report (Optional)</dt><dd>Type: BenchmarkReport<br />The report the message belongs to.</dd></dl>

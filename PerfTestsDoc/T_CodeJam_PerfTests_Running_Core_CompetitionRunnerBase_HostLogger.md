@@ -30,6 +30,7 @@ type HostLogger =
     end
 ```
 
+<br />
 The CompetitionRunnerBase.HostLogger type exposes the following members.
 
 

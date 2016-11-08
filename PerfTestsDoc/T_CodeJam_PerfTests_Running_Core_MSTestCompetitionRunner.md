@@ -29,6 +29,7 @@ type MSTestCompetitionRunner =
     end
 ```
 
+<br />
 The MSTestCompetitionRunner type exposes the following members.
 
 

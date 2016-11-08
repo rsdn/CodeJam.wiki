@@ -22,6 +22,7 @@ Public Sub New
 new : unit -> XunitCompetitionRunner
 ```
 
+<br />
 
 ## See Also
 

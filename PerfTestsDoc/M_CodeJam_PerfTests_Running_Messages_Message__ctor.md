@@ -42,6 +42,7 @@ new :
         messageText : string -> Message
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>runNumber</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />Number of the run the message belongs to.</dd><dt>runMessageNumber</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />Number of the message in the run.</dd><dt>elapsed</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">System.TimeSpan</a><br />Time elapsed from the start of the benchmark.</dd><dt>messageSource</dt><dd>Type: <a href="T_CodeJam_PerfTests_Running_Messages_MessageSource">CodeJam.PerfTests.Running.Messages.MessageSource</a><br />Source of the message.</dd><dt>messageSeverity</dt><dd>Type: <a href="T_CodeJam_PerfTests_Running_Messages_MessageSeverity">CodeJam.PerfTests.Running.Messages.MessageSeverity</a><br />Severity of the message.</dd><dt>messageText</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />>Text of the message.</dd></dl>

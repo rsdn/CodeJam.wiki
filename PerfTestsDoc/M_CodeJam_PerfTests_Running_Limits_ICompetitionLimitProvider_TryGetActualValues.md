@@ -31,6 +31,7 @@ abstract TryGetActualValues :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>benchmark</dt><dd>Type: Benchmark<br />The benchmark.</dd><dt>summary</dt><dd>Type: Summary<br />Summary for the run.</dd></dl>

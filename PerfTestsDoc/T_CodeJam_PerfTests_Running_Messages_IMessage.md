@@ -22,6 +22,7 @@ Public Interface IMessage
 type IMessage =  interface end
 ```
 
+<br />
 The IMessage type exposes the following members.
 
 

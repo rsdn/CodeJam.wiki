@@ -29,6 +29,7 @@ type CompetitionBaselineAttribute =
     end
 ```
 
+<br />
 The CompetitionBaselineAttribute type exposes the following members.
 
 

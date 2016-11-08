@@ -29,6 +29,7 @@ type MSTestHostLogger =
     end
 ```
 
+<br />
 The MSTestCompetitionRunner.MSTestHostLogger type exposes the following members.
 
 

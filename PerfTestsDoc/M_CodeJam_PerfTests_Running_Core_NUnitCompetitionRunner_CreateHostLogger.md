@@ -29,6 +29,7 @@ override CreateHostLogger :
         hostLogMode : HostLogMode -> CompetitionRunnerBase.HostLogger 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>hostLogMode</dt><dd>Type: <a href="T_CodeJam_PerfTests_Loggers_HostLogMode">CodeJam.PerfTests.Loggers.HostLogMode</a><br />The host log mode.</dd></dl>

@@ -30,6 +30,7 @@ static member ToLogString :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>message</dt><dd>Type: <a href="T_CodeJam_PerfTests_Running_Messages_IMessage">CodeJam.PerfTests.Running.Messages.IMessage</a><br />\[Missing <param name="message"/> documentation for "M:CodeJam.PerfTests.Running.Core.CompetitionCore.ToLogString(CodeJam.PerfTests.Running.Messages.IMessage)"\]</dd></dl>

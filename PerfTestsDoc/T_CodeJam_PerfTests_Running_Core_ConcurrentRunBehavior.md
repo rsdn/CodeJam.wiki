@@ -22,6 +22,7 @@ Public Enumeration ConcurrentRunBehavior
 type ConcurrentRunBehavior
 ```
 
+<br />
 
 ## Members
 &nbsp;<table><tr><th></th><th>Member name</th><th>Value</th><th>Description</th></tr><tr><td /><td target="F:CodeJam.PerfTests.Running.Core.ConcurrentRunBehavior.Lock">**Lock**</td><td>0</td><td>Use global (cross-process) lock to prevent concurrent runs.</td></tr><tr><td /><td target="F:CodeJam.PerfTests.Running.Core.ConcurrentRunBehavior.Skip">**Skip**</td><td>1</td><td>Competition will be skipped.</td></tr><tr><td /><td target="F:CodeJam.PerfTests.Running.Core.ConcurrentRunBehavior.Default">**Default**</td><td>0</td><td>Same as Lock: use global (cross-process) lock to prevent concurrent runs.</td></tr></table>

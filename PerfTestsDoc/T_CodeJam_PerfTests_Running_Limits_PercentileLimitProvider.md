@@ -29,6 +29,7 @@ type PercentileLimitProvider =
     end
 ```
 
+<br />
 The PercentileLimitProvider type exposes the following members.
 
 

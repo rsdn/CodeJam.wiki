@@ -26,6 +26,7 @@ Public MustInherit Class CompetitionRunnerBase
 type CompetitionRunnerBase =  class end
 ```
 
+<br />
 The CompetitionRunnerBase type exposes the following members.
 
 

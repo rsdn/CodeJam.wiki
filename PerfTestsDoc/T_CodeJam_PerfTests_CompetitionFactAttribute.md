@@ -29,6 +29,7 @@ type CompetitionFactAttribute =
     end
 ```
 
+<br />
 The CompetitionFactAttribute type exposes the following members.
 
 

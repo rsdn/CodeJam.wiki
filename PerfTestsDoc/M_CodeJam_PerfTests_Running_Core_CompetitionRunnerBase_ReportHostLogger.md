@@ -31,6 +31,7 @@ abstract ReportHostLogger :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>logger</dt><dd>Type: <a href="T_CodeJam_PerfTests_Running_Core_CompetitionRunnerBase_HostLogger">CodeJam.PerfTests.Running.Core.CompetitionRunnerBase.HostLogger</a><br />The host logger.</dd><dt>summary</dt><dd>Type: Summary<br />The summary to report.</dd></dl>

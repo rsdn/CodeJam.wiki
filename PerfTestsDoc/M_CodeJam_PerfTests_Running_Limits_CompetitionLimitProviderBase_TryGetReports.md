@@ -37,6 +37,7 @@ static member TryGetReports :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>benchmark</dt><dd>Type: Benchmark<br />The benchmark.</dd><dt>summary</dt><dd>Type: Summary<br />Summary for the run.</dd><dt>baselineReport</dt><dd>Type: BenchmarkReport<br />The baseline report.</dd><dt>benchmarkReport</dt><dd>Type: BenchmarkReport<br />The benchmark report.</dd></dl>

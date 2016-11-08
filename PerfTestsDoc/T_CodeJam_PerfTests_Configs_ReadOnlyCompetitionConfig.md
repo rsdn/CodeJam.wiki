@@ -32,6 +32,7 @@ type ReadOnlyCompetitionConfig =
     end
 ```
 
+<br />
 The ReadOnlyCompetitionConfig type exposes the following members.
 
 

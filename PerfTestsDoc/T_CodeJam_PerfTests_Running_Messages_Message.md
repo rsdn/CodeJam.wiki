@@ -29,6 +29,7 @@ type Message =
     end
 ```
 
+<br />
 The Message type exposes the following members.
 
 

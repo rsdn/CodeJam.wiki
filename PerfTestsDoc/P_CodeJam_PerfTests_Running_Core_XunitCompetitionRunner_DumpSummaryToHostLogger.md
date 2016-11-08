@@ -24,6 +24,7 @@ abstract DumpSummaryToHostLogger : bool with get
 override DumpSummaryToHostLogger : bool with get
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`true` if the last run summary should be dumped into host logger; otherwise, `false`.

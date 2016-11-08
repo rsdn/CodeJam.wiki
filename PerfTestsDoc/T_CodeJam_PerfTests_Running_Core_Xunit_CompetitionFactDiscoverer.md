@@ -29,6 +29,7 @@ type CompetitionFactDiscoverer =
     end
 ```
 
+<br />
 The CompetitionFactDiscoverer type exposes the following members.
 
 

@@ -24,6 +24,7 @@ abstract PreviousRunLogUri : string with get
 override PreviousRunLogUri : string with get
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />The URI of the log that contains competition limits from previous run(s).

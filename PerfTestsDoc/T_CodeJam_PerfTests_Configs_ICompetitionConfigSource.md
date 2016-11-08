@@ -22,6 +22,7 @@ Public Interface ICompetitionConfigSource
 type ICompetitionConfigSource =  interface end
 ```
 
+<br />
 The ICompetitionConfigSource type exposes the following members.
 
 

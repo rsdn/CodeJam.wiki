@@ -25,6 +25,7 @@ Public Enumeration AppConfigLoggers
 type AppConfigLoggers
 ```
 
+<br />
 
 ## Members
 &nbsp;<table><tr><th></th><th>Member name</th><th>Value</th><th>Description</th></tr><tr><td /><td target="F:CodeJam.PerfTests.Running.Core.AppConfigLoggers.None">**None**</td><td>0</td><td>Do not log anything.</td></tr><tr><td /><td target="F:CodeJam.PerfTests.Running.Core.AppConfigLoggers.ImportantOnly">**ImportantOnly**</td><td>1</td><td>Add important-level logger.</td></tr><tr><td /><td target="F:CodeJam.PerfTests.Running.Core.AppConfigLoggers.Detailed">**Detailed**</td><td>2</td><td>Add detailed logger.</td></tr><tr><td /><td target="F:CodeJam.PerfTests.Running.Core.AppConfigLoggers.Both">**Both**</td><td>3</td><td>Use both important-level and full loggers.</td></tr></table>

@@ -22,6 +22,7 @@ Public Sub New
 new : unit -> CompetitionBenchmarkAttribute
 ```
 
+<br />
 
 ## See Also
 

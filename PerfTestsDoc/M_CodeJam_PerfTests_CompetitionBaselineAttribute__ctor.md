@@ -22,6 +22,7 @@ Public Sub New
 new : unit -> CompetitionBaselineAttribute
 ```
 
+<br />
 
 ## See Also
 

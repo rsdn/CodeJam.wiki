@@ -24,6 +24,7 @@ abstract MessageSource : MessageSource with get
 override MessageSource : MessageSource with get
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="T_CodeJam_PerfTests_Running_Messages_MessageSource">MessageSource</a><br />Source of the message.

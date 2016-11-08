@@ -29,6 +29,7 @@ type NUnitCompetitionRunner =
     end
 ```
 
+<br />
 The NUnitCompetitionRunner type exposes the following members.
 
 

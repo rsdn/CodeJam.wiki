@@ -31,6 +31,7 @@ static member ShouldBeUpdatedMin :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>minLimit</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />The minimum limit.</dd><dt>newMinLimit</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />The new minimum limit.</dd></dl>

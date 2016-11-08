@@ -24,6 +24,7 @@ abstract Config : ICompetitionConfig with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="T_CodeJam_PerfTests_Configs_ICompetitionConfig">ICompetitionConfig</a><br />The competition config.

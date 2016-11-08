@@ -27,6 +27,7 @@ new :
         logMode : HostLogMode -> MSTestHostLogger
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>logMode</dt><dd>Type: <a href="T_CodeJam_PerfTests_Loggers_HostLogMode">CodeJam.PerfTests.Loggers.HostLogMode</a><br />Host logging mode.</dd></dl>

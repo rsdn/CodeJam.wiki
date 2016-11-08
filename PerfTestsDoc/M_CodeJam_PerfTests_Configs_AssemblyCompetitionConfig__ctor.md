@@ -27,6 +27,7 @@ new :
         targetAssembly : Assembly -> AssemblyCompetitionConfig
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>targetAssembly</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/xbe1wdx9" target="_blank">System.Reflection.Assembly</a><br />The assembly for which the config should be created.</dd></dl>

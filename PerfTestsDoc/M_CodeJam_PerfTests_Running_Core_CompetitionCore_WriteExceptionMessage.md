@@ -42,6 +42,7 @@ static member WriteExceptionMessage :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>competitionState</dt><dd>Type: <a href="T_CodeJam_PerfTests_Running_Core_CompetitionState">CodeJam.PerfTests.Running.Core.CompetitionState</a><br />State of the run.</dd><dt>messageSource</dt><dd>Type: <a href="T_CodeJam_PerfTests_Running_Messages_MessageSource">CodeJam.PerfTests.Running.Messages.MessageSource</a><br />Source of the message.</dd><dt>messageSeverity</dt><dd>Type: <a href="T_CodeJam_PerfTests_Running_Messages_MessageSeverity">CodeJam.PerfTests.Running.Messages.MessageSeverity</a><br />Severity of the message.</dd><dt>message</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The explanation for the exception.</dd><dt>ex</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/c18k6c59" target="_blank">System.Exception</a><br />The exception to write.</dd></dl>

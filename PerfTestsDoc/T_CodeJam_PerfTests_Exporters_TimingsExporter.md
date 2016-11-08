@@ -29,6 +29,7 @@ type TimingsExporter =
     end
 ```
 
+<br />
 The TimingsExporter type exposes the following members.
 
 

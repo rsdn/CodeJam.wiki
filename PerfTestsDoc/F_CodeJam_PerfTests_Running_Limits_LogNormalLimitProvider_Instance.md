@@ -22,6 +22,7 @@ Public Shared ReadOnly Instance As ICompetitionLimitProvider
 static val Instance: ICompetitionLimitProvider
 ```
 
+<br />
 
 #### Field Value
 Type: <a href="T_CodeJam_PerfTests_Running_Limits_ICompetitionLimitProvider">ICompetitionLimitProvider</a>

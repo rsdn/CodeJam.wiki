@@ -24,6 +24,7 @@ member MaxRatioRounded : float with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">Double</a><br />The maximum timing ratio (rounded, two digits).

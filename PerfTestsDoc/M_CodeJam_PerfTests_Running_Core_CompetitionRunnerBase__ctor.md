@@ -22,6 +22,7 @@ Protected Sub New
 new : unit -> CompetitionRunnerBase
 ```
 
+<br />
 
 ## See Also
 

@@ -22,6 +22,7 @@ Public Shared ReadOnly P20To80 As ICompetitionLimitProvider
 static val P20To80: ICompetitionLimitProvider
 ```
 
+<br />
 
 #### Field Value
 Type: <a href="T_CodeJam_PerfTests_Running_Limits_ICompetitionLimitProvider">ICompetitionLimitProvider</a>

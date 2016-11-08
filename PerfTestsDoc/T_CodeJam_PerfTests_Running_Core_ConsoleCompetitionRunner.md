@@ -29,6 +29,7 @@ type ConsoleCompetitionRunner =
     end
 ```
 
+<br />
 The ConsoleCompetitionRunner type exposes the following members.
 
 

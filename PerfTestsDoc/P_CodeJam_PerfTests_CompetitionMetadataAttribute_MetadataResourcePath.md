@@ -25,6 +25,7 @@ member MetadataResourcePath : string with get, set
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />The relative path to the resource containing xml document with competition limits.

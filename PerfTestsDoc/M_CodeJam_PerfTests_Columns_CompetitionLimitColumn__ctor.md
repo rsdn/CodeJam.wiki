@@ -30,6 +30,7 @@ new :
         useMaxRatio : bool -> CompetitionLimitColumn
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>competitionLimitProvider</dt><dd>Type: <a href="T_CodeJam_PerfTests_Running_Limits_ICompetitionLimitProvider">CodeJam.PerfTests.Running.Limits.ICompetitionLimitProvider</a><br />The competition limit provider.</dd><dt>useMaxRatio</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />Use maximum timing ratio relative to the baseline. if set to `false` the minimum one used.</dd></dl>

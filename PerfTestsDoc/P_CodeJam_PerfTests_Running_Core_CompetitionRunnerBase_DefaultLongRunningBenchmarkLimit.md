@@ -24,6 +24,7 @@ abstract DefaultLongRunningBenchmarkLimit : TimeSpan with get
 override DefaultLongRunningBenchmarkLimit : TimeSpan with get
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">TimeSpan</a><br />The default timing limit to detect long-running benchmarks.

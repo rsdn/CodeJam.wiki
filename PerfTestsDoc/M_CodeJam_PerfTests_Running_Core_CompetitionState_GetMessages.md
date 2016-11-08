@@ -23,6 +23,7 @@ member GetMessages : unit -> IMessage[]
 
 ```
 
+<br />
 
 #### Return Value
 Type: <a href="T_CodeJam_PerfTests_Running_Messages_IMessage">IMessage</a>[]<br />All messages for the competition

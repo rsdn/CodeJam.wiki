@@ -33,6 +33,7 @@ override GetValue :
         benchmark : Benchmark -> string 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>summary</dt><dd>Type: Summary<br />Summary for the run.</dd><dt>benchmark</dt><dd>Type: Benchmark<br />The benchmark.</dd></dl>

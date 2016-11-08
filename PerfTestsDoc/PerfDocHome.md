@@ -1,6 +1,15 @@
-# Namespaces
+# CodeJam.PerfTests Namespace
  
 
+\[Missing <summary> documentation for "N:CodeJam.PerfTests"\]
 
-## Namespaces
-&nbsp;<table><tr><th>Namespace</th><th>Description</th></tr><tr><td><a href="N_CodeJam_PerfTests">CodeJam.PerfTests</a></td><td></td></tr><tr><td><a href="N_CodeJam_PerfTests_Columns">CodeJam.PerfTests.Columns</a></td><td></td></tr><tr><td><a href="N_CodeJam_PerfTests_Configs">CodeJam.PerfTests.Configs</a></td><td></td></tr><tr><td><a href="N_CodeJam_PerfTests_Exporters">CodeJam.PerfTests.Exporters</a></td><td></td></tr><tr><td><a href="N_CodeJam_PerfTests_Loggers">CodeJam.PerfTests.Loggers</a></td><td></td></tr><tr><td><a href="N_CodeJam_PerfTests_Running_Console">CodeJam.PerfTests.Running.Console</a></td><td></td></tr><tr><td><a href="N_CodeJam_PerfTests_Running_Core">CodeJam.PerfTests.Running.Core</a></td><td></td></tr><tr><td><a href="N_CodeJam_PerfTests_Running_Core_Xunit">CodeJam.PerfTests.Running.Core.Xunit</a></td><td></td></tr><tr><td><a href="N_CodeJam_PerfTests_Running_Limits">CodeJam.PerfTests.Running.Limits</a></td><td></td></tr><tr><td><a href="N_CodeJam_PerfTests_Running_Messages">CodeJam.PerfTests.Running.Messages</a></td><td></td></tr></table>&nbsp;
+
+## Classes
+&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_PerfTests_Competition">Competition</a></td><td>
+NUnit runner for competition performance tests.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_PerfTests_CompetitionBaselineAttribute">CompetitionBaselineAttribute</a></td><td>
+Attribute for baseline competition benchmark.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_PerfTests_CompetitionBenchmarkAttribute">CompetitionBenchmarkAttribute</a></td><td>
+Attribute for competition benchmark.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_PerfTests_CompetitionConfigAttribute">CompetitionConfigAttribute</a></td><td>
+Default competition config attribute.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_PerfTests_CompetitionFactAttribute">CompetitionFactAttribute</a></td><td>
+Enables performance tests under xUnit.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_PerfTests_CompetitionHelpers">CompetitionHelpers</a></td><td>
+Reusable API for performance tests.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_PerfTests_CompetitionMetadataAttribute">CompetitionMetadataAttribute</a></td><td>
+Attribute for benchmark classes that stores competition limits as embedded xml resource.</td></tr></table>&nbsp;

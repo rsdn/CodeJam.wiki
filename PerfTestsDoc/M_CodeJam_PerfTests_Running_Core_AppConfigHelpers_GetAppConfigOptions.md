@@ -28,6 +28,7 @@ static member GetAppConfigOptions :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>assembliesToCheck</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/xbe1wdx9" target="_blank">System.Reflection.Assembly</a>[]<br />Assemblies to check for the config section if the app.config does not contain the section.</dd></dl>

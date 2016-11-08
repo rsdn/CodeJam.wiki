@@ -27,6 +27,7 @@ new :
         configType : Type -> CompetitionConfigAttribute
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>configType</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">System.Type</a><br />The type of the competition config. Should have a public constructor without parameters.</dd></dl>

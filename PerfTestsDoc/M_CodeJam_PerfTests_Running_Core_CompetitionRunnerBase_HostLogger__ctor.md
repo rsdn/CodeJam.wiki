@@ -30,6 +30,7 @@ new :
         logMode : HostLogMode -> HostLogger
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>wrappedLogger</dt><dd>Type: ILogger<br />The logger to redirect the output. Cannot be null.</dd><dt>logMode</dt><dd>Type: <a href="T_CodeJam_PerfTests_Loggers_HostLogMode">CodeJam.PerfTests.Loggers.HostLogMode</a><br />Host logging mode.</dd></dl>

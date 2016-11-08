@@ -29,6 +29,7 @@ override ShouldWrite :
         logKind : LogKind -> bool 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>logKind</dt><dd>Type: LogKind<br />The kind of log message.</dd></dl>

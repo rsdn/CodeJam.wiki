@@ -24,6 +24,7 @@ member Config : IConfig with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: IConfig<br />The config.

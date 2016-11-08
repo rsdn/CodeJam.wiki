@@ -33,6 +33,7 @@ type ManualCompetitionConfig =
     end
 ```
 
+<br />
 The ManualCompetitionConfig type exposes the following members.
 
 

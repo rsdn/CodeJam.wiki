@@ -31,6 +31,7 @@ static member ShouldBeUpdatedMax :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>maxLimit</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />The maximum limit.</dd><dt>newMaxLimit</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />The new maximum limit.</dd></dl>

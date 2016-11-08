@@ -22,6 +22,7 @@ Public Shared ReadOnly Instance As TimingsExporter
 static val Instance: TimingsExporter
 ```
 
+<br />
 
 #### Field Value
 Type: <a href="T_CodeJam_PerfTests_Exporters_TimingsExporter">TimingsExporter</a>

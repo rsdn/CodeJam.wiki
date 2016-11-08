@@ -27,6 +27,7 @@ new :
         metadataResourceName : string -> CompetitionMetadataAttribute
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>metadataResourceName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The name of the resource containing xml document with competition limits. If the <a href="P_CodeJam_PerfTests_CompetitionMetadataAttribute_MetadataResourcePath">MetadataResourcePath</a> is not set the resource file should be placed in the direcory with the source file for the benchmark. See remarks section at attribute documentation for detailed example.</dd></dl>

@@ -28,6 +28,7 @@ static member FlushLoggers :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>config</dt><dd>Type: IConfig<br />Config with loggers.</dd></dl>

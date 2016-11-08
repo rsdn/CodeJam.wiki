@@ -22,6 +22,7 @@ Public Shared ReadOnly DefaultConfigAnnotate As ICompetitionConfig
 static val DefaultConfigAnnotate: ICompetitionConfig
 ```
 
+<br />
 
 #### Field Value
 Type: <a href="T_CodeJam_PerfTests_Configs_ICompetitionConfig">ICompetitionConfig</a>

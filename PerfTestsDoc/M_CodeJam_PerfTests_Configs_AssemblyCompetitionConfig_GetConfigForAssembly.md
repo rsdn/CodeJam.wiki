@@ -28,6 +28,7 @@ static member GetConfigForAssembly :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>targetAssembly</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/xbe1wdx9" target="_blank">System.Reflection.Assembly</a><br />The target assembly.</dd></dl>

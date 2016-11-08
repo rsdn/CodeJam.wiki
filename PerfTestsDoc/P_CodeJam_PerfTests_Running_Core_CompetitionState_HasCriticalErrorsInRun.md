@@ -24,6 +24,7 @@ member HasCriticalErrorsInRun : bool with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`true` if there's a critical-severity messages for the current run.

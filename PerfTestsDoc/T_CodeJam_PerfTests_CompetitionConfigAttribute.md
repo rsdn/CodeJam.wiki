@@ -32,6 +32,7 @@ type CompetitionConfigAttribute =
     end
 ```
 
+<br />
 The CompetitionConfigAttribute type exposes the following members.
 
 

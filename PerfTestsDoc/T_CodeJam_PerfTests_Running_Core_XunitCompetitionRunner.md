@@ -29,6 +29,7 @@ type XunitCompetitionRunner =
     end
 ```
 
+<br />
 The XunitCompetitionRunner type exposes the following members.
 
 

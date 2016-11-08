@@ -24,6 +24,7 @@ abstract RerunIfLimitsFailed : bool with get
 override RerunIfLimitsFailed : bool with get
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`true` if reruns should be performed if competition limits check failed.

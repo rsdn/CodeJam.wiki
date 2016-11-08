@@ -24,6 +24,7 @@ member LastRunSummary : Summary with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: Summary<br />The summary for the last completed run.

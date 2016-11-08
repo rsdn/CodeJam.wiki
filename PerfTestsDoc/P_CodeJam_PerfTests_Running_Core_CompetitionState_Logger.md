@@ -24,6 +24,7 @@ member Logger : ILogger with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: ILogger<br />The logger.

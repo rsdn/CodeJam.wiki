@@ -23,6 +23,7 @@ abstract ToString : unit -> string
 override ToString : unit -> string 
 ```
 
+<br />
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />A <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a> that represents this instance.

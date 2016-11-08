@@ -29,6 +29,7 @@ type LogNormalLimitProvider =
     end
 ```
 
+<br />
 The LogNormalLimitProvider type exposes the following members.
 
 

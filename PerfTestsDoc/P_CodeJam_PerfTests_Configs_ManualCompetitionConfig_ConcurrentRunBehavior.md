@@ -25,6 +25,7 @@ abstract ConcurrentRunBehavior : ConcurrentRunBehavior with get, set
 override ConcurrentRunBehavior : ConcurrentRunBehavior with get, set
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="T_CodeJam_PerfTests_Running_Core_ConcurrentRunBehavior">ConcurrentRunBehavior</a><br />Behavior for concurrent competition runs.

@@ -22,6 +22,7 @@ Public Interface ICompetitionLimitProvider
 type ICompetitionLimitProvider =  interface end
 ```
 
+<br />
 The ICompetitionLimitProvider type exposes the following members.
 
 

@@ -25,6 +25,7 @@ Public Class HostLogger
 type HostLogger =  class end
 ```
 
+<br />
 The HostLogger type exposes the following members.
 
 

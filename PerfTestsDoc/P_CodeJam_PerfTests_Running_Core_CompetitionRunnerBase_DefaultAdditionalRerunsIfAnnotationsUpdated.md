@@ -24,6 +24,7 @@ abstract DefaultAdditionalRerunsIfAnnotationsUpdated : int with get
 override DefaultAdditionalRerunsIfAnnotationsUpdated : int with get
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />The count of additional runs performed after updating the limits annotations.

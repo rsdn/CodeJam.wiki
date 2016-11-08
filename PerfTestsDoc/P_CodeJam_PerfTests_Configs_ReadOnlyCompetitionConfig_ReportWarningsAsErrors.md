@@ -24,6 +24,7 @@ abstract ReportWarningsAsErrors : bool with get
 override ReportWarningsAsErrors : bool with get
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`true` if competition warnings should be reported as errors; otherwise, `false`.

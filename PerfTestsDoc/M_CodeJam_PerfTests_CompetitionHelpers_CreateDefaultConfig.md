@@ -32,6 +32,7 @@ static member CreateDefaultConfig :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>job (Optional)</dt><dd>Type: IJob<br />The job for the config. Default one will be used if `null`.</dd></dl>

@@ -27,6 +27,7 @@ Public NotInheritable Class ConsoleCompetition
 type ConsoleCompetition =  class end
 ```
 
+<br />
 
 ## Methods
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_PerfTests_Running_Console_ConsoleCompetition_Run">Run(Assembly, ICompetitionConfig)</a></td><td>

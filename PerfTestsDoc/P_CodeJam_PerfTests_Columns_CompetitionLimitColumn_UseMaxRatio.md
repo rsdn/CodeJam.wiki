@@ -24,6 +24,7 @@ member UseMaxRatio : bool with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />If `true`: use maximum timing ratio relative to the baseline. if set to `false` the minimum one used.

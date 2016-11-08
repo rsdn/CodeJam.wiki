@@ -25,6 +25,7 @@ abstract AllowLongRunningBenchmarks : bool with get, set
 override AllowLongRunningBenchmarks : bool with get, set
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />True if the analyser should not warn on benchmark runs that take longer than 0.5 sec to complete.

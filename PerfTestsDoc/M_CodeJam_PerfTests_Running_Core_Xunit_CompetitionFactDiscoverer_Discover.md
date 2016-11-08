@@ -37,6 +37,7 @@ override Discover :
         factAttribute : IAttributeInfo -> IEnumerable<IXunitTestCase> 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>discoveryOptions</dt><dd>Type: ITestFrameworkDiscoveryOptions<br />The discovery options to be used.</dd><dt>testMethod</dt><dd>Type: ITestMethod<br />The test method the test cases belong to.</dd><dt>factAttribute</dt><dd>Type: IAttributeInfo<br />The fact attribute attached to the test method.</dd></dl>

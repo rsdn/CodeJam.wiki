@@ -24,6 +24,7 @@ member Elapsed : TimeSpan with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">TimeSpan</a><br />Time elapsed since start of the competition.

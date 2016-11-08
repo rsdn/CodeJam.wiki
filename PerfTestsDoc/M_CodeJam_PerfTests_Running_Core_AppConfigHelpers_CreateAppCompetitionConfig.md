@@ -38,6 +38,7 @@ static member CreateAppCompetitionConfig :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>targetAssembly</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/xbe1wdx9" target="_blank">System.Reflection.Assembly</a><br />The assembly for which the config should be created.</dd><dt>createOptions</dt><dd>Type: <a href="T_CodeJam_PerfTests_Running_Core_AppConfigOptions">CodeJam.PerfTests.Running.Core.AppConfigOptions</a><br />Assembly-level options.</dd><dt>job (Optional)</dt><dd>Type: IJob<br />The job for the config. Default one will be used if `null`.</dd></dl>

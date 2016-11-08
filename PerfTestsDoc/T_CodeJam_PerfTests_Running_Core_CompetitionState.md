@@ -25,6 +25,7 @@ Public Class CompetitionState
 type CompetitionState =  class end
 ```
 
+<br />
 The CompetitionState type exposes the following members.
 
 

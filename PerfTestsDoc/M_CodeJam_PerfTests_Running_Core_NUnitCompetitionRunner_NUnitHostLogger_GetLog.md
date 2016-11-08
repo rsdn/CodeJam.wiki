@@ -23,6 +23,7 @@ member GetLog : unit -> string
 
 ```
 
+<br />
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />String with the log content.

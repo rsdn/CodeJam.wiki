@@ -33,6 +33,7 @@ new :
         limitModeDelta : int -> PercentileLimitProvider
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>minRatioPercentile</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The percentile for the minimum timing ratio.</dd><dt>maxRatioPercentile</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />>The percentile for the maximum timing ratio.</dd><dt>limitModeDelta</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />Delta to loose percentiles by. Used for <a href="M_CodeJam_PerfTests_Running_Limits_ICompetitionLimitProvider_TryGetCompetitionLimit">TryGetCompetitionLimit(Benchmark, Summary)</a>.</dd></dl>

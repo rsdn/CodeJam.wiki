@@ -30,6 +30,7 @@ static member IsWarningOrHigher :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>severity</dt><dd>Type: <a href="T_CodeJam_PerfTests_Running_Messages_MessageSeverity">CodeJam.PerfTests.Running.Messages.MessageSeverity</a><br />The severity to check.</dd></dl>

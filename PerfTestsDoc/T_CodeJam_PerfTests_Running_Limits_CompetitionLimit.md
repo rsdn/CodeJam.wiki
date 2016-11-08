@@ -25,6 +25,7 @@ Public Class CompetitionLimit
 type CompetitionLimit =  class end
 ```
 
+<br />
 The CompetitionLimit type exposes the following members.
 
 

@@ -29,6 +29,7 @@ type XunitHostLogger =
     end
 ```
 
+<br />
 The XunitCompetitionRunner.XunitHostLogger type exposes the following members.
 
 

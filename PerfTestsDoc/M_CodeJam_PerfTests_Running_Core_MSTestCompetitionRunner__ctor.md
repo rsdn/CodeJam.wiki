@@ -22,6 +22,7 @@ Public Sub New
 new : unit -> MSTestCompetitionRunner
 ```
 
+<br />
 
 ## See Also
 

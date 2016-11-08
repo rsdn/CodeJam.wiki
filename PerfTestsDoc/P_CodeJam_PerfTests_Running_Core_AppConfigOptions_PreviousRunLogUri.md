@@ -25,6 +25,7 @@ member PreviousRunLogUri : string with get, set
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />The value for <a href="P_CodeJam_PerfTests_Configs_ICompetitionConfig_PreviousRunLogUri">PreviousRunLogUri</a>.

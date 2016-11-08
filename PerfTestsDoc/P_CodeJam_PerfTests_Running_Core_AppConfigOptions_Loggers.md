@@ -25,6 +25,7 @@ member Loggers : AppConfigLoggers with get, set
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="T_CodeJam_PerfTests_Running_Core_AppConfigLoggers">AppConfigLoggers</a><br />Assembly-level loggers that should be used.

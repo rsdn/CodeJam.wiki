@@ -27,6 +27,7 @@ Public NotInheritable Class CompetitionHelpers
 type CompetitionHelpers =  class end
 ```
 
+<br />
 The CompetitionHelpers type exposes the following members.
 
 

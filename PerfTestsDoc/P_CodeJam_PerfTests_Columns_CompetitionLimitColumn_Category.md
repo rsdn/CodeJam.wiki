@@ -24,6 +24,7 @@ abstract Category : ColumnCategory with get
 override Category : ColumnCategory with get
 ```
 
+<br />
 
 #### Property Value
 Type: ColumnCategory<br />The category of the column.

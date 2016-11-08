@@ -33,6 +33,7 @@ override ExportToLog :
         logger : ILogger -> unit 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>summary</dt><dd>Type: Summary<br />Summary for the run.</dd><dt>logger</dt><dd>Type: ILogger<br />The logger.</dd></dl>

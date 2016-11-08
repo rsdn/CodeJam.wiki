@@ -25,6 +25,7 @@ Public Class AppConfigOptions
 type AppConfigOptions =  class end
 ```
 
+<br />
 The AppConfigOptions type exposes the following members.
 
 

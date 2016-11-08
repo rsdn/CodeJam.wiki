@@ -28,6 +28,7 @@ member Add :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>config</dt><dd>Type: IConfig<br />The config to init from.</dd></dl>

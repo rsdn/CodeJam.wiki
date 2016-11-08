@@ -29,6 +29,7 @@ type CompetitionMetadataAttribute =
     end
 ```
 
+<br />
 The CompetitionMetadataAttribute type exposes the following members.
 
 

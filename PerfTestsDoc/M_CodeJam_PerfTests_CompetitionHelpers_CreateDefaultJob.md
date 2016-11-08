@@ -32,6 +32,7 @@ static member CreateDefaultJob :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>platform (Optional)</dt><dd>Type: Platform<br />Target platform for the job.</dd></dl>

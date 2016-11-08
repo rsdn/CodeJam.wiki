@@ -29,6 +29,7 @@ type CompetitionLimitColumn =
     end
 ```
 
+<br />
 The CompetitionLimitColumn type exposes the following members.
 
 

@@ -22,6 +22,7 @@ Public Sub New
 new : unit -> ConsoleCompetitionRunner
 ```
 
+<br />
 
 ## See Also
 

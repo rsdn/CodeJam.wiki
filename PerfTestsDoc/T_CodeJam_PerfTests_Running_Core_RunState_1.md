@@ -27,6 +27,7 @@ Public Class RunState(Of T As {Class, New})
 type RunState<'T when 'T : not struct, new()> =  class end
 ```
 
+<br />
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd>The type of run state object.</dd></dl>&nbsp;

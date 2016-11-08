@@ -22,6 +22,7 @@ Public Shared ReadOnly Ignored As CompetitionLimit
 static val Ignored: CompetitionLimit
 ```
 
+<br />
 
 #### Field Value
 Type: <a href="T_CodeJam_PerfTests_Running_Limits_CompetitionLimit">CompetitionLimit</a>

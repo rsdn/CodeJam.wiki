@@ -22,6 +22,7 @@ Public Shared ReadOnly RunState As RunState(Of CompetitionState)
 static val RunState: RunState<CompetitionState>
 ```
 
+<br />
 
 #### Field Value
 Type: <a href="T_CodeJam_PerfTests_Running_Core_RunState_1">RunState</a>(<a href="T_CodeJam_PerfTests_Running_Core_CompetitionState">CompetitionState</a>)

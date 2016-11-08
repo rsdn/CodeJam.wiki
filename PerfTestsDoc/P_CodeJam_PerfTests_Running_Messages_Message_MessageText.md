@@ -24,6 +24,7 @@ abstract MessageText : string with get
 override MessageText : string with get
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />The text of the message.

@@ -27,6 +27,7 @@ new :
         diagnosticMessageSink : IMessageSink -> CompetitionFactDiscoverer
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>diagnosticMessageSink</dt><dd>Type: IMessageSink<br />The diagnostic message sink.</dd></dl>

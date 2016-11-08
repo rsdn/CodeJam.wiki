@@ -29,6 +29,7 @@ override PreprocessLine :
         text : string -> bool 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>text</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The text of the log line.</dd></dl>

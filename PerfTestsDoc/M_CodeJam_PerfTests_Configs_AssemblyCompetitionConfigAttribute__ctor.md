@@ -27,6 +27,7 @@ new :
         anyTypeFromTargetAssembly : Type -> AssemblyCompetitionConfigAttribute
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>anyTypeFromTargetAssembly</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">System.Type</a><br />Any type from assembly the attribute is applied to.</dd></dl>

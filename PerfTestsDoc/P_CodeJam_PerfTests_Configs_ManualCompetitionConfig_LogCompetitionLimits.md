@@ -25,6 +25,7 @@ abstract LogCompetitionLimits : bool with get, set
 override LogCompetitionLimits : bool with get, set
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`true` if competition limits should be logged; otherwise, `false`.

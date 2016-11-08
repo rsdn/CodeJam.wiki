@@ -30,6 +30,7 @@ type AssemblyCompetitionConfig =
     end
 ```
 
+<br />
 The AssemblyCompetitionConfig type exposes the following members.
 
 

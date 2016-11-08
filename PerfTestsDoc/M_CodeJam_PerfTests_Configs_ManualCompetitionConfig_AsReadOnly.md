@@ -23,6 +23,7 @@ member AsReadOnly : unit -> ICompetitionConfig
 
 ```
 
+<br />
 
 #### Return Value
 Type: <a href="T_CodeJam_PerfTests_Configs_ICompetitionConfig">ICompetitionConfig</a><br />Read-only wrapper for the config

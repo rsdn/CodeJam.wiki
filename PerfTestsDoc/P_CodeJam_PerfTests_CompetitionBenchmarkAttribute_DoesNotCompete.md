@@ -25,6 +25,7 @@ member DoesNotCompete : bool with get, set
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`true` if the benchmark does not take part in competition and should not be validated.

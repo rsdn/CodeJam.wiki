@@ -25,6 +25,7 @@ abstract UpdateSourceAnnotations : bool with get, set
 override UpdateSourceAnnotations : bool with get, set
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`true` if the analyser should update source annotations if competition limits check failed; otherwise, `false`.

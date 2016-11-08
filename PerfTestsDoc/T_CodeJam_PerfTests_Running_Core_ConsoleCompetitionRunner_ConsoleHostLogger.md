@@ -29,6 +29,7 @@ type ConsoleHostLogger =
     end
 ```
 
+<br />
 The ConsoleCompetitionRunner.ConsoleHostLogger type exposes the following members.
 
 

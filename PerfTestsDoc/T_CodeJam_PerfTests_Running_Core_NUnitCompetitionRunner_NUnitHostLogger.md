@@ -29,6 +29,7 @@ type NUnitHostLogger =
     end
 ```
 
+<br />
 The NUnitCompetitionRunner.NUnitHostLogger type exposes the following members.
 
 

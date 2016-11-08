@@ -28,6 +28,7 @@ static member Delay :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>cycles</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The number of cycles to delay.</dd></dl>

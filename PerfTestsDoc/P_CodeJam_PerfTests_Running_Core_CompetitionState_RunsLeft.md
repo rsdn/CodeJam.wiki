@@ -24,6 +24,7 @@ member RunsLeft : int with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />Expected count of runs left.

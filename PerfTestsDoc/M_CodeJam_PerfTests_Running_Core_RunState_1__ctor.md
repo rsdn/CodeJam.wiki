@@ -22,6 +22,7 @@ Public Sub New
 new : unit -> RunState
 ```
 
+<br />
 
 ## See Also
 

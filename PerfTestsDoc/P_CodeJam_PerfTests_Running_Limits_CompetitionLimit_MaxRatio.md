@@ -25,6 +25,7 @@ member MaxRatio : float with get, set
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">Double</a><br />The maximum timing ratio relative to the baseline.

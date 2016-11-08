@@ -22,6 +22,7 @@ Public Enumeration HostLogMode
 type HostLogMode
 ```
 
+<br />
 
 ## Members
 &nbsp;<table><tr><th></th><th>Member name</th><th>Value</th><th>Description</th></tr><tr><td /><td target="F:CodeJam.PerfTests.Loggers.HostLogMode.AllMessages">**AllMessages**</td><td>0</td><td>Log all messages.</td></tr><tr><td /><td target="F:CodeJam.PerfTests.Loggers.HostLogMode.PrefixedOrErrors">**PrefixedOrErrors**</td><td>1</td><td>Log error messages and messages with HostLogger.LogXyz prefixes.</td></tr><tr><td /><td target="F:CodeJam.PerfTests.Loggers.HostLogMode.PrefixedOnly">**PrefixedOnly**</td><td>2</td><td>Log messages with HostLogger.LogXyz prefixes only.</td></tr></table>

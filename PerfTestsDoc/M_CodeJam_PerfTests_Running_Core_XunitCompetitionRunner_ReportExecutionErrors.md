@@ -33,6 +33,7 @@ override ReportExecutionErrors :
         competitionState : CompetitionState -> unit 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>messages</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The messages to report.</dd><dt>competitionState</dt><dd>Type: <a href="T_CodeJam_PerfTests_Running_Core_CompetitionState">CodeJam.PerfTests.Running.Core.CompetitionState</a><br />State of the run.</dd></dl>

@@ -30,6 +30,7 @@ type CompetitionLimitProviderBase =
     end
 ```
 
+<br />
 The CompetitionLimitProviderBase type exposes the following members.
 
 

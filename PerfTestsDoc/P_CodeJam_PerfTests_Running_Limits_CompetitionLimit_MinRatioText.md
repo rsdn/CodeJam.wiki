@@ -24,6 +24,7 @@ member MinRatioText : string with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />The string representation of minimum timing ratio limit.

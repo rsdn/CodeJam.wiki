@@ -24,6 +24,7 @@ abstract ShortInfo : string with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />The short description for the provider.

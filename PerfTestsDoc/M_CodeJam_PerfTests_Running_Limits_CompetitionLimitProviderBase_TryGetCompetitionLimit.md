@@ -34,6 +34,7 @@ abstract TryGetCompetitionLimit :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>baselineReport</dt><dd>Type: BenchmarkReport<br />The baseline report.</dd><dt>benchmarkReport</dt><dd>Type: BenchmarkReport<br />The benchmark report.</dd><dt>limitMode</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />If `true` limit values should be returned. Actual values returned otherwise.</dd></dl>

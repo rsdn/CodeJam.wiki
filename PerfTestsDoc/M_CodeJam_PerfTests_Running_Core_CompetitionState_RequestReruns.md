@@ -31,6 +31,7 @@ member RequestReruns :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>additionalRunsCount</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />Count of additional runs.</dd><dt>explanationMessage</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The explanation message for therequest</dd></dl>

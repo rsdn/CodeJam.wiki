@@ -27,6 +27,7 @@ new :
         configFactory : Func<ICompetitionConfig> -> CompetitionConfigAttribute
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>configFactory</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">System.Func</a>(<a href="T_CodeJam_PerfTests_Configs_ICompetitionConfig">ICompetitionConfig</a>)<br />Instance of the competition config.</dd></dl>

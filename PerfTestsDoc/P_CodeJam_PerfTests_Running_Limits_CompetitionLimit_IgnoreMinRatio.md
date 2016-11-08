@@ -24,6 +24,7 @@ member IgnoreMinRatio : bool with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`true` if the minimum timing ratio limit is ignored; otherwise, `false`.

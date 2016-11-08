@@ -29,6 +29,7 @@ override OverrideDiagnosers :
         competitionConfig : ICompetitionConfig -> List<IDiagnoser> 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>competitionConfig</dt><dd>Type: <a href="T_CodeJam_PerfTests_Configs_ICompetitionConfig">CodeJam.PerfTests.Configs.ICompetitionConfig</a><br />The competition config.</dd></dl>

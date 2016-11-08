@@ -25,6 +25,7 @@ member TargetPlatform : Platform with get, set
 
 ```
 
+<br />
 
 #### Property Value
 Type: Platform<br />Target platform for the competition.

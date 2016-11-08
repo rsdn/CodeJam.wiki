@@ -29,6 +29,7 @@ Public NotInheritable Class CompetitionCore
 type CompetitionCore =  class end
 ```
 
+<br />
 The CompetitionCore type exposes the following members.
 
 

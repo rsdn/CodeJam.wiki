@@ -24,6 +24,7 @@ abstract MessageSeverity : MessageSeverity with get
 override MessageSeverity : MessageSeverity with get
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="T_CodeJam_PerfTests_Running_Messages_MessageSeverity">MessageSeverity</a><br />The severity of the message.

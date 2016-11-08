@@ -29,6 +29,7 @@ override IsAvailable :
         summary : Summary -> bool 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>summary</dt><dd>Type: Summary<br />Summary for the run.</dd></dl>

@@ -28,6 +28,7 @@ member CheckLimitsFor :
 
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>actualValues</dt><dd>Type: <a href="T_CodeJam_PerfTests_Running_Limits_CompetitionLimit">CodeJam.PerfTests.Running.Limits.CompetitionLimit</a><br />The limits for actual values.</dd></dl>

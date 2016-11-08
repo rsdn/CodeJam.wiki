@@ -24,6 +24,7 @@ member LogMode : HostLogMode with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="T_CodeJam_PerfTests_Loggers_HostLogMode">HostLogMode</a><br />The host logging mode.

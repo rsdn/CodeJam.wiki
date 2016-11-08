@@ -24,6 +24,7 @@ member SummaryFromAllRuns : IReadOnlyList<Summary> with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/hh192385" target="_blank">IReadOnlyList</a>(Summary)<br />The list of summaries from all runs.

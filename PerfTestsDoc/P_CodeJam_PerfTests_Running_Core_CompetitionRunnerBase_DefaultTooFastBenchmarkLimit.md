@@ -24,6 +24,7 @@ abstract DefaultTooFastBenchmarkLimit : TimeSpan with get
 override DefaultTooFastBenchmarkLimit : TimeSpan with get
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">TimeSpan</a><br />The timing limit for too fast runs

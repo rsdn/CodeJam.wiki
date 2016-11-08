@@ -27,6 +27,7 @@ Public NotInheritable Class AppConfigHelpers
 type AppConfigHelpers =  class end
 ```
 
+<br />
 The AppConfigHelpers type exposes the following members.
 
 

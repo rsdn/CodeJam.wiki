@@ -30,6 +30,7 @@ new :
         maxRatio : float -> CompetitionLimit
 ```
 
+<br />
 
 #### Parameters
 &nbsp;<dl><dt>minRatio</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />The minimum timing ratio relative to the baseline.</dd><dt>maxRatio</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />The maximum timing ratio relative to the baseline.</dd></dl>

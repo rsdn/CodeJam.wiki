@@ -24,6 +24,7 @@ member HighestMessageSeverityInRun : MessageSeverity with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="T_CodeJam_PerfTests_Running_Messages_MessageSeverity">MessageSeverity</a><br />The highest message severity for the run.

@@ -24,6 +24,7 @@ member WrappedLogger : ILogger with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: ILogger<br />The logger to redirect the output.

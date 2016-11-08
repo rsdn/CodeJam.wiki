@@ -29,6 +29,7 @@ type CompetitionBenchmarkAttribute =
     end
 ```
 
+<br />
 The CompetitionBenchmarkAttribute type exposes the following members.
 
 

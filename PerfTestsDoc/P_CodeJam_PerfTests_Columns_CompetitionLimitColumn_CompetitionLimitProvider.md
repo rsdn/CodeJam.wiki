@@ -24,6 +24,7 @@ member CompetitionLimitProvider : ICompetitionLimitProvider with get
 
 ```
 
+<br />
 
 #### Property Value
 Type: <a href="T_CodeJam_PerfTests_Running_Limits_ICompetitionLimitProvider">ICompetitionLimitProvider</a><br />The competition limit provider.
