@@ -9,32 +9,25 @@ Returns the constructor.
 
 **C#**<br />
 ``` C#
-public static ConstructorInfo Constructor<T>(
-	Expression<Func<T>> expression
-)
+public static ConstructorInfo Constructor<T>()
+where T : new()
 
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Function Constructor(Of T) ( 
-	expression As Expression(Of Func(Of T))
-) As ConstructorInfo
+Public Shared Function Constructor(Of T As New) As ConstructorInfo
 ```
 
 **F#**<br />
 ``` F#
-static member Constructor : 
-        expression : Expression<Func<'T>> -> ConstructorInfo 
+static member Constructor : unit -> ConstructorInfo  when 'T : new()
 
 ```
 
 
-#### Parameters
-&nbsp;<dl><dt>expression</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb335710" target="_blank">System.Linq.Expressions.Expression</a>(<a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">Func</a>(*T*))<br />The expression to analyze.</dd></dl>
-
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CodeJam.Reflection.InfoOf.Constructor``1"\]</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/b89d2dac" target="_blank">ConstructorInfo</a><br />The <a href="http://msdn2.microsoft.com/en-us/library/b89d2dac" target="_blank">ConstructorInfo</a> instance.
@@ -43,4 +36,4 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/b89d2dac" target="_blank
 
 
 #### Reference
-<a href="T_CodeJam_Reflection_InfoOf">InfoOf Class</a><br /><a href="N_CodeJam_Reflection">CodeJam.Reflection Namespace</a><br />
+<a href="T_CodeJam_Reflection_InfoOf">InfoOf Class</a><br /><a href="Overload_CodeJam_Reflection_InfoOf_Constructor">Constructor Overload</a><br /><a href="N_CodeJam_Reflection">CodeJam.Reflection Namespace</a><br />

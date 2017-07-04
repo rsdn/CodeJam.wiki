@@ -1,4 +1,4 @@
-# ReflectionEnumHelper.GetField(*T*) Method 
+# ReflectionEnumHelper.GetField(*TEnum*) Method 
  
 
 Searches for the public field with the specified enumeration value.
@@ -9,33 +9,33 @@ Searches for the public field with the specified enumeration value.
 
 **C#**<br />
 ``` C#
-public static FieldInfo GetField<T>(
-	T value
+public static FieldInfo GetField<TEnum>(
+	TEnum value
 )
-where T : struct, new()
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Function GetField(Of T As {Structure, New}) ( 
-	value As T
+Public Shared Function GetField(Of TEnum As {Structure, New}) ( 
+	value As TEnum
 ) As FieldInfo
 ```
 
 **F#**<br />
 ``` F#
 static member GetField : 
-        value : 'T -> FieldInfo  when 'T : struct, new()
+        value : 'TEnum -> FieldInfo  when 'TEnum : struct, new()
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>value</dt><dd>Type: *T*<br />An enumeration value.</dd></dl>
+&nbsp;<dl><dt>value</dt><dd>Type: *TEnum*<br />An enumeration value.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd>An enumeration type.</dd></dl>
+&nbsp;<dl><dt>TEnum</dt><dd>An enumeration type.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/d8c2tewk" target="_blank">FieldInfo</a><br />An object representing the public field with the specified enumeration value, if found; otherwise, null.

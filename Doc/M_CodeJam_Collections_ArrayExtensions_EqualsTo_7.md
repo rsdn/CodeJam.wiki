@@ -1,7 +1,7 @@
-# ArrayExtensions.EqualsTo Method (Int64[], Int64[])
+# ArrayExtensions.EqualsTo Method (String[], String[], StringComparison)
  
 
-Returns true, if length and content of *a* equals *b*.
+Returns true, if length and content of *a* equals *b*. A parameter specifies the culture, case, and sort rules used in the comparison.
 
 **Namespace:**&nbsp;<a href="N_CodeJam_Collections">CodeJam.Collections</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
 
@@ -10,8 +10,9 @@ Returns true, if length and content of *a* equals *b*.
 **C#**<br />
 ``` C#
 public static bool EqualsTo(
-	this long[] a,
-	long[] b
+	this string[] a,
+	string[] b,
+	StringComparison comparison
 )
 ```
 
@@ -19,8 +20,9 @@ public static bool EqualsTo(
 ``` VB
 <ExtensionAttribute>
 Public Shared Function EqualsTo ( 
-	a As Long(),
-	b As Long()
+	a As String(),
+	b As String(),
+	comparison As StringComparison
 ) As Boolean
 ```
 
@@ -28,17 +30,18 @@ Public Shared Function EqualsTo (
 ``` F#
 [<ExtensionAttribute>]
 static member EqualsTo : 
-        a : int64[] * 
-        b : int64[] -> bool 
+        a : string[] * 
+        b : string[] * 
+        comparison : StringComparison -> bool 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/6yy583ek" target="_blank">System.Int64</a>[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/6yy583ek" target="_blank">System.Int64</a>[]<br />The second array to compare.</dd></dl>
+&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a>[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a>[]<br />The second array to compare.</dd><dt>comparison</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/8d9k4871" target="_blank">System.StringComparison</a><br />One of the enumeration values that specifies the rules for the comparison.</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />True, if length and content of *a* equals *b*.
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />true, if length and content of *a* equals *b*.
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type . When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.

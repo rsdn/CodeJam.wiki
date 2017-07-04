@@ -37,7 +37,7 @@ static member ToInvariantString :
 &nbsp;<dl><dt>s</dt><dd>Type: *T*<br />Object to convert.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CodeJam.Strings.StringExtensions.ToInvariantString``1(``0)"\]</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />String representation of *s* according to rules of invariant culture.

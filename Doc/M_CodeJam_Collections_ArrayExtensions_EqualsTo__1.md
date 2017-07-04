@@ -1,4 +1,4 @@
-# ArrayExtensions.EqualsTo(*T*) Method (*T*[], *T*[])
+# ArrayExtensions.EqualsTo(*T*) Method (Nullable(*T*)[], Nullable(*T*)[])
  
 
 Returns true, if length and content of *a* equals *b*.
@@ -10,18 +10,19 @@ Returns true, if length and content of *a* equals *b*.
 **C#**<br />
 ``` C#
 public static bool EqualsTo<T>(
-	this T[] a,
-	T[] b
+	this Nullable<T>[] a,
+	Nullable<T>[] b
 )
+where T : struct, new(), IEquatable<T>
 
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-Public Shared Function EqualsTo(Of T) ( 
-	a As T(),
-	b As T()
+Public Shared Function EqualsTo(Of T As {Structure, New, IEquatable(Of T)}) ( 
+	a As Nullable(Of T)(),
+	b As Nullable(Of T)()
 ) As Boolean
 ```
 
@@ -29,14 +30,14 @@ Public Shared Function EqualsTo(Of T) (
 ``` F#
 [<ExtensionAttribute>]
 static member EqualsTo : 
-        a : 'T[] * 
-        b : 'T[] -> bool 
+        a : Nullable<'T>[] * 
+        b : Nullable<'T>[] -> bool  when 'T : struct, new() and IEquatable<'T>
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>a</dt><dd>Type: *T*[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: *T*[]<br />The second array to compare.</dd></dl>
+&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">System.Nullable</a>(*T*)[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">System.Nullable</a>(*T*)[]<br />The second array to compare.</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd>Type of array item.</dd></dl>

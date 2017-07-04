@@ -33,7 +33,7 @@ static member RunAsync :
 
 
 #### Parameters
-&nbsp;<dl><dt>runner</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/018hxwa8" target="_blank">System.Action</a>(<a href="http://msdn2.microsoft.com/en-us/library/a0c2kc7s" target="_blank">AsyncOperation</a>)<br />Action to run inside created thread</dd><dt>completeHandler</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534741" target="_blank">System.Action</a><br />Action called after *runner* complete execution. Synchronized with method calling thread.</dd></dl>
+&nbsp;<dl><dt>runner</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/018hxwa8" target="_blank">System.Action</a>(<a href="http://msdn2.microsoft.com/en-us/library/a0c2kc7s" target="_blank">AsyncOperation</a>)<br />Action to run inside created thread.</dd><dt>completeHandler</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534741" target="_blank">System.Action</a><br />Action called after *runner* complete execution. Synchronized with method calling thread.</dd></dl>
 
 ## See Also
 

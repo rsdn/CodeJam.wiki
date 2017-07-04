@@ -30,7 +30,7 @@ static member RunAsync :
 
 
 #### Parameters
-&nbsp;<dl><dt>runner</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/018hxwa8" target="_blank">System.Action</a>(<a href="http://msdn2.microsoft.com/en-us/library/a0c2kc7s" target="_blank">AsyncOperation</a>)<br />Action to run inside created thread</dd></dl>
+&nbsp;<dl><dt>runner</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/018hxwa8" target="_blank">System.Action</a>(<a href="http://msdn2.microsoft.com/en-us/library/a0c2kc7s" target="_blank">AsyncOperation</a>)<br />Action to run inside created thread.</dd></dl>
 
 ## See Also
 

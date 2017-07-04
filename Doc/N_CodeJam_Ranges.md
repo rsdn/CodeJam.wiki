@@ -7,9 +7,9 @@ The CodeJam.Ranges namespace contains types for operations over ranges of values
 ## Classes
 &nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Ranges_CompositeRange">CompositeRange</a></td><td>
 Helper methods for the .</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Ranges_CompositeRangeExtensions">CompositeRangeExtensions</a></td><td>
-Extension methods for .</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Ranges_Range">Range</a></td><td>
+Extension methods for <a href="T_CodeJam_Ranges_CompositeRange_1">CompositeRange(T)</a>.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Ranges_Range">Range</a></td><td>
 Helper methods for the .</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a></td><td>
-Extension methods for .</td></tr></table>
+Extension methods for <a href="T_CodeJam_Ranges_Range_1">Range(T)</a>.</td></tr></table>
 
 ## Structures
 &nbsp;<table><tr><th></th><th>Structure</th><th>Description</th></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_CodeJam_Ranges_CompositeRange_1">CompositeRange(T)</a></td><td>

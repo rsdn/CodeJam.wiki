@@ -39,7 +39,7 @@ static member OrderBy :
 &nbsp;<dl><dt>source</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb351562" target="_blank">System.Linq.IQueryable</a>(*T*)<br />A sequence of values to order.</dd><dt>property</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The property name.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CodeJam.Collections.QueryableExtensions.OrderBy``1(System.Linq.IQueryable{``0},System.String)"\]</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/bb340178" target="_blank">IOrderedQueryable</a>(*T*)<br />An <a href="http://msdn2.microsoft.com/en-us/library/bb340178" target="_blank">IOrderedQueryable(T)</a> whose elements are sorted according to a key.

@@ -1,7 +1,7 @@
-# ArrayExtensions.EqualsTo Method (DateTimeOffset[], DateTimeOffset[])
+# ArrayExtensions.EqualsTo Method (Int16[], Int16[])
  
 
-Compares length and content of *a* and *b*.
+Returns true, if length and content of *a* equals *b*.
 
 **Namespace:**&nbsp;<a href="N_CodeJam_Collections">CodeJam.Collections</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
 
@@ -10,8 +10,8 @@ Compares length and content of *a* and *b*.
 **C#**<br />
 ``` C#
 public static bool EqualsTo(
-	this DateTimeOffset[] a,
-	DateTimeOffset[] b
+	this short[] a,
+	short[] b
 )
 ```
 
@@ -19,8 +19,8 @@ public static bool EqualsTo(
 ``` VB
 <ExtensionAttribute>
 Public Shared Function EqualsTo ( 
-	a As DateTimeOffset(),
-	b As DateTimeOffset()
+	a As Short(),
+	b As Short()
 ) As Boolean
 ```
 
@@ -28,14 +28,14 @@ Public Shared Function EqualsTo (
 ``` F#
 [<ExtensionAttribute>]
 static member EqualsTo : 
-        a : DateTimeOffset[] * 
-        b : DateTimeOffset[] -> bool 
+        a : int16[] * 
+        b : int16[] -> bool 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb341783" target="_blank">System.DateTimeOffset</a>[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb341783" target="_blank">System.DateTimeOffset</a>[]<br />The second array to compare.</dd></dl>
+&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e07e6fds" target="_blank">System.Int16</a>[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e07e6fds" target="_blank">System.Int16</a>[]<br />The second array to compare.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />True, if length and content of *a* equals *b*.

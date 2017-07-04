@@ -9,24 +9,24 @@ The ranges in the intersection, if any.
 
 **C#**<br />
 ``` C#
-public IReadOnlyCollection<Range<T>> Ranges { get; }
+public IReadOnlyList<Range<T>> Ranges { get; }
 ```
 
 **VB**<br />
 ``` VB
-Public ReadOnly Property Ranges As IReadOnlyCollection(Of Range(Of T))
+Public ReadOnly Property Ranges As IReadOnlyList(Of Range(Of T))
 	Get
 ```
 
 **F#**<br />
 ``` F#
-member Ranges : IReadOnlyCollection<Range<'T>> with get
+member Ranges : IReadOnlyList<Range<'T>> with get
 
 ```
 
 
 #### Property Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/hh881542" target="_blank">IReadOnlyCollection</a>(<a href="T_CodeJam_Ranges_Range_1">Range</a>(<a href="T_CodeJam_Ranges_RangeIntersection_1">*T*</a>))<br />The ranges in the intersection, if any.
+Type: <a href="http://msdn2.microsoft.com/en-us/library/hh192385" target="_blank">IReadOnlyList</a>(<a href="T_CodeJam_Ranges_Range_1">Range</a>(<a href="T_CodeJam_Ranges_RangeIntersection_1">*T*</a>))<br />The ranges in the intersection, if any.
 
 ## See Also
 

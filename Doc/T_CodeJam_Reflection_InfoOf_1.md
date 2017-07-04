@@ -30,7 +30,7 @@ type InfoOf<'T> =  class end
 
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>&nbsp;
+&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "T:CodeJam.Reflection.InfoOf`1"\]</dd></dl>&nbsp;
 The InfoOf(T) type exposes the following members.
 
 

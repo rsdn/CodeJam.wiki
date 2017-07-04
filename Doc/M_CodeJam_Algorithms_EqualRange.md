@@ -9,7 +9,7 @@ Returns the tuple of [i, j] where i is the smallest index in the range [0, list.
 
 **C#**<br />
 ``` C#
-public static ValueTuple<int, int> EqualRange(
+public static Range<int> EqualRange(
 	this IList<DateTime> list,
 	DateTime value
 )
@@ -21,7 +21,7 @@ public static ValueTuple<int, int> EqualRange(
 Public Shared Function EqualRange ( 
 	list As IList(Of DateTime),
 	value As DateTime
-) As ValueTuple(Of Integer, Integer)
+) As Range(Of Integer)
 ```
 
 **F#**<br />
@@ -29,7 +29,7 @@ Public Shared Function EqualRange (
 [<ExtensionAttribute>]
 static member EqualRange : 
         list : IList<DateTime> * 
-        value : DateTime -> ValueTuple<int, int> 
+        value : DateTime -> Range<int> 
 
 ```
 
@@ -38,7 +38,7 @@ static member EqualRange :
 &nbsp;<dl><dt>list</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(<a href="http://msdn2.microsoft.com/en-us/library/03ybds8y" target="_blank">DateTime</a>)<br />The sorted list</dd><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/03ybds8y" target="_blank">System.DateTime</a><br />The value to compare</dd></dl>
 
 #### Return Value
-Type: ValueTuple(<a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>, <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>)<br />The tuple of lower bound and upper bound for the value
+Type: <a href="T_CodeJam_Ranges_Range_1">Range</a>(<a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>)<br />The tuple of lower bound and upper bound for the value
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">IList</a>(<a href="http://msdn2.microsoft.com/en-us/library/03ybds8y" target="_blank">DateTime</a>). When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.

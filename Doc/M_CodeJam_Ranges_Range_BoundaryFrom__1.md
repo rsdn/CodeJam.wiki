@@ -37,7 +37,7 @@ static member BoundaryFrom :
 &nbsp;<dl><dt>T</dt><dd>The type of the boundary value.</dd></dl>
 
 #### Return Value
-Type: <a href="T_CodeJam_Ranges_RangeBoundaryFrom_1">RangeBoundaryFrom</a>(*T*)<br />New inclusive boundary From, or the negative infinity boundary if the *fromValue* is `null`.
+Type: <a href="T_CodeJam_Ranges_RangeBoundaryFrom_1">RangeBoundaryFrom</a>(*T*)<br />New inclusive boundary From, or negative infinity boundary if the *fromValue* is `null` or equals to NegativeInfinity static field of the *T*. or empty boundary if the *fromValue* equals to NaN static field of the *T*.
 
 ## See Also
 

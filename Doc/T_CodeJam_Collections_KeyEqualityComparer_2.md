@@ -33,7 +33,7 @@ type KeyEqualityComparer<'T, 'TKey> =
 
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /><dt>TKey</dt><dd /></dl>&nbsp;
+&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "T:CodeJam.Collections.KeyEqualityComparer`2"\]</dd><dt>TKey</dt><dd>\[Missing <typeparam name="TKey"/> documentation for "T:CodeJam.Collections.KeyEqualityComparer`2"\]</dd></dl>&nbsp;
 The KeyEqualityComparer(T, TKey) type exposes the following members.
 
 

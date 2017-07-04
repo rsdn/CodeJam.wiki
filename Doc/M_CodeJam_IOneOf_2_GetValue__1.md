@@ -1,0 +1,49 @@
+# IOneOf(*T1*, *T2*).GetValue(*TResult*) Method 
+ 
+
+Calls func for actual type argument and returns calculated value.
+
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+TResult GetValue<TResult>(
+	Func<T1, TResult> case1Selector,
+	Func<T2, TResult> case2Selector
+)
+
+```
+
+**VB**<br />
+``` VB
+Function GetValue(Of TResult) ( 
+	case1Selector As Func(Of T1, TResult),
+	case2Selector As Func(Of T2, TResult)
+) As TResult
+```
+
+**F#**<br />
+``` F#
+abstract GetValue : 
+        case1Selector : Func<'T1, 'TResult> * 
+        case2Selector : Func<'T2, 'TResult> -> 'TResult 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>case1Selector</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(<a href="T_CodeJam_IOneOf_2">*T1*</a>, *TResult*)<br />Calculation function for *T1*</dd><dt>case2Selector</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(<a href="T_CodeJam_IOneOf_2">*T2*</a>, *TResult*)<br />Calculation function for *T2*</dd></dl>
+
+#### Type Parameters
+&nbsp;<dl><dt>TResult</dt><dd>\[Missing <typeparam name="TResult"/> documentation for "M:CodeJam.IOneOf`2.GetValue``1(System.Func{`0,``0},System.Func{`1,``0})"\]</dd></dl>
+
+#### Return Value
+Type: *TResult*<br />Calculated value.
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_IOneOf_2">IOneOf(T1, T2) Interface</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

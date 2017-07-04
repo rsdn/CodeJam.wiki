@@ -1,4 +1,4 @@
-# DebugCode.InRange Method (Int32, String, Int32, Int32)
+# DebugCode.InRange Method (Double, String, Double, Double)
  
 
 Assertion for the argument in range
@@ -11,10 +11,10 @@ Assertion for the argument in range
 ``` C#
 [ConditionalAttribute("DEBUG")]
 public static void InRange(
-	int value,
+	double value,
 	string argName,
-	int fromValue,
-	int toValue
+	double fromValue,
+	double toValue
 )
 ```
 
@@ -22,10 +22,10 @@ public static void InRange(
 ``` VB
 <ConditionalAttribute("DEBUG")>
 Public Shared Sub InRange ( 
-	value As Integer,
+	value As Double,
 	argName As String,
-	fromValue As Integer,
-	toValue As Integer
+	fromValue As Double,
+	toValue As Double
 )
 ```
 
@@ -33,16 +33,16 @@ Public Shared Sub InRange (
 ``` F#
 [<ConditionalAttribute("DEBUG")>]
 static member InRange : 
-        value : int * 
+        value : float * 
         argName : string * 
-        fromValue : int * 
-        toValue : int -> unit 
+        fromValue : float * 
+        toValue : float -> unit 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The value.</dd><dt>argName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Name of the argument.</dd><dt>fromValue</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />From value (inclusive).</dd><dt>toValue</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />To value (inclusive).</dd></dl>
+&nbsp;<dl><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />The value.</dd><dt>argName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Name of the argument.</dd><dt>fromValue</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />From value (inclusive).</dd><dt>toValue</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />To value (inclusive).</dd></dl>
 
 ## See Also
 

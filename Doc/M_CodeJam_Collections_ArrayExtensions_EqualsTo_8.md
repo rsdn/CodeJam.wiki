@@ -1,7 +1,7 @@
-# ArrayExtensions.EqualsTo Method (Nullable(Byte)[], Nullable(Byte)[])
+# ArrayExtensions.EqualsTo Method (TimeSpan[], TimeSpan[])
  
 
-Compares length and content of *a* and *b*.
+Returns true, if length and content of *a* equals *b*.
 
 **Namespace:**&nbsp;<a href="N_CodeJam_Collections">CodeJam.Collections</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
 
@@ -10,8 +10,8 @@ Compares length and content of *a* and *b*.
 **C#**<br />
 ``` C#
 public static bool EqualsTo(
-	this Nullable<byte>[] a,
-	Nullable<byte>[] b
+	this TimeSpan[] a,
+	TimeSpan[] b
 )
 ```
 
@@ -19,8 +19,8 @@ public static bool EqualsTo(
 ``` VB
 <ExtensionAttribute>
 Public Shared Function EqualsTo ( 
-	a As Nullable(Of Byte)(),
-	b As Nullable(Of Byte)()
+	a As TimeSpan(),
+	b As TimeSpan()
 ) As Boolean
 ```
 
@@ -28,14 +28,14 @@ Public Shared Function EqualsTo (
 ``` F#
 [<ExtensionAttribute>]
 static member EqualsTo : 
-        a : Nullable<byte>[] * 
-        b : Nullable<byte>[] -> bool 
+        a : TimeSpan[] * 
+        b : TimeSpan[] -> bool 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">System.Nullable</a>(<a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">Byte</a>)[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">System.Nullable</a>(<a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">Byte</a>)[]<br />The second array to compare.</dd></dl>
+&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">System.TimeSpan</a>[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">System.TimeSpan</a>[]<br />The second array to compare.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />True, if length and content of *a* equals *b*.

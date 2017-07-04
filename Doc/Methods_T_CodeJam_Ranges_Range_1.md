@@ -21,8 +21,8 @@ Returns string representation of the range using the specified format string. If
 <a href="#range(*t*)-methods">Back to Top</a>
 
 ## Extension Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_Adjust__1">Adjust(T)</a></td><td>
-Adjusts the specified value so that it fits into a range specified.
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_Clamp__1">Clamp(T)</a></td><td>
+Ensures that the value fits into a range.
  (Defined by <a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_Contains__1_2">Contains(T)(T)</a></td><td>Overloaded.  
 Determines whether the range contains the specified value.
  (Defined by <a href="T_CodeJam_Ranges_RangeExtensions">RangeExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_Contains__1">Contains(T)(RangeBoundaryFrom(T))</a></td><td>Overloaded.  

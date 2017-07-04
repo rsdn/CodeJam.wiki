@@ -1,7 +1,7 @@
 # Option.None(*T*) Method 
  
 
-Creates instance of <a href="T_CodeJam_Option">Option</a> without value.
+Returns instance of <a href="T_CodeJam_Option">Option</a> without value.
 
 **Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
 
@@ -30,6 +30,9 @@ static member None : unit -> Option<'T>
 
 #### Return Value
 Type: <a href="T_CodeJam_Option_1">Option</a>(*T*)<br />Instance without value.
+
+## Remarks
+None value is singleton.
 
 ## See Also
 

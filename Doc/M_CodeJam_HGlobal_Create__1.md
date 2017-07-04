@@ -27,7 +27,7 @@ static member Create : unit -> HGlobalScope<'T>  when 'T : struct, new()
 
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CodeJam.HGlobal.Create``1"\]</dd></dl>
 
 #### Return Value
 Type: <a href="T_CodeJam_HGlobalScope_1">HGlobalScope</a>(*T*)<br /><a href="T_CodeJam_HGlobalScope_1">HGlobalScope(T)</a> instance

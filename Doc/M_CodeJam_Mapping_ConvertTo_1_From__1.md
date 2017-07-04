@@ -3,7 +3,7 @@
 
 Converts an object from the <i>TFrom</i> type to the <i>TTo</i>.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam.Blocks (in CodeJam.Blocks.dll) Version: 1.0.0.0 (1.0.0.0)
 
 ## Syntax
 
@@ -34,7 +34,7 @@ static member From :
 &nbsp;<dl><dt>o</dt><dd>Type: *TFrom*<br />An object to convert.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>TFrom</dt><dd /></dl>
+&nbsp;<dl><dt>TFrom</dt><dd>\[Missing <typeparam name="TFrom"/> documentation for "M:CodeJam.Mapping.ConvertTo`1.From``1(``0)"\]</dd></dl>
 
 #### Return Value
 Type: <a href="T_CodeJam_Mapping_ConvertTo_1">*TTo*</a><br />Converted object.

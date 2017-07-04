@@ -36,7 +36,7 @@ static member IsNullOrEmpty :
 &nbsp;<dl><dt>array</dt><dd>Type: *T*[]<br />The collection to test for emptiness.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CodeJam.Collections.CollectionExtensions.IsNullOrEmpty``1(``0[])"\]</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`true`, if the *array* parameter is `null` or empty; otherwise, `false`.

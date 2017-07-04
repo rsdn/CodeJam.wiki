@@ -38,7 +38,7 @@ static member Update :
 &nbsp;<dl><dt>value</dt><dd>Type: *T*<br />Value to change.</dd><dt>updateCallback</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(*T*, *T*)<br />Function to calculate new value.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CodeJam.Threading.InterlockedOperations.Update``1(``0@,System.Func{``0,``0})"\]</dd></dl>
 
 #### Return Value
 Type: *T*<br />New value.

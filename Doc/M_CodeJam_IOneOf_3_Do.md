@@ -1,0 +1,45 @@
+# IOneOf(*T1*, *T2*, *T3*).Do Method 
+ 
+
+Calls action for actual type argument.
+
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+void Do(
+	Action<T1> case1Action,
+	Action<T2> case2Action,
+	Action<T3> case3Action
+)
+```
+
+**VB**<br />
+``` VB
+Sub Do ( 
+	case1Action As Action(Of T1),
+	case2Action As Action(Of T2),
+	case3Action As Action(Of T3)
+)
+```
+
+**F#**<br />
+``` F#
+abstract Do : 
+        case1Action : Action<'T1> * 
+        case2Action : Action<'T2> * 
+        case3Action : Action<'T3> -> unit 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>case1Action</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/018hxwa8" target="_blank">System.Action</a>(<a href="T_CodeJam_IOneOf_3">*T1*</a>)<br />Action for *T1*</dd><dt>case2Action</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/018hxwa8" target="_blank">System.Action</a>(<a href="T_CodeJam_IOneOf_3">*T2*</a>)<br />Action for *T2*</dd><dt>case3Action</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/018hxwa8" target="_blank">System.Action</a>(<a href="T_CodeJam_IOneOf_3">*T3*</a>)<br />Action for *T3*</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_IOneOf_3">IOneOf(T1, T2, T3) Interface</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

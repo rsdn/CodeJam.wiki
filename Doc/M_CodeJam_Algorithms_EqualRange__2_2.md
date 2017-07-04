@@ -9,7 +9,7 @@ Returns the tuple of [i, j] where i is the smallest index in the range [startInd
 
 **C#**<br />
 ``` C#
-public static ValueTuple<int, int> EqualRange<TElement, TValue>(
+public static Range<int> EqualRange<TElement, TValue>(
 	this IList<TElement> list,
 	TValue value,
 	int startIndex
@@ -25,7 +25,7 @@ Public Shared Function EqualRange(Of TElement As {Object, IComparable(Of TValue)
 	list As IList(Of TElement),
 	value As TValue,
 	startIndex As Integer
-) As ValueTuple(Of Integer, Integer)
+) As Range(Of Integer)
 ```
 
 **F#**<br />
@@ -34,7 +34,7 @@ Public Shared Function EqualRange(Of TElement As {Object, IComparable(Of TValue)
 static member EqualRange : 
         list : IList<'TElement> * 
         value : 'TValue * 
-        startIndex : int -> ValueTuple<int, int>  when 'TElement : Object and IComparable<'TValue>
+        startIndex : int -> Range<int>  when 'TElement : Object and IComparable<'TValue>
 
 ```
 
@@ -49,7 +49,7 @@ static member EqualRange :
 Should implement IComparable<TValue></dd><dt>TValue</dt><dd>The type of the value</dd></dl>
 
 #### Return Value
-Type: ValueTuple(<a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>, <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>)<br />The tuple of lower bound and upper bound for the value
+Type: <a href="T_CodeJam_Ranges_Range_1">Range</a>(<a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>)<br />The tuple of lower bound and upper bound for the value
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">IList</a>(*TElement*). When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.

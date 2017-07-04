@@ -1,7 +1,7 @@
 # RangeExtensions Class
  
 
-Extension methods for .
+Extension methods for <a href="T_CodeJam_Ranges_Range_1">Range(T)</a>.
 
 Extension methods for .
 
@@ -37,9 +37,9 @@ The RangeExtensions type exposes the following members.
 
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_Adjust__1">Adjust(T)(Range(T), T)</a></td><td>
-Adjusts the specified value so that it fits into a range specified.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_Adjust__2">Adjust(T, TKey)(Range(T, TKey), T)</a></td><td>
-Adjusts the specified value so that it fits into a range specified.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_Contains__1">Contains(T)(Range(T), RangeBoundaryFrom(T))</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_Clamp__1">Clamp(T)(Range(T), T)</a></td><td>
+Ensures that the value fits into a range.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_Clamp__2">Clamp(T, TKey)(Range(T, TKey), T)</a></td><td>
+Ensures that the value fits into a range.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_Contains__1">Contains(T)(Range(T), RangeBoundaryFrom(T))</a></td><td>
 Determines whether the range contains the specified range boundary.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_Contains__1_1">Contains(T)(Range(T), RangeBoundaryTo(T))</a></td><td>
 Determines whether the range contains the specified range boundary.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_Contains__1_2">Contains(T)(Range(T), T)</a></td><td>
 Determines whether the range contains the specified value.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Ranges_RangeExtensions_Contains__1_3">Contains(T)(Range(T), T, T)</a></td><td>
@@ -111,4 +111,4 @@ Updates the values of the boundaries of the range.</td></tr></table>&nbsp;
 
 
 #### Reference
-<a href="N_CodeJam_Ranges">CodeJam.Ranges Namespace</a><br /><a href="T_CodeJam_Ranges_Range_1">CodeJam.Ranges.Range(T)</a><br /><a href="T_CodeJam_Ranges_Range_1">CodeJam.Ranges.Range(T)</a><br /><a href="T_CodeJam_Ranges_Range_1">CodeJam.Ranges.Range(T)</a><br />
+<a href="N_CodeJam_Ranges">CodeJam.Ranges Namespace</a><br /><a href="T_CodeJam_Ranges_Range_1">CodeJam.Ranges.Range(T)</a><br /><a href="T_CodeJam_Ranges_Range_1">CodeJam.Ranges.Range(T)</a><br />

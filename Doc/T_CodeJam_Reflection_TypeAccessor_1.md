@@ -32,7 +32,7 @@ type TypeAccessor<'T> =
 
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>&nbsp;
+&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "T:CodeJam.Reflection.TypeAccessor`1"\]</dd></dl>&nbsp;
 The TypeAccessor(T) type exposes the following members.
 
 

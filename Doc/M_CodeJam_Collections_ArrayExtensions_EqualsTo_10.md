@@ -1,7 +1,7 @@
-# ArrayExtensions.EqualsTo Method (Nullable(DateTimeOffset)[], Nullable(DateTimeOffset)[])
+# ArrayExtensions.EqualsTo Method (UInt32[], UInt32[])
  
 
-Compares length and content of *a* and *b*.
+Returns true, if length and content of *a* equals *b*.
 
 **Namespace:**&nbsp;<a href="N_CodeJam_Collections">CodeJam.Collections</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
 
@@ -10,8 +10,8 @@ Compares length and content of *a* and *b*.
 **C#**<br />
 ``` C#
 public static bool EqualsTo(
-	this Nullable<DateTimeOffset>[] a,
-	Nullable<DateTimeOffset>[] b
+	this uint[] a,
+	uint[] b
 )
 ```
 
@@ -19,8 +19,8 @@ public static bool EqualsTo(
 ``` VB
 <ExtensionAttribute>
 Public Shared Function EqualsTo ( 
-	a As Nullable(Of DateTimeOffset)(),
-	b As Nullable(Of DateTimeOffset)()
+	a As UInteger(),
+	b As UInteger()
 ) As Boolean
 ```
 
@@ -28,14 +28,14 @@ Public Shared Function EqualsTo (
 ``` F#
 [<ExtensionAttribute>]
 static member EqualsTo : 
-        a : Nullable<DateTimeOffset>[] * 
-        b : Nullable<DateTimeOffset>[] -> bool 
+        a : uint32[] * 
+        b : uint32[] -> bool 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">System.Nullable</a>(<a href="http://msdn2.microsoft.com/en-us/library/bb341783" target="_blank">DateTimeOffset</a>)[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">System.Nullable</a>(<a href="http://msdn2.microsoft.com/en-us/library/bb341783" target="_blank">DateTimeOffset</a>)[]<br />The second array to compare.</dd></dl>
+&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ctys3981" target="_blank">System.UInt32</a>[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ctys3981" target="_blank">System.UInt32</a>[]<br />The second array to compare.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />True, if length and content of *a* equals *b*.

@@ -1,4 +1,4 @@
-# ArrayExtensions.EqualsTo Method (Int16[], Int16[])
+# ArrayExtensions.EqualsTo Method (SByte[], SByte[])
  
 
 Returns true, if length and content of *a* equals *b*.
@@ -10,8 +10,8 @@ Returns true, if length and content of *a* equals *b*.
 **C#**<br />
 ``` C#
 public static bool EqualsTo(
-	this short[] a,
-	short[] b
+	this sbyte[] a,
+	sbyte[] b
 )
 ```
 
@@ -19,8 +19,8 @@ public static bool EqualsTo(
 ``` VB
 <ExtensionAttribute>
 Public Shared Function EqualsTo ( 
-	a As Short(),
-	b As Short()
+	a As SByte(),
+	b As SByte()
 ) As Boolean
 ```
 
@@ -28,14 +28,14 @@ Public Shared Function EqualsTo (
 ``` F#
 [<ExtensionAttribute>]
 static member EqualsTo : 
-        a : int16[] * 
-        b : int16[] -> bool 
+        a : sbyte[] * 
+        b : sbyte[] -> bool 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e07e6fds" target="_blank">System.Int16</a>[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e07e6fds" target="_blank">System.Int16</a>[]<br />The second array to compare.</dd></dl>
+&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/f71b253d" target="_blank">System.SByte</a>[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/f71b253d" target="_blank">System.SByte</a>[]<br />The second array to compare.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />True, if length and content of *a* equals *b*.

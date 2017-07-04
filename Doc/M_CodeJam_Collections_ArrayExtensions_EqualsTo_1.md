@@ -1,7 +1,7 @@
-# ArrayExtensions.EqualsTo Method (DateTime[], DateTime[])
+# ArrayExtensions.EqualsTo Method (Guid[], Guid[])
  
 
-Compares length and content of *a* and *b*.
+Returns true, if length and content of *a* equals *b*.
 
 **Namespace:**&nbsp;<a href="N_CodeJam_Collections">CodeJam.Collections</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
 
@@ -10,8 +10,8 @@ Compares length and content of *a* and *b*.
 **C#**<br />
 ``` C#
 public static bool EqualsTo(
-	this DateTime[] a,
-	DateTime[] b
+	this Guid[] a,
+	Guid[] b
 )
 ```
 
@@ -19,8 +19,8 @@ public static bool EqualsTo(
 ``` VB
 <ExtensionAttribute>
 Public Shared Function EqualsTo ( 
-	a As DateTime(),
-	b As DateTime()
+	a As Guid(),
+	b As Guid()
 ) As Boolean
 ```
 
@@ -28,14 +28,14 @@ Public Shared Function EqualsTo (
 ``` F#
 [<ExtensionAttribute>]
 static member EqualsTo : 
-        a : DateTime[] * 
-        b : DateTime[] -> bool 
+        a : Guid[] * 
+        b : Guid[] -> bool 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/03ybds8y" target="_blank">System.DateTime</a>[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/03ybds8y" target="_blank">System.DateTime</a>[]<br />The second array to compare.</dd></dl>
+&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/cey1zx63" target="_blank">System.Guid</a>[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/cey1zx63" target="_blank">System.Guid</a>[]<br />The second array to compare.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />True, if length and content of *a* equals *b*.

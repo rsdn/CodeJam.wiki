@@ -1,0 +1,61 @@
+# IOneOf(*T1*, *T2*, *T3*, *T4*, *T5*, *T6*).GetValue(*TResult*) Method 
+ 
+
+Calls func for actual type argument and returns calculated value.
+
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+TResult GetValue<TResult>(
+	Func<T1, TResult> case1Selector,
+	Func<T2, TResult> case2Selector,
+	Func<T3, TResult> case3Selector,
+	Func<T4, TResult> case4Selector,
+	Func<T5, TResult> case5Selector,
+	Func<T6, TResult> case6Selector
+)
+
+```
+
+**VB**<br />
+``` VB
+Function GetValue(Of TResult) ( 
+	case1Selector As Func(Of T1, TResult),
+	case2Selector As Func(Of T2, TResult),
+	case3Selector As Func(Of T3, TResult),
+	case4Selector As Func(Of T4, TResult),
+	case5Selector As Func(Of T5, TResult),
+	case6Selector As Func(Of T6, TResult)
+) As TResult
+```
+
+**F#**<br />
+``` F#
+abstract GetValue : 
+        case1Selector : Func<'T1, 'TResult> * 
+        case2Selector : Func<'T2, 'TResult> * 
+        case3Selector : Func<'T3, 'TResult> * 
+        case4Selector : Func<'T4, 'TResult> * 
+        case5Selector : Func<'T5, 'TResult> * 
+        case6Selector : Func<'T6, 'TResult> -> 'TResult 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>case1Selector</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(<a href="T_CodeJam_IOneOf_6">*T1*</a>, *TResult*)<br />Calculation function for *T1*</dd><dt>case2Selector</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(<a href="T_CodeJam_IOneOf_6">*T2*</a>, *TResult*)<br />Calculation function for *T2*</dd><dt>case3Selector</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(<a href="T_CodeJam_IOneOf_6">*T3*</a>, *TResult*)<br />Calculation function for *T3*</dd><dt>case4Selector</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(<a href="T_CodeJam_IOneOf_6">*T4*</a>, *TResult*)<br />Calculation function for *T4*</dd><dt>case5Selector</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(<a href="T_CodeJam_IOneOf_6">*T5*</a>, *TResult*)<br />Calculation function for *T5*</dd><dt>case6Selector</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(<a href="T_CodeJam_IOneOf_6">*T6*</a>, *TResult*)<br />Calculation function for *T6*</dd></dl>
+
+#### Type Parameters
+&nbsp;<dl><dt>TResult</dt><dd>\[Missing <typeparam name="TResult"/> documentation for "M:CodeJam.IOneOf`6.GetValue``1(System.Func{`0,``0},System.Func{`1,``0},System.Func{`2,``0},System.Func{`3,``0},System.Func{`4,``0},System.Func{`5,``0})"\]</dd></dl>
+
+#### Return Value
+Type: *TResult*<br />Calculated value.
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_IOneOf_6">IOneOf(T1, T2, T3, T4, T5, T6) Interface</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

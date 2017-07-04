@@ -34,7 +34,7 @@ static member CombineValues :
 &nbsp;<dl><dt>values</dt><dd>Type: *T*[]<br />The collection to combine hash codes.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CodeJam.HashCode.CombineValues``1(``0[])"\]</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />Combined hash code.

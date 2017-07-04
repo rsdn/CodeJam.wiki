@@ -3,18 +3,18 @@
 
 Member mappers.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam.Blocks (in CodeJam.Blocks.dll) Version: 1.0.0.0 (1.0.0.0)
 
 ## Syntax
 
 **C#**<br />
 ``` C#
-public List<ValueTuple<LambdaExpression, LambdaExpression>> MemberMappers { get; set; }
+public List<(LambdaExpression , LambdaExpression , , , T1 , T2 ,  ,  )> MemberMappers { get; set; }
 ```
 
 **VB**<br />
 ``` VB
-Public Property MemberMappers As List(Of ValueTuple(Of LambdaExpression, LambdaExpression))
+Public Property MemberMappers As List(Of ( As LambdaExpression,  As LambdaExpression, , ,  As T1,  As T2,  As ,  As ))
 	Get
 	Set
 ```
@@ -27,7 +27,7 @@ override MemberMappers : List<ValueTuple<LambdaExpression, LambdaExpression>> wi
 
 
 #### Property Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/6sh2ey19" target="_blank">List</a>(ValueTuple(<a href="http://msdn2.microsoft.com/en-us/library/bb359520" target="_blank">LambdaExpression</a>, <a href="http://msdn2.microsoft.com/en-us/library/bb359520" target="_blank">LambdaExpression</a>))
+Type: <a href="http://msdn2.microsoft.com/en-us/library/6sh2ey19" target="_blank">List</a>(<a href="http://msdn2.microsoft.com/en-us/library/mt744804" target="_blank">ValueTuple</a>(<a href="http://msdn2.microsoft.com/en-us/library/bb359520" target="_blank">LambdaExpression</a>, <a href="http://msdn2.microsoft.com/en-us/library/bb359520" target="_blank">LambdaExpression</a>))
 
 #### Implements
 <a href="P_CodeJam_Mapping_IMapperBuilder_MemberMappers">IMapperBuilder.MemberMappers</a><br />

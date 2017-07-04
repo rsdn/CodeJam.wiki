@@ -9,7 +9,7 @@ Creates a single element sequence.
 
 **C#**<br />
 ``` C#
-public IEnumerable<T> CreateSingle<T>(
+public static IEnumerable<T> CreateSingle<T>(
 	T element
 )
 
@@ -17,14 +17,14 @@ public IEnumerable<T> CreateSingle<T>(
 
 **VB**<br />
 ``` VB
-Public Function CreateSingle(Of T) ( 
+Public Shared Function CreateSingle(Of T) ( 
 	element As T
 ) As IEnumerable(Of T)
 ```
 
 **F#**<br />
 ``` F#
-member CreateSingle : 
+static member CreateSingle : 
         element : 'T -> IEnumerable<'T> 
 
 ```

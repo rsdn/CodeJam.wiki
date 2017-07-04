@@ -39,7 +39,7 @@ static member Send :
 &nbsp;<dl><dt>asyncOp</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a0c2kc7s" target="_blank">System.ComponentModel.AsyncOperation</a><br /></dd><dt>runner</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">System.Func</a>(*T*)<br />A <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">Func(TResult)</a> that wraps the delegate to be called when the operation ends.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CodeJam.Threading.AsyncOperationHelper.Send``1(System.ComponentModel.AsyncOperation,System.Func{``0})"\]</dd></dl>
 
 #### Return Value
 Type: *T*<br />Result of *runner* execution.

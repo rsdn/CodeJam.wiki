@@ -1,4 +1,4 @@
-# ArrayExtensions.EqualsTo(*T*) Method (*T*[], *T*[], IEqualityComparer(*T*))
+# ArrayExtensions.EqualsTo(*T*) Method (*T*[], *T*[])
  
 
 Returns true, if length and content of *a* equals *b*.
@@ -11,19 +11,18 @@ Returns true, if length and content of *a* equals *b*.
 ``` C#
 public static bool EqualsTo<T>(
 	this T[] a,
-	T[] b,
-	IEqualityComparer<T> comparer
+	T[] b
 )
+where T : Object, IEquatable<T>
 
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-Public Shared Function EqualsTo(Of T) ( 
+Public Shared Function EqualsTo(Of T As {Object, IEquatable(Of T)}) ( 
 	a As T(),
-	b As T(),
-	comparer As IEqualityComparer(Of T)
+	b As T()
 ) As Boolean
 ```
 
@@ -32,14 +31,13 @@ Public Shared Function EqualsTo(Of T) (
 [<ExtensionAttribute>]
 static member EqualsTo : 
         a : 'T[] * 
-        b : 'T[] * 
-        comparer : IEqualityComparer<'T> -> bool 
+        b : 'T[] -> bool  when 'T : Object and IEquatable<'T>
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>a</dt><dd>Type: *T*[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: *T*[]<br />The second array to compare.</dd><dt>comparer</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ms132151" target="_blank">System.Collections.Generic.IEqualityComparer</a>(*T*)<br />Instance of <a href="http://msdn2.microsoft.com/en-us/library/8ehhxeaf" target="_blank">IComparer(T)</a> to compare values.</dd></dl>
+&nbsp;<dl><dt>a</dt><dd>Type: *T*[]<br />The first array to compare.</dd><dt>b</dt><dd>Type: *T*[]<br />The second array to compare.</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd>Type of array item.</dd></dl>
@@ -49,9 +47,6 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type . When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
-
-## Exceptions
-&nbsp;<table><tr><th>Exception</th><th>Condition</th></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/27426hcy" target="_blank">ArgumentNullException</a></td><td>*comparer* is null.</td></tr></table>
 
 ## See Also
 

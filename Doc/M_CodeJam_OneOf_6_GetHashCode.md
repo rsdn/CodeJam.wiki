@@ -1,0 +1,34 @@
+# OneOf(*T1*, *T2*, *T3*, *T4*, *T5*, *T6*).GetHashCode Method 
+ 
+
+Serves as the default hash function.
+
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public override int GetHashCode()
+```
+
+**VB**<br />
+``` VB
+Public Overrides Function GetHashCode As Integer
+```
+
+**F#**<br />
+``` F#
+abstract GetHashCode : unit -> int 
+override GetHashCode : unit -> int 
+```
+
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />A hash code for the current object.
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_OneOf_6">OneOf(T1, T2, T3, T4, T5, T6) Class</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

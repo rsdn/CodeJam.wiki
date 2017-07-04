@@ -37,7 +37,7 @@ static member BoundaryToExclusive :
 &nbsp;<dl><dt>T</dt><dd>The type of the boundary value.</dd></dl>
 
 #### Return Value
-Type: <a href="T_CodeJam_Ranges_RangeBoundaryTo_1">RangeBoundaryTo</a>(*T*)<br />New exclusive boundary To, or the positive infinity boundary if the *toValue* is `null`.
+Type: <a href="T_CodeJam_Ranges_RangeBoundaryTo_1">RangeBoundaryTo</a>(*T*)<br />New exclusive boundary To, or positive infinity boundary if the *toValue* is `null` or equals to PositiveInfinity static field of the *T*. or empty boundary if the *toValue* equals to NaN static field of the *T*.
 
 ## See Also
 

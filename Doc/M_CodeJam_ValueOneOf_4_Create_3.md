@@ -1,0 +1,42 @@
+# ValueOneOf(*T1*, *T2*, *T3*, *T4*).Create Method (*T4*)
+ 
+
+Creates instance of <a href="T_CodeJam_OneOf_4">OneOf(T1, T2, T3, T4)</a> for value of type *T4*.
+
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static ValueOneOf<T1, T2, T3, T4> Create(
+	T4 value
+)
+```
+
+**VB**<br />
+``` VB
+Public Shared Function Create ( 
+	value As T4
+) As ValueOneOf(Of T1, T2, T3, T4)
+```
+
+**F#**<br />
+``` F#
+static member Create : 
+        value : 'T4 -> ValueOneOf<'T1, 'T2, 'T3, 'T4> 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>value</dt><dd>Type: <a href="T_CodeJam_ValueOneOf_4">*T4*</a><br />Value of type *T4* to create instance from.</dd></dl>
+
+#### Return Value
+Type: <a href="T_CodeJam_ValueOneOf_4">ValueOneOf</a>(<a href="T_CodeJam_ValueOneOf_4">*T1*</a>, <a href="T_CodeJam_ValueOneOf_4">*T2*</a>, <a href="T_CodeJam_ValueOneOf_4">*T3*</a>, <a href="T_CodeJam_ValueOneOf_4">*T4*</a>)<br />Value of <a href="T_CodeJam_ValueOneOf_4">ValueOneOf(T1, T2, T3, T4)</a>.
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_ValueOneOf_4">ValueOneOf(T1, T2, T3, T4) Structure</a><br /><a href="Overload_CodeJam_ValueOneOf_4_Create">Create Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

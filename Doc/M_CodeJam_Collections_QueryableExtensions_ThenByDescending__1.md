@@ -39,7 +39,7 @@ static member ThenByDescending :
 &nbsp;<dl><dt>source</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb340178" target="_blank">System.Linq.IOrderedQueryable</a>(*T*)<br />An <a href="http://msdn2.microsoft.com/en-us/library/bb534852" target="_blank">IOrderedEnumerable(TElement)</a> that contains elements to sort.</dd><dt>property</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The property name.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CodeJam.Collections.QueryableExtensions.ThenByDescending``1(System.Linq.IOrderedQueryable{``0},System.String)"\]</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/bb340178" target="_blank">IOrderedQueryable</a>(*T*)<br />An <a href="http://msdn2.microsoft.com/en-us/library/bb340178" target="_blank">IOrderedQueryable(T)</a> whose elements are sorted according to a key.

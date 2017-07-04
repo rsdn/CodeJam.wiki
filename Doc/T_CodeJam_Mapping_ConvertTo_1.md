@@ -6,7 +6,7 @@ A helper class to convert a value of <i>TTo</i> type.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;CodeJam.Mapping.ConvertTo(TTo)<br />
-**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam.Blocks (in CodeJam.Blocks.dll) Version: 1.0.0.0 (1.0.0.0)
 
 ## Syntax
 
@@ -30,7 +30,7 @@ type ConvertTo<'TTo> =  class end
 
 
 #### Type Parameters
-&nbsp;<dl><dt>TTo</dt><dd /></dl>&nbsp;
+&nbsp;<dl><dt>TTo</dt><dd>\[Missing <typeparam name="TTo"/> documentation for "T:CodeJam.Mapping.ConvertTo`1"\]</dd></dl>&nbsp;
 The ConvertTo(TTo) type exposes the following members.
 
 

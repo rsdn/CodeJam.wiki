@@ -45,7 +45,7 @@ static member AddOrUpdate :
 &nbsp;<dl><dt>dictionary</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s4ys34ea" target="_blank">System.Collections.Generic.IDictionary</a>(*TKey*, *TValue*)<br />The dictionary.</dd><dt>key</dt><dd>Type: *TKey*<br />The key to be added or whose value should be updated</dd><dt>addValue</dt><dd>Type: *TValue*<br />The value to be added for an absent key</dd><dt>updateValueFactory</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534647" target="_blank">System.Func</a>(*TKey*, *TValue*, *TValue*)<br />The function used to generate a new value for an existing key based on the key's existing value</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>TKey</dt><dd /><dt>TValue</dt><dd /></dl>
+&nbsp;<dl><dt>TKey</dt><dd>\[Missing <typeparam name="TKey"/> documentation for "M:CodeJam.Collections.DictionaryExtensions.AddOrUpdate``2(System.Collections.Generic.IDictionary{``0,``1},``0,``1,System.Func{``0,``1,``1})"\]</dd><dt>TValue</dt><dd>\[Missing <typeparam name="TValue"/> documentation for "M:CodeJam.Collections.DictionaryExtensions.AddOrUpdate``2(System.Collections.Generic.IDictionary{``0,``1},``0,``1,System.Func{``0,``1,``1})"\]</dd></dl>
 
 #### Return Value
 Type: *TValue*<br />The new value for the key. This will be either be addValue (if the key was absent) or the result of updateValueFactory (if the key was present).

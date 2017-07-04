@@ -35,7 +35,7 @@ static member Create :
 &nbsp;<dl><dt>cb</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The required number of bytes in memory.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd /></dl>
+&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CodeJam.HGlobal.Create``1(System.Int32)"\]</dd></dl>
 
 #### Return Value
 Type: <a href="T_CodeJam_HGlobalScope_1">HGlobalScope</a>(*T*)<br /><a href="T_CodeJam_HGlobalScope_1">HGlobalScope(T)</a> instance
