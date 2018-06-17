@@ -15,12 +15,14 @@ Assertions class.</td></tr><tr><td>![Public class](media/pubclass.gif "Public cl
 Exception factory class</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_DebugCode">DebugCode</a></td><td>
 Debug-time assertions class. Common constants</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_DebugEnumCode">DebugEnumCode</a></td><td>
 Enum assertions class.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_DebugUriCode">DebugUriCode</a></td><td>
-Enum assertions class.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Disposable">Disposable</a></td><td>
+URI assertions class.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Disposable">Disposable</a></td><td>
 Helper methods for <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a></td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_DisposableExtensions">DisposableExtensions</a></td><td>
 The <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a> extensions.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_EnumCode">EnumCode</a></td><td>
 Enum assertions class.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_EnumCodeExceptions">EnumCodeExceptions</a></td><td>
 Enum exception factory class</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_EnumHelper">EnumHelper</a></td><td>
-Extension methods for Enum types</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_ExceptionExtensions">ExceptionExtensions</a></td><td>
+Extension methods for Enum types</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_EnumValue">EnumValue</a></td><td>
+Enum value information.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_EnumValues">EnumValues</a></td><td>
+Holds information about enum members</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_ExceptionExtensions">ExceptionExtensions</a></td><td>
 The <a href="http://msdn2.microsoft.com/en-us/library/c18k6c59" target="_blank">Exception</a> class extensions.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Fn">Fn</a></td><td>
 Helper methods for <a href="M_CodeJam_Fn_Func__1">Func(TResult)(Func(TResult))</a> and  delegates.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Fn_1">Fn(T)</a></td><td>
 Helper methods for <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">Func(TResult)</a></td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_HashCode">HashCode</a></td><td>
@@ -41,7 +43,8 @@ Tagged union for 8 types.</td></tr><tr><td>![Public class](media/pubclass.gif "P
 Methods to work with <a href="T_CodeJam_Option">Option</a></td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Option_1">Option(T)</a></td><td>
 Represents an optional value.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Option_1_None">Option(T).None</a></td><td>
 Represents an Option without value.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_Option_1_Some">Option(T).Some</a></td><td>
-Represents an Option with value.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_UriCode">UriCode</a></td><td>
+Represents an Option with value.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_PlatformDependent">PlatformDependent</a></td><td>
+Switches for features depending on platform targeting</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_UriCode">UriCode</a></td><td>
 URI assertions class.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_UriCodeExceptions">UriCodeExceptions</a></td><td>
 Uri exception factory class</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_UriHelper">UriHelper</a></td><td>
 Helper methods for <a href="http://msdn2.microsoft.com/en-us/library/txt7706a" target="_blank">Uri</a> class.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_CodeJam_ValueOption">ValueOption</a></td><td>

@@ -3,7 +3,7 @@
 
 Creates a new boundary with updated value (if the current boundary has one). If the boundary has no value the method returns the boundary unchanged.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Ranges">CodeJam.Ranges</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Ranges">CodeJam.Ranges</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 

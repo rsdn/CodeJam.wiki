@@ -5,7 +5,7 @@ The From boundary of the range.
 
 The From boundary of the range.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Ranges">CodeJam.Ranges</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Ranges">CodeJam.Ranges</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -55,10 +55,10 @@ Creates a new range boundary.</td></tr></table>&nbsp;
 
 ## Properties
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_Ranges_RangeBoundaryFrom_1_HasValue">HasValue</a></td><td>
-The boundary has a value.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_Ranges_RangeBoundaryFrom_1_IsEmpty">IsEmpty</a></td><td>
+The boundary has a value (is not an infinite boundary).</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_Ranges_RangeBoundaryFrom_1_IsEmpty">IsEmpty</a></td><td>
 The boundary == ∅.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_Ranges_RangeBoundaryFrom_1_IsExclusiveBoundary">IsExclusiveBoundary</a></td><td>
-The boundary does not include the value.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_Ranges_RangeBoundaryFrom_1_IsInclusiveBoundary">IsInclusiveBoundary</a></td><td>
-The boundary includes the value.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_Ranges_RangeBoundaryFrom_1_IsNegativeInfinity">IsNegativeInfinity</a></td><td>
+The boundary has value (is not an infinite boundary) but does not include the value.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_Ranges_RangeBoundaryFrom_1_IsInclusiveBoundary">IsInclusiveBoundary</a></td><td>
+The boundary has value (is not an infinite boundary) and does include the value.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_Ranges_RangeBoundaryFrom_1_IsNegativeInfinity">IsNegativeInfinity</a></td><td>
 The boundary == -∞.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_Ranges_RangeBoundaryFrom_1_IsNotEmpty">IsNotEmpty</a></td><td>
 The boundary != ∅.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_Ranges_RangeBoundaryFrom_1_Kind">Kind</a></td><td>
 The kind of the boundary.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CodeJam_Ranges_RangeBoundaryFrom_1_Value">Value</a></td><td>

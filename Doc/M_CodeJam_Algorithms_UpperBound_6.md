@@ -3,7 +3,7 @@
 
 Returns the minimum index i in the range [0, list.Count - 1] such that list[i] > value or list.Count if no such i exists
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 

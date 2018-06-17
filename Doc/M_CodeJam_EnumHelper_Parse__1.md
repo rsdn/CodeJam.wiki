@@ -3,7 +3,7 @@
 
 Parse the enum value.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -13,13 +13,13 @@ public static TEnum Parse<TEnum>(
 	string name,
 	bool ignoreCase = false
 )
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Function Parse(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) ( 
+Public Shared Function Parse(Of TEnum As {Structure, New}) ( 
 	name As String,
 	Optional ignoreCase As Boolean = false
 ) As TEnum
@@ -33,7 +33,7 @@ static member Parse :
 (* Defaults:
         let _ignoreCase = defaultArg ignoreCase false
 *)
--> 'TEnum  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+-> 'TEnum  when 'TEnum : struct, new()
 
 ```
 

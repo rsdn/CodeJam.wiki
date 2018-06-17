@@ -1,9 +1,9 @@
 # IoCodeExceptions.ArgumentNotVolumeOrDirectoryPath Method 
  
 
-Creates  if path does not ends with one of path separator chars.
+Creates <a href="http://msdn2.microsoft.com/en-us/library/3w1b3114" target="_blank">ArgumentException</a> if path does not ends with one of path separator chars.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_IO">CodeJam.IO</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_IO">CodeJam.IO</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -42,4 +42,4 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/3w1b3114" target="_blank
 
 
 #### Reference
-<a href="T_CodeJam_IO_IoCodeExceptions">IoCodeExceptions Class</a><br /><a href="N_CodeJam_IO">CodeJam.IO Namespace</a><br /><a href="http://msdn2.microsoft.com/en-us/library/3w1b3114" target="_blank">System.ArgumentException</a><br />
+<a href="T_CodeJam_IO_IoCodeExceptions">IoCodeExceptions Class</a><br /><a href="N_CodeJam_IO">CodeJam.IO Namespace</a><br />

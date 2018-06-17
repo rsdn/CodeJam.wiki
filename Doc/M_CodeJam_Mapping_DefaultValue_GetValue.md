@@ -3,7 +3,7 @@
 
 Gets default value for provided <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">Type</a>.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam.Blocks (in CodeJam.Blocks.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam.Blocks (in CodeJam.Blocks.dll) Version: 2.0.0.0
 
 ## Syntax
 

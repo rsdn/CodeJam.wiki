@@ -3,7 +3,7 @@
 
 Boundary To. Limits the values from the right.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Ranges">CodeJam.Ranges</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Ranges">CodeJam.Ranges</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -20,16 +20,13 @@ Public ReadOnly Property To As RangeBoundaryTo(Of T)
 
 **F#**<br />
 ``` F#
-abstract To : RangeBoundaryTo<'T> with get
-override To : RangeBoundaryTo<'T> with get
+member To : RangeBoundaryTo<'T> with get
+
 ```
 
 
 #### Property Value
 Type: <a href="T_CodeJam_Ranges_RangeBoundaryTo_1">RangeBoundaryTo</a>(<a href="T_CodeJam_Ranges_Range_1">*T*</a>)<br />Boundary To.
-
-#### Implements
-<a href="P_CodeJam_Ranges_IRange_1_To">IRange(T).To</a><br />
 
 ## See Also
 

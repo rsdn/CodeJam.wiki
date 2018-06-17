@@ -3,25 +3,25 @@
 
 Retrieves an array of the values of the constants in a specified enumeration.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public static TEnum[] GetValues<TEnum>()
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Function GetValues(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) As TEnum()
+Public Shared Function GetValues(Of TEnum As {Structure, New}) As TEnum()
 ```
 
 **F#**<br />
 ``` F#
-static member GetValues : unit -> 'TEnum[]  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+static member GetValues : unit -> 'TEnum[]  when 'TEnum : struct, new()
 
 ```
 

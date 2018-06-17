@@ -3,7 +3,7 @@
 
 Boundary From. Limits the values from the left.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Ranges">CodeJam.Ranges</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Ranges">CodeJam.Ranges</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -20,16 +20,13 @@ Public ReadOnly Property From As RangeBoundaryFrom(Of T)
 
 **F#**<br />
 ``` F#
-abstract From : RangeBoundaryFrom<'T> with get
-override From : RangeBoundaryFrom<'T> with get
+member From : RangeBoundaryFrom<'T> with get
+
 ```
 
 
 #### Property Value
 Type: <a href="T_CodeJam_Ranges_RangeBoundaryFrom_1">RangeBoundaryFrom</a>(<a href="T_CodeJam_Ranges_Range_2">*T*</a>)<br />Boundary From.
-
-#### Implements
-<a href="P_CodeJam_Ranges_IRange_1_From">IRange(T).From</a><br />
 
 ## See Also
 

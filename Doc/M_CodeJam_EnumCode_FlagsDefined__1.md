@@ -3,7 +3,7 @@
 
 Asserts that all bits of the flags combination are defined.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -13,13 +13,13 @@ public static void FlagsDefined<TEnum>(
 	TEnum argFlags,
 	string argName
 )
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Sub FlagsDefined(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) ( 
+Public Shared Sub FlagsDefined(Of TEnum As {Structure, New}) ( 
 	argFlags As TEnum,
 	argName As String
 )
@@ -29,7 +29,7 @@ Public Shared Sub FlagsDefined(Of TEnum As {Structure, New, IComparable, IFormat
 ``` F#
 static member FlagsDefined : 
         argFlags : 'TEnum * 
-        argName : string -> unit  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+        argName : string -> unit  when 'TEnum : struct, new()
 
 ```
 

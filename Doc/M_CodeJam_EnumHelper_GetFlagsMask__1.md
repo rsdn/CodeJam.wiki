@@ -3,25 +3,25 @@
 
 Returns a combination of all flags declared in the enum.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public static TEnum GetFlagsMask<TEnum>()
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Function GetFlagsMask(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) As TEnum
+Public Shared Function GetFlagsMask(Of TEnum As {Structure, New}) As TEnum
 ```
 
 **F#**<br />
 ``` F#
-static member GetFlagsMask : unit -> 'TEnum  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+static member GetFlagsMask : unit -> 'TEnum  when 'TEnum : struct, new()
 
 ```
 

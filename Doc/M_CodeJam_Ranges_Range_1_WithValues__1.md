@@ -1,0 +1,46 @@
+# Range(*T*).WithValues(*T2*) Method (Func(*T*, *T2*))
+ 
+
+Updates the values of the boundaries of the range.
+
+**Namespace:**&nbsp;<a href="N_CodeJam_Ranges">CodeJam.Ranges</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
+
+## Syntax
+
+**C#**<br />
+``` C#
+public Range<T2> WithValues<T2>(
+	Func<T, T2> newValueSelector
+)
+
+```
+
+**VB**<br />
+``` VB
+Public Function WithValues(Of T2) ( 
+	newValueSelector As Func(Of T, T2)
+) As Range(Of T2)
+```
+
+**F#**<br />
+``` F#
+member WithValues : 
+        newValueSelector : Func<'T, 'T2> -> Range<'T2> 
+
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>newValueSelector</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb549151" target="_blank">System.Func</a>(<a href="T_CodeJam_Ranges_Range_1">*T*</a>, *T2*)<br />Callback to obtain a new value for the boundaries. Used if boundary has a value.</dd></dl>
+
+#### Type Parameters
+&nbsp;<dl><dt>T2</dt><dd>The type of new range values.</dd></dl>
+
+#### Return Value
+Type: <a href="T_CodeJam_Ranges_Range_1">Range</a>(*T2*)<br />A range with new values.
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_Ranges_Range_1">Range(T) Structure</a><br /><a href="Overload_CodeJam_Ranges_Range_1_WithValues">WithValues Overload</a><br /><a href="N_CodeJam_Ranges">CodeJam.Ranges Namespace</a><br />

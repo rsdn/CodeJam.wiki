@@ -1,9 +1,9 @@
-# Disposable.Create Method 
+# Disposable.Create Method (Action)
  
 
 Creates <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank">IDisposable</a> instance that calls *disposeAction* on disposing.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -39,4 +39,4 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/aax125c9" target="_blank
 
 
 #### Reference
-<a href="T_CodeJam_Disposable">Disposable Class</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />
+<a href="T_CodeJam_Disposable">Disposable Class</a><br /><a href="Overload_CodeJam_Disposable_Create">Create Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

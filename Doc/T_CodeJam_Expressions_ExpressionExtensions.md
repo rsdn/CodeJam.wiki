@@ -3,7 +3,7 @@
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;CodeJam.Expressions.ExpressionExtensions<br />
-**Namespace:**&nbsp;<a href="N_CodeJam_Expressions">CodeJam.Expressions</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Expressions">CodeJam.Expressions</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -36,7 +36,9 @@ Finds an expression in expression tree.</td></tr><tr><td>![Public method](media/
 Returns the constructor.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Expressions_ExpressionExtensions_GetDebugView">GetDebugView</a></td><td>
 Gets the DebugView internal property value of provided expression.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Expressions_ExpressionExtensions_GetField">GetField</a></td><td>
 Returns the field.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Expressions_ExpressionExtensions_GetFullPropertyName">GetFullPropertyName</a></td><td>
-Returns a composited name of the property.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Expressions_ExpressionExtensions_GetMemberInfo">GetMemberInfo</a></td><td>
+Returns a composited name of the property.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Expressions_ExpressionExtensions_GetMemberExpression">GetMemberExpression(Expression)</a></td><td>
+Gets the <a href="http://msdn2.microsoft.com/en-us/library/8fek28hz" target="_blank">MemberInfo</a>.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Expressions_ExpressionExtensions_GetMemberExpression_1">GetMemberExpression(LambdaExpression)</a></td><td>
+Gets the <a href="http://msdn2.microsoft.com/en-us/library/8fek28hz" target="_blank">MemberInfo</a>.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Expressions_ExpressionExtensions_GetMemberInfo">GetMemberInfo</a></td><td>
 Gets the <a href="http://msdn2.microsoft.com/en-us/library/8fek28hz" target="_blank">MemberInfo</a>.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Expressions_ExpressionExtensions_GetMembersInfo">GetMembersInfo</a></td><td>
 Gets the <a href="http://msdn2.microsoft.com/en-us/library/8fek28hz" target="_blank">MemberInfo</a>.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Expressions_ExpressionExtensions_GetMethod">GetMethod</a></td><td>
 Returns the method.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Expressions_ExpressionExtensions_GetMethodName">GetMethodName</a></td><td>

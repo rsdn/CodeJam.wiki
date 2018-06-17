@@ -3,7 +3,7 @@
 
 The value of the boundary or the *defaultValue* if <a href="P_CodeJam_Ranges_RangeBoundaryTo_1_HasValue">HasValue</a> property equals to `false`.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Ranges">CodeJam.Ranges</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Ranges">CodeJam.Ranges</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 

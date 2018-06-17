@@ -3,7 +3,7 @@
 
 Retrieves an array of the names of the constants in a specified enumeration.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -12,13 +12,13 @@ Retrieves an array of the names of the constants in a specified enumeration.
 public static string[] GetNames<TEnum>(
 	bool ignoreCase = false
 )
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Function GetNames(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) ( 
+Public Shared Function GetNames(Of TEnum As {Structure, New}) ( 
 	Optional ignoreCase As Boolean = false
 ) As String()
 ```
@@ -30,7 +30,7 @@ static member GetNames :
 (* Defaults:
         let _ignoreCase = defaultArg ignoreCase false
 *)
--> string[]  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+-> string[]  when 'TEnum : struct, new()
 
 ```
 

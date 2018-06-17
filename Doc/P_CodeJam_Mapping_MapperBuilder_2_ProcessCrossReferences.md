@@ -3,7 +3,7 @@
 
 If true, processes object cross references. if default (null), the <a href="M_CodeJam_Mapping_MapperBuilder_2_GetMapperExpressionEx">GetMapperExpressionEx()</a> method does not process cross references, however the <a href="M_CodeJam_Mapping_MapperBuilder_2_GetMapperExpression">GetMapperExpression()</a> method does.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam.Blocks (in CodeJam.Blocks.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam.Blocks (in CodeJam.Blocks.dll) Version: 2.0.0.0
 
 ## Syntax
 

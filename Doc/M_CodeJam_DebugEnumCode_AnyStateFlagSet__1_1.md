@@ -3,7 +3,7 @@
 
 Asserts that any bit from specified state flag is set.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -16,14 +16,14 @@ public static void AnyStateFlagSet<TEnum>(
 	string messageFormat,
 	params Object[] args
 )
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
 <ConditionalAttribute("DEBUG")>
-Public Shared Sub AnyStateFlagSet(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) ( 
+Public Shared Sub AnyStateFlagSet(Of TEnum As {Structure, New}) ( 
 	value As TEnum,
 	flags As TEnum,
 	messageFormat As String,
@@ -38,7 +38,7 @@ static member AnyStateFlagSet :
         value : 'TEnum * 
         flags : 'TEnum * 
         messageFormat : string * 
-        args : Object[] -> unit  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+        args : Object[] -> unit  when 'TEnum : struct, new()
 
 ```
 

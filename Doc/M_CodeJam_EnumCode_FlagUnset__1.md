@@ -3,7 +3,7 @@
 
 Asserts that the specified argument flag is not set.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -14,13 +14,13 @@ public static void FlagUnset<TEnum>(
 	string argName,
 	TEnum flag
 )
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Sub FlagUnset(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) ( 
+Public Shared Sub FlagUnset(Of TEnum As {Structure, New}) ( 
 	value As TEnum,
 	argName As String,
 	flag As TEnum
@@ -32,7 +32,7 @@ Public Shared Sub FlagUnset(Of TEnum As {Structure, New, IComparable, IFormattab
 static member FlagUnset : 
         value : 'TEnum * 
         argName : string * 
-        flag : 'TEnum -> unit  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+        flag : 'TEnum -> unit  when 'TEnum : struct, new()
 
 ```
 

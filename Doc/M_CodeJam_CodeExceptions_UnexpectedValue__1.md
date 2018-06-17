@@ -1,9 +1,9 @@
 # CodeExceptions.UnexpectedValue(*T*) Method (*T*)
  
 
-Creates . Used to be thrown from the default: switch clause
+Creates <a href="http://msdn2.microsoft.com/en-us/library/2asft85a" target="_blank">InvalidOperationException</a>. Used to be thrown from the default: switch clause
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -43,4 +43,4 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/2asft85a" target="_blank
 
 
 #### Reference
-<a href="T_CodeJam_CodeExceptions">CodeExceptions Class</a><br /><a href="Overload_CodeJam_CodeExceptions_UnexpectedValue">UnexpectedValue Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br /><a href="http://msdn2.microsoft.com/en-us/library/2asft85a" target="_blank">System.InvalidOperationException</a><br />
+<a href="T_CodeJam_CodeExceptions">CodeExceptions Class</a><br /><a href="Overload_CodeJam_CodeExceptions_UnexpectedValue">UnexpectedValue Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

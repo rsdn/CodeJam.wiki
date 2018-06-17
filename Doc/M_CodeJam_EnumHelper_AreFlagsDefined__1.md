@@ -3,7 +3,7 @@
 
 Determines whether all bits of the flags combination are defined.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -12,13 +12,13 @@ Determines whether all bits of the flags combination are defined.
 public static bool AreFlagsDefined<TEnum>(
 	TEnum flags
 )
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Function AreFlagsDefined(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) ( 
+Public Shared Function AreFlagsDefined(Of TEnum As {Structure, New}) ( 
 	flags As TEnum
 ) As Boolean
 ```
@@ -26,7 +26,7 @@ Public Shared Function AreFlagsDefined(Of TEnum As {Structure, New, IComparable,
 **F#**<br />
 ``` F#
 static member AreFlagsDefined : 
-        flags : 'TEnum -> bool  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+        flags : 'TEnum -> bool  when 'TEnum : struct, new()
 
 ```
 

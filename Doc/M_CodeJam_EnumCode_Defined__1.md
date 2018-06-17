@@ -3,7 +3,7 @@
 
 Asserts that specified argument enum value is defined.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -13,13 +13,13 @@ public static void Defined<TEnum>(
 	TEnum value,
 	string argName
 )
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Sub Defined(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) ( 
+Public Shared Sub Defined(Of TEnum As {Structure, New}) ( 
 	value As TEnum,
 	argName As String
 )
@@ -29,7 +29,7 @@ Public Shared Sub Defined(Of TEnum As {Structure, New, IComparable, IFormattable
 ``` F#
 static member Defined : 
         value : 'TEnum * 
-        argName : string -> unit  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+        argName : string -> unit  when 'TEnum : struct, new()
 
 ```
 

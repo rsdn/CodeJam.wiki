@@ -6,7 +6,7 @@ Represents an optional value.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;CodeJam.Option(T)<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_CodeJam_Option_1_None">CodeJam.Option(T).None</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_CodeJam_Option_1_Some">CodeJam.Option(T).Some</a><br />
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 

@@ -3,7 +3,7 @@
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;CodeJam.Strings.StringExtensions<br />
-**Namespace:**&nbsp;<a href="N_CodeJam_Strings">CodeJam.Strings</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Strings">CodeJam.Strings</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -30,7 +30,8 @@ The StringExtensions type exposes the following members.
 
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Strings_StringExtensions_FormatWith">FormatWith(String, Object)</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Strings_StringExtensions_EmptyIfNull">EmptyIfNull</a></td><td>
+Returns an empty string for null value.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Strings_StringExtensions_FormatWith">FormatWith(String, Object)</a></td><td>
 Replaces one or more format items in a specified string with the string representation of a specified object.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Strings_StringExtensions_FormatWith_3">FormatWith(String, Object[])</a></td><td>
 Replaces the format items in a specified string with the string representations of corresponding objects in a specified array.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Strings_StringExtensions_FormatWith_1">FormatWith(String, Object, Object)</a></td><td>
 Replaces the format items in a specified string with the string representation of two specified objects.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Strings_StringExtensions_FormatWith_2">FormatWith(String, Object, Object, Object)</a></td><td>
@@ -69,7 +70,8 @@ Concatenates the members of a collection.</td></tr><tr><td>![Public method](medi
 Concatenates the members of a collection, using the specified separator between each member.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Strings_StringExtensions_Length">Length</a></td><td>
 Returns length of argument, even if argument is null.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Strings_StringExtensions_NotNullNorEmpty">NotNullNorEmpty</a></td><td>
 Returns true if argument is not null nor empty.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Strings_StringExtensions_NotNullNorWhiteSpace">NotNullNorWhiteSpace</a></td><td>
-Returns true if argument is not null nor whitespace.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Strings_StringExtensions_Prefix">Prefix</a></td><td>
+Returns true if argument is not null nor whitespace.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Strings_StringExtensions_NullIfEmpty">NullIfEmpty</a></td><td>
+Returns `null` for empty strings.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Strings_StringExtensions_Prefix">Prefix</a></td><td>
 Retrieves prefix of length *length*.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Strings_StringExtensions_Remove">Remove</a></td><td>
 Removes substring from provided strings.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Strings_StringExtensions_SplitWithTrim">SplitWithTrim</a></td><td>
 Splits *source* and returns whitespace trimmed parts.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_Strings_StringExtensions_Substring">Substring</a></td><td>

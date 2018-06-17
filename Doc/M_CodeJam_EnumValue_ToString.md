@@ -1,0 +1,34 @@
+# EnumValue.ToString Method 
+ 
+
+Returns a string that represents the current object.
+
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
+
+## Syntax
+
+**C#**<br />
+``` C#
+public override string ToString()
+```
+
+**VB**<br />
+``` VB
+Public Overrides Function ToString As String
+```
+
+**F#**<br />
+``` F#
+abstract ToString : unit -> string 
+override ToString : unit -> string 
+```
+
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />A string that represents the current object.
+
+## See Also
+
+
+#### Reference
+<a href="T_CodeJam_EnumValue">EnumValue Class</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

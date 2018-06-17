@@ -3,7 +3,7 @@
 
 Returns a dictionary containing the enum names and their values.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -12,13 +12,13 @@ Returns a dictionary containing the enum names and their values.
 public static IReadOnlyDictionary<string, TEnum> GetNameValues<TEnum>(
 	bool ignoreCase = false
 )
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Function GetNameValues(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) ( 
+Public Shared Function GetNameValues(Of TEnum As {Structure, New}) ( 
 	Optional ignoreCase As Boolean = false
 ) As IReadOnlyDictionary(Of String, TEnum)
 ```
@@ -30,7 +30,7 @@ static member GetNameValues :
 (* Defaults:
         let _ignoreCase = defaultArg ignoreCase false
 *)
--> IReadOnlyDictionary<string, 'TEnum>  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+-> IReadOnlyDictionary<string, 'TEnum>  when 'TEnum : struct, new()
 
 ```
 

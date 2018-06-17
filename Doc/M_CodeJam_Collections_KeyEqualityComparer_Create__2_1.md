@@ -1,9 +1,9 @@
 # KeyEqualityComparer.Create(*T*, *TKey*) Method (Func(*T*, *TKey*), IEqualityComparer(*TKey*))
  
 
-Creates a .
+Creates a <a href="T_CodeJam_Collections_KeyEqualityComparer_2">KeyEqualityComparer(T, TKey)</a>.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Collections">CodeJam.Collections</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Collections">CodeJam.Collections</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -40,10 +40,10 @@ static member Create :
 &nbsp;<dl><dt>T</dt><dd>The type of the comparing elements.</dd><dt>TKey</dt><dd>The type of the key.</dd></dl>
 
 #### Return Value
-Type: <a href="T_CodeJam_Collections_KeyEqualityComparer_2">KeyEqualityComparer</a>(*T*, *TKey*)<br />A .
+Type: <a href="T_CodeJam_Collections_KeyEqualityComparer_2">KeyEqualityComparer</a>(*T*, *TKey*)<br />A <a href="T_CodeJam_Collections_KeyEqualityComparer_2">KeyEqualityComparer(T, TKey)</a>.
 
 ## See Also
 
 
 #### Reference
-<a href="T_CodeJam_Collections_KeyEqualityComparer">KeyEqualityComparer Class</a><br /><a href="Overload_CodeJam_Collections_KeyEqualityComparer_Create">Create Overload</a><br /><a href="N_CodeJam_Collections">CodeJam.Collections Namespace</a><br /><a href="T_CodeJam_Collections_KeyEqualityComparer_2">CodeJam.Collections.KeyEqualityComparer(T, TKey)</a><br /><a href="T_CodeJam_Collections_KeyEqualityComparer_2">CodeJam.Collections.KeyEqualityComparer(T, TKey)</a><br />
+<a href="T_CodeJam_Collections_KeyEqualityComparer">KeyEqualityComparer Class</a><br /><a href="Overload_CodeJam_Collections_KeyEqualityComparer_Create">Create Overload</a><br /><a href="N_CodeJam_Collections">CodeJam.Collections Namespace</a><br />

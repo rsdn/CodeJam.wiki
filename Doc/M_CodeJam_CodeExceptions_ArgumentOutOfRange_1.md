@@ -1,9 +1,9 @@
 # CodeExceptions.ArgumentOutOfRange Method (String, Int32, Int32, Int32)
  
 
-Creates 
+Creates <a href="http://msdn2.microsoft.com/en-us/library/8xt94y6e" target="_blank">ArgumentOutOfRangeException</a>.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -48,4 +48,4 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/8xt94y6e" target="_blank
 
 
 #### Reference
-<a href="T_CodeJam_CodeExceptions">CodeExceptions Class</a><br /><a href="Overload_CodeJam_CodeExceptions_ArgumentOutOfRange">ArgumentOutOfRange Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br /><a href="http://msdn2.microsoft.com/en-us/library/8xt94y6e" target="_blank">System.ArgumentOutOfRangeException</a><br />
+<a href="T_CodeJam_CodeExceptions">CodeExceptions Class</a><br /><a href="Overload_CodeJam_CodeExceptions_ArgumentOutOfRange">ArgumentOutOfRange Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

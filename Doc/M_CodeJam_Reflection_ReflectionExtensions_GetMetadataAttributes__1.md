@@ -3,7 +3,7 @@
 
 Performs search for metadata attributes. The search is performed in the following order: * member attributes, base implementation attributes (if the *attributeProvider* is member of the type) * type attributes, base type attributes (if the *attributeProvider* is type or member of the type) * container type attributes (if the type is nested type) * assembly attributes.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Reflection">CodeJam.Reflection</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Reflection">CodeJam.Reflection</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 

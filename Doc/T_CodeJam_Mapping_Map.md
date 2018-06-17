@@ -6,7 +6,7 @@ Mapper helper class.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;CodeJam.Mapping.Map<br />
-**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam.Blocks (in CodeJam.Blocks.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam.Blocks (in CodeJam.Blocks.dll) Version: 2.0.0.0
 
 ## Syntax
 
@@ -48,13 +48,13 @@ public class MapTests
 {
     private class Class1
     {
-        public int    Prop1 { get; set; }
+        public int Prop1 { get; set; }
         public string Field1;
     }
 
     private class Class2
     {
-        public string    Prop1 { get; set; }
+        public string Prop1 { get; set; }
         public DateTime? Field1;
     }
 
@@ -69,7 +69,7 @@ public class MapTests
         var c2 = _class1ToClass2Mapper.Map(
             new Class1
             {
-                Prop1  = 41,
+                Prop1 = 41,
                 Field1 = "2016-01-01"
             });
 
@@ -109,7 +109,7 @@ public class MapTests
         _class1ToClass2Mapper.Map(
             new Class1
             {
-                Prop1  = 41,
+                Prop1 = 41,
                 Field1 = "2016-01-01"
             }, c2);
 

@@ -3,7 +3,7 @@
 
 Common interface for <a href="T_CodeJam_OneOf_3">OneOf(T1, T2, T3)</a> and <a href="T_CodeJam_ValueOneOf_3">ValueOneOf(T1, T2, T3)</a>.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 

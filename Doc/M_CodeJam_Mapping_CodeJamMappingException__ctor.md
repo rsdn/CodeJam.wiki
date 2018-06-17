@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="T_CodeJam_Mapping_CodeJamMappingException">CodeJamMappingException</a> class.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam.Blocks (in CodeJam.Blocks.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Mapping">CodeJam.Mapping</a><br />**Assembly:**&nbsp;CodeJam.Blocks (in CodeJam.Blocks.dll) Version: 2.0.0.0
 
 ## Syntax
 

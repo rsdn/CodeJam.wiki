@@ -3,7 +3,7 @@
 
 The range is NOT empty, ≠ ∅.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Ranges">CodeJam.Ranges</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Ranges">CodeJam.Ranges</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -20,16 +20,13 @@ Public ReadOnly Property IsNotEmpty As Boolean
 
 **F#**<br />
 ``` F#
-abstract IsNotEmpty : bool with get
-override IsNotEmpty : bool with get
+member IsNotEmpty : bool with get
+
 ```
 
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`true` if the range is not empty; otherwise, `false`.
-
-#### Implements
-<a href="P_CodeJam_Ranges_IRange_1_IsNotEmpty">IRange(T).IsNotEmpty</a><br />
 
 ## See Also
 

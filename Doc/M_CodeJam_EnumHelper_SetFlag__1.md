@@ -3,7 +3,7 @@
 
 Sets the flag.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -13,14 +13,14 @@ public static TEnum SetFlag<TEnum>(
 	this TEnum value,
 	TEnum flag
 )
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-Public Shared Function SetFlag(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) ( 
+Public Shared Function SetFlag(Of TEnum As {Structure, New}) ( 
 	value As TEnum,
 	flag As TEnum
 ) As TEnum
@@ -31,7 +31,7 @@ Public Shared Function SetFlag(Of TEnum As {Structure, New, IComparable, IFormat
 [<ExtensionAttribute>]
 static member SetFlag : 
         value : 'TEnum * 
-        flag : 'TEnum -> 'TEnum  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+        flag : 'TEnum -> 'TEnum  when 'TEnum : struct, new()
 
 ```
 

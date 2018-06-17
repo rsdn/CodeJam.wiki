@@ -3,7 +3,7 @@
 
 Returns a random name for a temp file or directory.
 
-**Namespace:**&nbsp;<a href="N_CodeJam_IO">CodeJam.IO</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_IO">CodeJam.IO</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -34,4 +34,4 @@ The resulting name is a local name (does not include a base path)
 
 
 #### Reference
-<a href="T_CodeJam_IO_TempData">TempData Class</a><br /><a href="N_CodeJam_IO">CodeJam.IO Namespace</a><br />
+<a href="T_CodeJam_IO_TempData">TempData Class</a><br /><a href="Overload_CodeJam_IO_TempData_GetTempName">GetTempName Overload</a><br /><a href="N_CodeJam_IO">CodeJam.IO Namespace</a><br />

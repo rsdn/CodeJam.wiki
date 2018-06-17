@@ -6,7 +6,7 @@ Methods to work with temporary data.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;CodeJam.IO.TempData<br />
-**Namespace:**&nbsp;<a href="N_CodeJam_IO">CodeJam.IO</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_IO">CodeJam.IO</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -27,8 +27,6 @@ Public NotInheritable Class TempData
 type TempData =  class end
 ```
 
-The TempData type exposes the following members.
-
 
 ## Methods
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_IO_TempData_CreateDirectory">CreateDirectory()</a></td><td>
@@ -40,7 +38,8 @@ Creates temp file and return disposable handle.</td></tr><tr><td>![Public method
 Creates temp file and return disposable handle.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_IO_TempData_CreateFileStream">CreateFileStream()</a></td><td>
 Creates stream and returns disposable handler.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_IO_TempData_CreateFileStream_1">CreateFileStream(FileAccess)</a></td><td>
 Creates stream and returns disposable handler.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_IO_TempData_CreateFileStream_2">CreateFileStream(String, String, FileAccess)</a></td><td>
-Creates stream and returns disposable handler.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_IO_TempData_GetTempName">GetTempName</a></td><td>
+Creates stream and returns disposable handler.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_IO_TempData_GetTempName">GetTempName()</a></td><td>
+Returns a random name for a temp file or directory.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CodeJam_IO_TempData_GetTempName_1">GetTempName(String)</a></td><td>
 Returns a random name for a temp file or directory.</td></tr></table>&nbsp;
 <a href="#tempdata-class">Back to Top</a>
 

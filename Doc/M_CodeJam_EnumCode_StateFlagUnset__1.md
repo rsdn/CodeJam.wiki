@@ -3,7 +3,7 @@
 
 Asserts that the specified state flag is not set.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -14,13 +14,13 @@ public static void StateFlagUnset<TEnum>(
 	TEnum flag,
 	string message
 )
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Sub StateFlagUnset(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) ( 
+Public Shared Sub StateFlagUnset(Of TEnum As {Structure, New}) ( 
 	value As TEnum,
 	flag As TEnum,
 	message As String
@@ -32,7 +32,7 @@ Public Shared Sub StateFlagUnset(Of TEnum As {Structure, New, IComparable, IForm
 static member StateFlagUnset : 
         value : 'TEnum * 
         flag : 'TEnum * 
-        message : string -> unit  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+        message : string -> unit  when 'TEnum : struct, new()
 
 ```
 

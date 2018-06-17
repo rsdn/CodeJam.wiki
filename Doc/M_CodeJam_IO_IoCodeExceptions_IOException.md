@@ -1,9 +1,9 @@
 # IoCodeExceptions.IOException Method 
  
 
-Creates 
+Creates IOException(String, Object[]).
 
-**Namespace:**&nbsp;<a href="N_CodeJam_IO">CodeJam.IO</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_IO">CodeJam.IO</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -42,4 +42,4 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/hccy4eyd" target="_blank
 
 
 #### Reference
-<a href="T_CodeJam_IO_IoCodeExceptions">IoCodeExceptions Class</a><br /><a href="N_CodeJam_IO">CodeJam.IO Namespace</a><br />IoCodeExceptions.IOException(String, Object[])<br />
+<a href="T_CodeJam_IO_IoCodeExceptions">IoCodeExceptions Class</a><br /><a href="N_CodeJam_IO">CodeJam.IO Namespace</a><br />

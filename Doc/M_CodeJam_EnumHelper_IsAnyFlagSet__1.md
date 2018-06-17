@@ -3,7 +3,7 @@
 
 Determines whether any bit from specified flag is set.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -13,14 +13,14 @@ public static bool IsAnyFlagSet<TEnum>(
 	this TEnum value,
 	TEnum flags
 )
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-Public Shared Function IsAnyFlagSet(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) ( 
+Public Shared Function IsAnyFlagSet(Of TEnum As {Structure, New}) ( 
 	value As TEnum,
 	flags As TEnum
 ) As Boolean
@@ -31,7 +31,7 @@ Public Shared Function IsAnyFlagSet(Of TEnum As {Structure, New, IComparable, IF
 [<ExtensionAttribute>]
 static member IsAnyFlagSet : 
         value : 'TEnum * 
-        flags : 'TEnum -> bool  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+        flags : 'TEnum -> bool  when 'TEnum : struct, new()
 
 ```
 

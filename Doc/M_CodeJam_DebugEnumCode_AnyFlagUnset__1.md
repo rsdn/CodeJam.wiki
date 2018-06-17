@@ -3,7 +3,7 @@
 
 Asserts that any bit from specified argument flag is not set.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -15,14 +15,14 @@ public static void AnyFlagUnset<TEnum>(
 	string argName,
 	TEnum flags
 )
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
 <ConditionalAttribute("DEBUG")>
-Public Shared Sub AnyFlagUnset(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) ( 
+Public Shared Sub AnyFlagUnset(Of TEnum As {Structure, New}) ( 
 	value As TEnum,
 	argName As String,
 	flags As TEnum
@@ -35,7 +35,7 @@ Public Shared Sub AnyFlagUnset(Of TEnum As {Structure, New, IComparable, IFormat
 static member AnyFlagUnset : 
         value : 'TEnum * 
         argName : string * 
-        flags : 'TEnum -> unit  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+        flags : 'TEnum -> unit  when 'TEnum : struct, new()
 
 ```
 

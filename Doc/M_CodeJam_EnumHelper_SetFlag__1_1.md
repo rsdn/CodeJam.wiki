@@ -3,7 +3,7 @@
 
 Sets or clears the flag depending on *enabled* value.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -14,14 +14,14 @@ public static TEnum SetFlag<TEnum>(
 	TEnum flag,
 	bool enabled
 )
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
-Public Shared Function SetFlag(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) ( 
+Public Shared Function SetFlag(Of TEnum As {Structure, New}) ( 
 	value As TEnum,
 	flag As TEnum,
 	enabled As Boolean
@@ -34,7 +34,7 @@ Public Shared Function SetFlag(Of TEnum As {Structure, New, IComparable, IFormat
 static member SetFlag : 
         value : 'TEnum * 
         flag : 'TEnum * 
-        enabled : bool -> 'TEnum  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+        enabled : bool -> 'TEnum  when 'TEnum : struct, new()
 
 ```
 

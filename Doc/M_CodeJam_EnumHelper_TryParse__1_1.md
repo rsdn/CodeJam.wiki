@@ -3,7 +3,7 @@
 
 Try to parse the enum value.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
@@ -14,13 +14,13 @@ public static bool TryParse<TEnum>(
 	bool ignoreCase,
 	out TEnum result
 )
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Function TryParse(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) ( 
+Public Shared Function TryParse(Of TEnum As {Structure, New}) ( 
 	name As String,
 	ignoreCase As Boolean,
 	<OutAttribute> ByRef result As TEnum
@@ -32,7 +32,7 @@ Public Shared Function TryParse(Of TEnum As {Structure, New, IComparable, IForma
 static member TryParse : 
         name : string * 
         ignoreCase : bool * 
-        result : 'TEnum byref -> bool  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+        result : 'TEnum byref -> bool  when 'TEnum : struct, new()
 
 ```
 

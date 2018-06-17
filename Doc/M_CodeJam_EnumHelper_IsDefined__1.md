@@ -1,38 +1,38 @@
-# EnumHelper.IsDefined(*TEnum*) Method 
+# EnumHelper.IsDefined(*TEnum*) Method (String)
  
 
-Determines whether the specified value is defined.
+Determines whether the string representation of value is defined.
 
-**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam">CodeJam</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public static bool IsDefined<TEnum>(
-	TEnum value
+	string value
 )
-where TEnum : struct, new(), IComparable, IFormattable, IConvertible
+where TEnum : struct, new()
 
 ```
 
 **VB**<br />
 ``` VB
-Public Shared Function IsDefined(Of TEnum As {Structure, New, IComparable, IFormattable, IConvertible}) ( 
-	value As TEnum
+Public Shared Function IsDefined(Of TEnum As {Structure, New}) ( 
+	value As String
 ) As Boolean
 ```
 
 **F#**<br />
 ``` F#
 static member IsDefined : 
-        value : 'TEnum -> bool  when 'TEnum : struct, new() and IComparable and IFormattable and IConvertible
+        value : string -> bool  when 'TEnum : struct, new()
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>value</dt><dd>Type: *TEnum*<br />The value to check.</dd></dl>
+&nbsp;<dl><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />String representation of value to check.</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>TEnum</dt><dd>The type of the enum.</dd></dl>
@@ -44,4 +44,4 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank
 
 
 #### Reference
-<a href="T_CodeJam_EnumHelper">EnumHelper Class</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />
+<a href="T_CodeJam_EnumHelper">EnumHelper Class</a><br /><a href="Overload_CodeJam_EnumHelper_IsDefined">IsDefined Overload</a><br /><a href="N_CodeJam">CodeJam Namespace</a><br />

@@ -6,7 +6,7 @@ Base keyed collection type that allows to associate collection items with the ow
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="http://msdn2.microsoft.com/en-us/library/ms132397" target="_blank">System.Collections.ObjectModel.Collection</a>(*TItem*)<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://msdn2.microsoft.com/en-us/library/ms132438" target="_blank">System.Collections.ObjectModel.KeyedCollection</a>(*TKey*, *TItem*)<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CodeJam.Collections.OwnedCollectionBase(TOwner, TKey, TItem)<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_CodeJam_Collections_OwnedCollection_3">CodeJam.Collections.OwnedCollection(TOwner, TKey, TItem)</a><br />
-**Namespace:**&nbsp;<a href="N_CodeJam_Collections">CodeJam.Collections</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Collections">CodeJam.Collections</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 

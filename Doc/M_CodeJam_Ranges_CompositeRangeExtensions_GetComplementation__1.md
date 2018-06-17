@@ -1,16 +1,16 @@
-# CompositeRangeExtensions.GetComplementation(*T*) Method (CompositeRange(*T*))
+# CompositeRangeExtensions.GetComplementation(*T*) Method (Range(*T*))
  
 
-Returns complementation composite range. Result range contains result of (infinityRange.Exclude(*compositeRange*).
+Returns complementation composite range. Result range contains result of (infinityRange.Exclude(*range*).
 
-**Namespace:**&nbsp;<a href="N_CodeJam_Ranges">CodeJam.Ranges</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 1.1.0.0 (1.1.0.0)
+**Namespace:**&nbsp;<a href="N_CodeJam_Ranges">CodeJam.Ranges</a><br />**Assembly:**&nbsp;CodeJam (in CodeJam.dll) Version: 2.1.0.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public static CompositeRange<T> GetComplementation<T>(
-	this CompositeRange<T> compositeRange
+	this Range<T> range
 )
 
 ```
@@ -19,7 +19,7 @@ public static CompositeRange<T> GetComplementation<T>(
 ``` VB
 <ExtensionAttribute>
 Public Shared Function GetComplementation(Of T) ( 
-	compositeRange As CompositeRange(Of T)
+	range As Range(Of T)
 ) As CompositeRange(Of T)
 ```
 
@@ -27,13 +27,13 @@ Public Shared Function GetComplementation(Of T) (
 ``` F#
 [<ExtensionAttribute>]
 static member GetComplementation : 
-        compositeRange : CompositeRange<'T> -> CompositeRange<'T> 
+        range : Range<'T> -> CompositeRange<'T> 
 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>compositeRange</dt><dd>Type: <a href="T_CodeJam_Ranges_CompositeRange_1">CodeJam.Ranges.CompositeRange</a>(*T*)<br />The source range.</dd></dl>
+&nbsp;<dl><dt>range</dt><dd>Type: <a href="T_CodeJam_Ranges_Range_1">CodeJam.Ranges.Range</a>(*T*)<br />The source range.</dd></dl>
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd>The type of the range values.</dd></dl>
@@ -42,7 +42,7 @@ static member GetComplementation :
 Type: <a href="T_CodeJam_Ranges_CompositeRange_1">CompositeRange</a>(*T*)<br />Complementation composite range.
 
 #### Usage Note
-In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="T_CodeJam_Ranges_CompositeRange_1">CompositeRange</a>(*T*). When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
+In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="T_CodeJam_Ranges_Range_1">Range</a>(*T*). When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.
 
 ## See Also
 
